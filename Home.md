@@ -5,3 +5,11 @@
 2) [Terminal & script usage](/Botspot/pi-apps/wiki/Terminal-&-script-usage)
 3) [Creating an app for pi-apps](/Botspot/pi-apps/wiki/Creating-an-app)
 4) [Anatmoy](/Botspot/pi-apps/wiki/Anatomy)
+
+## Badge
+If your application is on Pi-Apps, please consider adding this pretty badge/hyperlink to your README:  
+[![badge](https://github.com/Botspot/pi-apps/blob/master/icons/badge.png?raw=true)](https://github.com/Botspot/pi-apps)  
+Embed code:  
+```
+[![badge](https://github.com/Botspot/pi-apps/blob/master/icons/badge.png?raw=true)](https://github.com/Botspot/pi-apps)  
+```
