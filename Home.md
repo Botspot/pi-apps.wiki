@@ -4,7 +4,7 @@
 1) [Basic usage](/Botspot/pi-apps/wiki/Basic-usage)
 2) [Terminal & script usage](/Botspot/pi-apps/wiki/Terminal-&-script-usage)
 3) [Creating an app for pi-apps](/Botspot/pi-apps/wiki/Creating-an-app)
-4) [Directory tree](/Botspot/pi-apps/wiki/Anatomy)
+4) [Directory tree](/Botspot/pi-apps/wiki/Directory-tree)
 
 ## Badge
 If your application is on Pi-Apps, please consider adding this pretty badge/hyperlink to your README:  
