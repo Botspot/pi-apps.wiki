@@ -165,6 +165,14 @@ ARM32/ARM64
     To run: Menu -> Programming -> Arduino IDE.
     To run in a terminal: /home/pi/arduino-1.8.13/arduino
 
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/BlockBench/icon-64.png height=32> ***[BlockBench](https://github.com/Botspot/pi-apps/tree/master/apps/BlockBench)***
+https://github.com/JannisX11/blockbench - JannisX11 (GitHub) for creating the program
+ryanfortner (GitHub) for writing scripts, and hosting the debs
+cycool29 (GitHub) for compiling debs<br />
+ARM32/ARM64
+
+    Blockbench is a free, modern model editor for low-poly and boxy models with pixel art textures. Models can be exported into standardized formats, to be shared, rendered, 3D-printed, or used in game engines. There are also multiple dedicated formats for Minecraft Java and Bedrock Edition with format-specific features.
+
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/BlockPi/icon-64.png height=32> ***[BlockPi](https://github.com/Botspot/pi-apps/tree/master/apps/BlockPi)***
 https://github.com/alienzhangyw/BlockPi - Botspot made the app's install scripts<br />
 ARM32/ARM64
@@ -492,14 +500,6 @@ samuelpainadath@gmail.com<br />
 ARM32/ARM64
 
     Immerse into a decisive battle against tons of cunning foes, face the terrifying bosses and protect your homeland throughout 15 diverse levels of the game. The hardcore gameplay of AstroMenace, packed with pure non-stop action, will become a full scale test for your basic instinct of survival.
-
-### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/BlockBench/icon-64.png height=32> ***[BlockBench](https://github.com/Botspot/pi-apps/tree/master/apps/BlockBench)***
-https://github.com/JannisX11/blockbench - JannisX11 (GitHub) for creating the program
-ryanfortner (GitHub) for writing scripts, and hosting the debs
-cycool29 (GitHub) for compiling debs<br />
-ARM32/ARM64
-
-    Blockbench is a free, modern model editor for low-poly and boxy models with pixel art textures. Models can be exported into standardized formats, to be shared, rendered, 3D-printed, or used in game engines. There are also multiple dedicated formats for Minecraft Java and Bedrock Edition with format-specific features.
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Chiaki/icon-64.png height=32> ***[Chiaki](https://github.com/Botspot/pi-apps/tree/master/apps/Chiaki)***
 https://github.com/Fredrum/chiaki/wiki/Chiaki-for-the-Raspberry-Pi - Chiaki software implementation by Florian Märkl: https://github.com/thestr4ng3r
@@ -1230,14 +1230,6 @@ ARM32/ARM64
     - Clean deeper
     - Official dark theme support
     - Support showing debug messages
-
-### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/BlockBench/icon-64.png height=32> ***[BlockBench](https://github.com/Botspot/pi-apps/tree/master/apps/BlockBench)***
-https://github.com/JannisX11/blockbench - JannisX11 (GitHub) for creating the program
-ryanfortner (GitHub) for writing scripts, and hosting the debs
-cycool29 (GitHub) for compiling debs<br />
-ARM32/ARM64
-
-    Blockbench is a free, modern model editor for low-poly and boxy models with pixel art textures. Models can be exported into standardized formats, to be shared, rendered, 3D-printed, or used in game engines. There are also multiple dedicated formats for Minecraft Java and Bedrock Edition with format-specific features.
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Box64/icon-64.png height=32> ***[Box64](https://github.com/Botspot/pi-apps/tree/master/apps/Box64)***
 https://github.com/ptitSeb/box64 - ptitseb for creating box64
