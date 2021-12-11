@@ -192,6 +192,8 @@ ARM32/ARM64
     Performance is excellent, and I (Botspot) have been using it on my RPi for for all graphics editing. (Including the Pi-Apps logo!)
     
     If you have a problem using Boxy SVG, please report it on Botspot's github page, not to the Boxy SVG website! If there's too many RPi-based bug reports, the Boxy SVG dev may withdraw his permission for it to be on Pi-Apps, and nobody wants that to happen.
+    
+    Note: also see the Inkscape app.
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Codex/icon-64.png height=32> ***[Codex](https://github.com/Botspot/pi-apps/tree/master/apps/Codex)***
 https://github.com/jcv8000/Codex<br />
@@ -252,6 +254,21 @@ Package app
     
     To run: Menu -> Graphics -> GNU Image Manipulation Program
     To run in terminal: gimp
+
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Inkscape/icon-64.png height=32> ***[Inkscape](https://github.com/Botspot/pi-apps/tree/master/apps/Inkscape)***
+https://inkscape.org - 1Spinne in issue #1262<br />
+Package app
+
+    Popular free vector graphics editor
+    
+    Whether you are an illustrator, designer, web designer or just someone who needs to create some vector imagery, Inkscape is for you!
+    
+    Flexible drawing tools
+    Broad file format compatibility
+    Powerful text tool
+    Bezier and spiro curves
+    
+    Note: Also see the Boxy SVG tool.
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Intellij%20IDEA/icon-64.png height=32> ***[Intellij IDEA](https://github.com/Botspot/pi-apps/tree/master/apps/Intellij%20IDEA)***
 https://www.jetbrains.com/idea/ - Thanks to GlacierPark19 for suggesting this app be added.
