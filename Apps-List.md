@@ -1549,6 +1549,14 @@ ARM32/ARM64
     
     As mentioned earlier, the website is only visible to computers in the local network.
 
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/SysMonTask/icon-64.png height=32> ***[SysMonTask](https://github.com/Botspot/pi-apps/tree/master/apps/SysMonTask)***
+https://github.com/KrispyCamel4u/SysMonTask - @KrispyCamel4u (GitHub) for the program
+@ryanfortner (GitHub) for the scripts<br />
+ARM32/ARM64
+
+    Linux system monitor similar to the Windows task manager, written in Python.
+    Run via the Main Menu > System Tools > SysMonTask.
+
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Temps/icon-64.png height=32> ***[Temps](https://github.com/Botspot/pi-apps/tree/master/apps/Temps)***
 https://github.com/musicpro/temps - Thanks to Crilum on GitHub for making the scripts.
 Thanks to jackd248 on GitHub for the original temps.
