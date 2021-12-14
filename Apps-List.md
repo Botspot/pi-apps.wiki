@@ -1374,6 +1374,14 @@ Package app
     To run: Menu -> Accessories -> Imager
     To run in terminal: rpi-imager
 
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/KeePassX/icon-64.png height=32> ***[KeePassX](https://github.com/Botspot/pi-apps/tree/master/apps/KeePassX)***
+https://github.com/keepassxreboot/keepassxc - @ryanfortner (GitHub) for the scripts
+@raspbian-addons maintainers for the deb<br />
+ARM32/ARM64
+
+    KeePassXC is a modern, secure, and open-source password manager that stores and manages sensitive information.
+    Run via the Main Menu > Accessories > KeePassXC
+
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Mission%20Planner/icon-64.png height=32> ***[Mission Planner](https://github.com/Botspot/pi-apps/tree/master/apps/Mission%20Planner)***
 https://ardupilot.org/planner/ - Botspot made this app.<br />
 ARM32/ARM64
@@ -1537,6 +1545,14 @@ Package app
     To run: Menu -> Preferences -> Synaptic Package Manager
     To run in terminal: sudo synaptic
 
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/SysMonTask/icon-64.png height=32> ***[SysMonTask](https://github.com/Botspot/pi-apps/tree/master/apps/SysMonTask)***
+https://github.com/KrispyCamel4u/SysMonTask - @KrispyCamel4u (GitHub) for the program
+@ryanfortner (GitHub) for the scripts<br />
+ARM32/ARM64
+
+    Linux system monitor similar to the Windows task manager, written in Python.
+    Run via the Main Menu > System Tools > SysMonTask.
+
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Sysmon/icon-64.png height=32> ***[Sysmon](https://github.com/Botspot/pi-apps/tree/master/apps/Sysmon)***
 https://github.com/t0xic0der/sysmon - @t0xic0der on GitHub for the creation of the app
 @ryanfortner on GitHub for the scripts<br />
@@ -1548,14 +1564,6 @@ ARM32/ARM64
     For testing purposes, you can look at the website from the Pi itself by launching Chromium browser and going to http://localhost:6969
     
     As mentioned earlier, the website is only visible to computers in the local network.
-
-### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/SysMonTask/icon-64.png height=32> ***[SysMonTask](https://github.com/Botspot/pi-apps/tree/master/apps/SysMonTask)***
-https://github.com/KrispyCamel4u/SysMonTask - @KrispyCamel4u (GitHub) for the program
-@ryanfortner (GitHub) for the scripts<br />
-ARM32/ARM64
-
-    Linux system monitor similar to the Windows task manager, written in Python.
-    Run via the Main Menu > System Tools > SysMonTask.
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Temps/icon-64.png height=32> ***[Temps](https://github.com/Botspot/pi-apps/tree/master/apps/Temps)***
 https://github.com/musicpro/temps - Thanks to Crilum on GitHub for making the scripts.
