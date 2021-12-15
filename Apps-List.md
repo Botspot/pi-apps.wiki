@@ -317,6 +317,7 @@ Package app
     Free office suite including a word editor, slideshow, spreadsheet, database, and image editor
     To run: Menu -> Office -> LibreOffice
     To run in terminal: libreoffice
+    To make it look and feel like Microsoft Office, see the "Libreoffice MS Theme" app!
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/LibrePCB/icon-64.png height=32> ***[LibrePCB](https://github.com/Botspot/pi-apps/tree/master/apps/LibrePCB)***
 https://librepcb.discourse.group/t/how-to-install-librepcb-on-a-raspberry-pi/212<br />
