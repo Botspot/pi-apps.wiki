@@ -337,6 +337,14 @@ ARM32 ONLY
     
     LinuxCNC is software that runs on Linux, on most standard PCs, that can interpret G-code and run a CNC machine. It was originally developed on a milling machine, but support was added for lathes and many other types of machine. It can be used with mills, lathes, plasma cutters, routers, robots, and so on.
 
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/NixNote2/icon-64.png height=32> ***[NixNote2](https://github.com/Botspot/pi-apps/tree/master/apps/NixNote2)***
+https://github.com/baumgarr/Nixnote2 - Botspot<br />
+Package app
+
+    Take notes, organize your schedule, and save websites with this offline and open-source Evernote client.
+    To run: Menu -> Internet -> NixNote2
+    To run in a terminal: nixnote2
+
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Notepad%20++/icon-64.png height=32> ***[Notepad ++](https://github.com/Botspot/pi-apps/tree/master/apps/Notepad%20++)***
 https://notepad-plus-plus.org/ - App added to pi-apps by RPICoder<br />
 ARM32 ONLY
@@ -367,6 +375,15 @@ ARM32/ARM64
     
     To run: Menu -> Graphics -> OpenSCAD
     To run in a terminal: OpenSCAD.AppImage
+
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Pinta/icon-64.png height=32> ***[Pinta](https://github.com/Botspot/pi-apps/tree/master/apps/Pinta)***
+https://www.pinta-project.com/ - Botspot<br />
+Package app
+
+    A powerful painting program including numberous adjustments, drawing tools, multiple layers, and a flexible interface.
+    
+    To run: Menu -> Graphics -> Pinta
+    To run in a terminal: pinta
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Processing%20IDE/icon-64.png height=32> ***[Processing IDE](https://github.com/Botspot/pi-apps/tree/master/apps/Processing%20IDE)***
 https://processing.org/ - added by pi-dev500<br />
@@ -705,6 +722,14 @@ ARM32 ONLY
     This emulates the x86_32bit Linux version of Steam using Box86.
     To run: Menu -> Games -> Steam
 
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Steam%20Link/icon-64.png height=32> ***[Steam Link](https://github.com/Botspot/pi-apps/tree/master/apps/Steam%20Link)***
+Botspot<br />
+Package app
+
+    The Steam Link app brings desktop gaming to your Raspberry Pi. Just pair a controller to your device, connect to a computer running Steam on the same local network, and start playing your existing Steam games.
+    To run: Menu -> Games -> Steam Link
+    To run in a terminal: steamlink
+
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Stunt%20Rally/icon-64.png height=32> ***[Stunt Rally](https://github.com/Botspot/pi-apps/tree/master/apps/Stunt%20Rally)***
 http://stuntrally.tuxfamily.org/ - Compiled and packaged into a deb by Itai-Nelken.
 Added to pi-apps by Itai-Nelken.<br />
@@ -776,6 +801,19 @@ ARM32/ARM64
     
     To run: Menu -> Internet -> CloudBuddy
     To run in terminal: ~/cloudbuddy/main.sh
+
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Deluge/icon-64.png height=32> ***[Deluge](https://github.com/Botspot/pi-apps/tree/master/apps/Deluge)***
+https://www.deluge-torrent.org - Botspot<br />
+Package app
+
+    Lightweight BitTorrent client
+    Use this to download torrent files from the Internet. For example, you can download a Torrent version of Raspberry Pi OS.
+    
+    To run: Menu -> Internet -> Deluge
+    To run in a terminal: deluge-gtk
+    
+    Also see the Transmission app.
+    Note: Torrents can contain illegal material, like pirated movies or cracked games. You use Deluge at your own risk.
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Deskreen/icon-64.png height=32> ***[Deskreen](https://github.com/Botspot/pi-apps/tree/master/apps/Deskreen)***
 https://deskreen.com/ - Thanks to pavlobu and all contibuters for developing Deskreen.
@@ -879,6 +917,26 @@ ARM32/ARM64
     
     To run: Menu -> Internet -> Telegram Desktop
     To run from terminal: telegram-desktop
+
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Thunderbird/icon-64.png height=32> ***[Thunderbird](https://github.com/Botspot/pi-apps/tree/master/apps/Thunderbird)***
+https://www.thunderbird.net/features - Botspot<br />
+Package app
+
+    Email client with many features like a tabbed interface, smart spam filter, address book, search and filter tools, encryption, and numerous add-ons.
+    To run: Menu -> Internet -> Thunderbird
+    To run in a terminal: thunderbird
+
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Transmission/icon-64.png height=32> ***[Transmission](https://github.com/Botspot/pi-apps/tree/master/apps/Transmission)***
+https://transmissionbt.com - Botspot<br />
+Package app
+
+    Lightweight BitTorrent client
+    Use this to download torrent files from the Internet. For example, you can download a Torrent version of Raspberry Pi OS.
+    
+    To run: Menu -> Internet -> Transmission
+    
+    Also see the Deluge app.
+    Note: Torrents can contain illegal material, like pirated movies or cracked games. You use Transmission at your own risk.
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Web%20Apps/icon-64.png height=32> ***[Web Apps](https://github.com/Botspot/pi-apps/tree/master/apps/Web%20Apps)***
 https://itsfoss.com/web-app-manager-linux-mint/ - Phoenixbyrd for making it install successfully
@@ -1067,6 +1125,25 @@ ARM32/ARM64
     official vivaldi browser for arm linux.
 # Multimedia
 
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Audacious/icon-64.png height=32> ***[Audacious](https://github.com/Botspot/pi-apps/tree/master/apps/Audacious)***
+https://audacious-media-player.org/ - Botspot<br />
+Package app
+
+    Lightweight but flexible audio player
+    This is a playlist-style audio player, allowing you to drag folders and files to the list. It includes numerous audio effects, visualizations, and skins - even several Winamp ones!
+    To run: Menu -> Sound & Video -> Audacious
+    To run in a terminal: audacious
+
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Audacity/icon-64.png height=32> ***[Audacity](https://github.com/Botspot/pi-apps/tree/master/apps/Audacity)***
+https://www.audacityteam.org/ - Botspot<br />
+Package app
+
+    Easy-to-use audio editor with numerous features
+    Supports live-recording, import/export, editing, effects, plugins, visualizations, keyboard shurtcuts, and much more.
+    To run: Menu -> Sound & Video -> Audacity
+    To run in a terminal: audacity
+    Also see MuseScore2 and Sonic-Pi
+
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Bongo%20Cam/icon-64.png height=32> ***[Bongo Cam](https://github.com/Botspot/pi-apps/tree/master/apps/Bongo%20Cam)***
 https://github.com/kuroni/bongocat-osu - Install code made by Raspberry Pi News on Youtube
 Original app made by kuromi: https://github.com/kuroni/bongocat-osu<br />
@@ -1114,6 +1191,25 @@ ARM32/ARM64
     
     FreeTube has an interface similar to YouTube, but is slower and more innefficient than YouTubuddy. Try both and see which one you prefer!
     Disabling the compositor improves playback performance.
+
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Kodi/icon-64.png height=32> ***[Kodi](https://github.com/Botspot/pi-apps/tree/master/apps/Kodi)***
+https://kodi.tv/about - Botspot<br />
+Package app
+
+    Kodi is the ultimate entertainment center.
+    Kodi excels at:
+    - Movies
+    - TV Shows
+    - Music
+    - Photos
+    - Games
+    - Skins and add-ons
+    - Controllable with mouse, keyboard, web interface, smartphone apps, game controllers, and TV remotes
+    
+    To run: Menu -> Sound & Video -> Kodi
+    To run in a terminal: kodi
+    
+    To make this run on startup, consider using the Autostar app.
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/MuseScore/icon-64.png height=32> ***[MuseScore](https://github.com/Botspot/pi-apps/tree/master/apps/MuseScore)***
 https://musescore.org - Botspot<br />
@@ -1306,6 +1402,14 @@ ARM32/ARM64
     To run: Menu -> Accessories -> CommanderPi
     To run in a terminal: /home/pi/CommanderPi/src/start.sh
 
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Disk%20Usage%20Analyzer/icon-64.png height=32> ***[Disk Usage Analyzer](https://github.com/Botspot/pi-apps/tree/master/apps/Disk%20Usage%20Analyzer)***
+https://wiki.gnome.org/Apps/DiskUsageAnalyzer - Botspot<br />
+Package app
+
+    Ever wonder where you put that big file, or why your SD card is full? Now you can, with a glance at a pie chart.
+    To run: Menu -> System Tools -> Disk Usage Analyzer
+    To run in a terminal: baobab
+
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/FF%20Multi%20Converter/icon-64.png height=32> ***[FF Multi Converter](https://github.com/Botspot/pi-apps/tree/master/apps/FF%20Multi%20Converter)***
 https://sites.google.com/site/ffmulticonverter/ - Thanks to Crilum on GitHub for writing the scripts.
 Thanks to ilstad on GitHub and all Contributors for creating FF Multi Converter!<br />
@@ -1355,6 +1459,31 @@ ARM32/ARM64
     It brings pull requests, issues, and other GitHub concepts to the terminal next to where you are already working with git and your code.
     
     to run (terminal only): gh
+
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/GParted/icon-64.png height=32> ***[GParted](https://github.com/Botspot/pi-apps/tree/master/apps/GParted)***
+https://gparted.org - Botspot<br />
+Package app
+
+    Graphically manage disk partitions
+    With GParted you can resize, copy, and move partitions without data loss, enabling you to:
+    - Grow or shrink your C: drive
+    - Create space for new operating systems
+    - Attempt data rescue from lost partitions
+    
+    To run: Menu -> System Tools -> GParted
+    To run in a terminal: sudo gparted
+
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Guake%20Terminal/icon-64.png height=32> ***[Guake Terminal](https://github.com/Botspot/pi-apps/tree/master/apps/Guake%20Terminal)***
+http://guake-project.org/ - Botspot<br />
+ARM32/ARM64
+
+    Guake is a top-down terminal, inspirated by the famous terminal used in Quake.
+    
+    You can show and hide your terminal with a single key stroke, execute a command, and then go back to your previous task without breaking your workflow.
+    
+    To run: Press F12. (Guake runs automatically on startup)
+    To run manually: Menu -> System Tools -> Guake Terminal
+    To run in a terminal: guake
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Https%20File%20Server/icon-64.png height=32> ***[Https File Server](https://github.com/Botspot/pi-apps/tree/master/apps/Https%20File%20Server)***
 http://www.rejetto.com/hfs/?f=intro<br />
