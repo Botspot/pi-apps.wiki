@@ -755,6 +755,31 @@ ARM32/ARM64
     To run track editor: Menu -> Games -> Stunt Rally Track Editor
     To run in terminal: sr-editor
     
+
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Unciv/icon-64.png height=32> ***[Unciv](https://github.com/Botspot/pi-apps/tree/master/apps/Unciv)***
+https://github.com/yairm210/Unciv - Added by Md. Touhidur Rahman
+  Github: https://github.com/touhidurrr
+  Website: https://touhidur.xyz
+
+Temurin Installation Script by theofficialgman
+  Github: https://github.com/theofficialgman
+
+Enhanced Descriptions and Script Reviews by cycool29
+  Github: https://github.com/cycool29
+
+Tested by Botspot
+  Github: https://github.com/Botspot<br />
+ARM32/ARM64
+
+    An open-source, mod-friendly Android+Desktop remake of Civ V
+    
+    A reimplementation of the most famous civilization-building game ever—fast,
+    small, no ads, free forever!
+    
+    Build your civilization, research technologies, expand your cities and
+    defeat your foes!
+    
+    To run: Menu -> Games -> Unciv
 # Internet
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Angry%20IP%20scanner/icon-64.png height=32> ***[Angry IP scanner](https://github.com/Botspot/pi-apps/tree/master/apps/Angry%20IP%20scanner)***
