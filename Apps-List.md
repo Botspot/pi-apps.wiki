@@ -982,12 +982,17 @@ With help from chills340 on Discord
 Script edits made by Botspot. Botspot was unable to login and test everything though.<br />
 ARM32 ONLY
 
-    WeChat is a Chinese multi-purpose messaging and social media app.
+    WeChat is a Chinese multi-purpose instant messaging, social media and mobile payment app developed by Tencent. 
+    
+    It was first released in 2011, it became the world's largest standalone mobile app in 2018, with over 1 billion monthly active users.
+    WeChat provides text messaging, hold-to-talk voice messaging, broadcast (one-to-many) messaging, video conferencing, video games, sharing of photographs and videos and location sharing.
     
     WeChat Desktop App:
     - Run with box86 and wine
     - Smooth performance
     - Everything from gifs to emojis to images all work
+    
+    To run: Menu -> Internet -> WeChat
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/WhatsApp/icon-64.png height=32> ***[WhatsApp](https://github.com/Botspot/pi-apps/tree/master/apps/WhatsApp)***
 no website - Apps compiled using Nativefier and scripts written by Itai-Nelken
