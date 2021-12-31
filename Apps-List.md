@@ -1547,7 +1547,7 @@ ARM32 ONLY
     Or, you can enable port forwarding on your router so that anyone on the Internet can download your files.
     This app uses Wine to run a windows exe file.
     
-    To launch: Menu -> Applications -> 
+    To launch: Menu -> Applications -> HTTPS File Server
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Imager/icon-64.png height=32> ***[Imager](https://github.com/Botspot/pi-apps/tree/master/apps/Imager)***
 https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility - Botspot<br />
