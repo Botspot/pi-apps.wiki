@@ -1174,9 +1174,9 @@ https://github.com/chunky-milk/pi-bashscripts-files/tree/main/vivaldi
 Icon, description, and everything else required by pi-apps by Itai-Nelken<br />
 ARM32/ARM64
 
-    Fast. private browser with unique features.
+    Fast, private browser with unique features.
     
-    official vivaldi browser for arm linux.
+    Official Vivaldi browser for ARM Linux.
 # Multimedia
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Audacious/icon-64.png height=32> ***[Audacious](https://github.com/Botspot/pi-apps/tree/master/apps/Audacious)***
