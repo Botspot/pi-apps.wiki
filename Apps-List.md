@@ -648,8 +648,7 @@ ARM32/ARM64
     To run: Menu -> Games -> Minecraft Launcher
     To run in a terminal: ~/lunarassets/lunarclient.AppImage
     
-    
-    NOTE: For best performance (60 FPS+), we recommend a older version like 1.12.2 or 1.8
+    NOTE: For best performance (60 FPS+), we recommend an older version of Minecraft like 1.12.2 or 1.8
     
     Why lunar?
     - It's easy to use and to setup.
@@ -657,6 +656,8 @@ ARM32/ARM64
     - It supports Microsoft and Mojang accounts.
     - This fork of Lunar for ARM includes Optifine, automatically switches lwjgl libraries (for playing older versions), and includes other optimizations by default.
     - It's easy to install in a self contained AppImage.
+    
+    Need help? Please open an issue on this repository: https://github.com/gl91306/lunar
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Minecraft%20Java%20MultiMC5/icon-64.png height=32> ***[Minecraft Java MultiMC5](https://github.com/Botspot/pi-apps/tree/master/apps/Minecraft%20Java%20MultiMC5)***
 https://github.com/cobalt2727/L4T-Megascript/blob/master/scripts/games_and_emulators/minecraft_java_multimc.sh - Install script written by theofficialgman based on the version for the L4T Megascript<br />
