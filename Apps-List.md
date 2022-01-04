@@ -1283,6 +1283,20 @@ ARM32/ARM64
     To run: Menu -> Sound & Video -> OBS Studio
     To run in a terminal: obs
 
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/SimpleScreenRecorder/icon-64.png height=32> ***[SimpleScreenRecorder](https://github.com/Botspot/pi-apps/tree/master/apps/SimpleScreenRecorder)***
+https://www.maartenbaert.be/simplescreenrecorder/ - App Made by: MaartenBaert
+Suggestion from Kolpix<br />
+Package app
+
+    Feature-rich screen recorder for X11 and OpenGL
+    Simple Screen Recorder is, despite its name, an actually feature-rich screen recorder. The name reflects the fact that it is simple to use unlike many other free screen recording applications available. It can be easily configured to start recording from an intuitive wizard-like interface.
+    
+    It can record the entire screen or part of it directly.  The recording can be paused and resumed at any time. Many different file formats and codecs are supported. To perform an X11 recording, all it takes is selecting an area on the root window with the mouse, choosing an output file and pressing record, either by using the mouse or using a hotkey.
+    
+    It has a Qt-based graphical user interface.
+    
+    Its complexity becomes apparent in its powerful features. It allows one to record X11 screen areas and fullscreen OpenGL applications including sound supporting both ALSA, PulseAudio, JACK and OSS. It uses libavformat to encode the recorded material into a variety of video formats. Scaling the recorded video is possible as well as configuring the encoding quality for the codec chosen directly from the user interface.
+
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Sonic%20Pi/icon-64.png height=32> ***[Sonic Pi](https://github.com/Botspot/pi-apps/tree/master/apps/Sonic%20Pi)***
 https://sonic-pi.net/#rp<br />
 ARM32 ONLY
