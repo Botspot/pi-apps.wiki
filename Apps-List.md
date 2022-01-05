@@ -796,6 +796,8 @@ ARM32/ARM64
     Extensible with many data fetchers,
     Provides command-line interface,
     Free and open-source.
+    
+    Warning, using this improperly may get you in a lot of trouble. Be sure you're within legal limits.
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/AnyDesk/icon-64.png height=32> ***[AnyDesk](https://github.com/Botspot/pi-apps/tree/master/apps/AnyDesk)***
 https://anydesk.com/en/downloads/raspberry-pi - @fabianmendes just brought it to the pi-apps.<br />
@@ -857,9 +859,10 @@ https://github.com/SpacingBat3/WebCord/ - Discord app by SpacingBat3<br />
 ARM32/ARM64
 
     Fast Discord client for ARM that mimics the official Discord client.
+    The app runs independent to chromium and can be hidden to the system tray unlike other solutions out there.
     To run: Menu -> Internet -> WebCord.
     To run in a terminal: webcord
-    The app runs independent to chromium and can be hidden to the system tray unlike other solutions out there.
+    This client is not officially provided or supported by Discord and technically violates ToS, use at your own risk
     Made by SpacingBat3 on Github with care :)
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Email%20Checker/icon-64.png height=32> ***[Email Checker](https://github.com/Botspot/pi-apps/tree/master/apps/Email%20Checker)***
@@ -1088,6 +1091,7 @@ ARM32 ONLY
     Chromium 65, 72, 74, 78, 84, 86, 88, 92, and 95.
     Uninstall the app to go back to the latest Chromium version available.
     Beware that downgrading Chromium versions can mess up your config folder. To be safe, this app makes a backup of Chromium's config folder. When uninstalling, you will have the opportunity to restore the backup config folder.
+    Using older browser versions can be a security risk, proceed with caution.
     
     All deb files are downloaded from https://archive.raspberrypi.org/debian/pool/main/c/chromium-browser
 
