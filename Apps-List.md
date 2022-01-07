@@ -1593,7 +1593,7 @@ ARM32/ARM64
     Mission Planner is a free, open-source ground station for communicating with autonomous aircraft, vehicles, or boats running Ardupilot firmware. It's used to monitor such vehicles, view logs, and create waypoint missions.
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/More%20RAM/icon-64.png height=32> ***[More RAM](https://github.com/Botspot/pi-apps/tree/master/apps/More%20RAM)***
-Botspot<br />
+https://forums.raspberrypi.com/viewtopic.php?t=327238 - Botspot<br />
 ARM32/ARM64
 
     Of course Pi-Apps lets you download more RAM!
