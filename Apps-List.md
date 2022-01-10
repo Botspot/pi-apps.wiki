@@ -183,6 +183,16 @@ ARM32/ARM64
     To run: Menu -> Programming -> BlockPi
     To run in a terminal: /opt/BlockPi/blockpi
 
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/BlueJ%20Java%20IDE/icon-64.png height=32> ***[BlueJ Java IDE](https://github.com/Botspot/pi-apps/tree/master/apps/BlueJ%20Java%20IDE)***
+https://bluej.org - open-sorcerer64<br />
+Package app
+
+    A simple but powerful Java IDE.
+    
+    BlueJ is an integrated development environment for the Java programming language, developed mainly for educational purposes.
+    
+    To run: Menu -> Programming -> BlueJ Java IDE
+
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Boxy%20SVG/icon-64.png height=32> ***[Boxy SVG](https://github.com/Botspot/pi-apps/tree/master/apps/Boxy%20SVG)***
 https://github.com/Botspot/Boxy-SVG-RPi - Shout-out to ItzCutePikachu for figuring out how to remove the annoying "Boxy SVG will stop working" pop-up from the javascript.<br />
 ARM32/ARM64
@@ -1638,6 +1648,17 @@ Package app
     Feature-rich file manager for the GNOME desktop
     To run: Menu -> Accessories -> Nautilus
     To run in terminal: nautilus
+
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Nemo/icon-64.png height=32> ***[Nemo](https://github.com/Botspot/pi-apps/tree/master/apps/Nemo)***
+https://github.com/linuxmint/nemo - open-sorcerer64
+linuxmint<br />
+Package app
+
+    File Manager with loads of features
+    
+    
+    To run: Menu -> Accessories -> Files
+    To run in terminal: nemo
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Node.js/icon-64.png height=32> ***[Node.js](https://github.com/Botspot/pi-apps/tree/master/apps/Node.js)***
 https://nodesource.com/ - Script by ilobilo
