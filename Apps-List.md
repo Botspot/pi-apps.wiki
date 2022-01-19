@@ -695,6 +695,28 @@ ARM32/ARM64
     This supports all currently released versions of minecraft.
     
     Note: MultiMC5 github/discord does support this CUSTOM BUILD, any issues should be directed to the Pi-Apps Discord, Forum Post, or Pi-Apps github issues.
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Minecraft%20Java%20Server/icon-64.png height=32> ***[Minecraft Java Server](https://github.com/Botspot/pi-apps/tree/master/apps/Minecraft%20Java%20Server)***
+https://mcversions.net/ - Thanks to:
+Mojang for creating the Minecraft server.
+theofficialgman who wrote the script
+GYKGAMER for the initial idea/implementation
+Crilum for bugtesting<br />
+ARM32/ARM64
+
+    This is a simple tool to create a Minecraft server of whatever version you choose.
+    
+    You can play over your local network
+    
+    Minecraft Server for the Raspberry Pi
+    To run: Menu -> Games -> Minecraft Java Server
+    Attach to a server in the background with: screen -r Minecraft_Server
+    Detach from a running server session with: CTRL+A then D
+    To start from a terminal: sudo systemctl start minecraft-server
+    To stop the server: sudo systemctl stop minecraft-server
+    To start on automatically on boot and stop on shutdown: sudo systemctl enable minecraft-server
+    
+    Temurin (Adoptium) or AdoptOpenJDK Java 8/16/17 apt repos are used in this installer for compatibility.
+
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Minecraft%20Pi%20(Modded)/icon-64.png height=32> ***[Minecraft Pi (Modded)](https://github.com/Botspot/pi-apps/tree/master/apps/Minecraft%20Pi%20(Modded))***
 https://discord.com/invite/aDqejQGMMy - Game mods and jMCPIL made by TheBrokenRail#5376 on Discord
 gMCPIL made by Alvarito050506#8207 on Discord
