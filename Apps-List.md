@@ -928,6 +928,24 @@ Package app
     To run in terminal: filezilla
     Note: For more cloud-storage, see the CloudBuddy app.
 
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/HTTrack%20Website%20Copier/icon-64.png height=32> ***[HTTrack Website Copier](https://github.com/Botspot/pi-apps/tree/master/apps/HTTrack%20Website%20Copier)***
+https://httrack.com - Thanks to:
+ - Xavier Roche and all contributors for creating HTTrack!
+ - Thanks to Crilum on GitHub for adding HTTrack to Pi-Apps!<br />
+Package app
+
+    HTTrack is a free and easy-to-use offline browser utility.
+    
+    It allows you to download a World Wide Web site from the Internet to a local directory, building recursively all directories, getting HTML, images, and other files from the server to your computer. HTTrack arranges the original site's relative link-structure. Simply open a page of the "mirrored" website in your browser, and you can browse the site from link to link, as if you were viewing it online. HTTrack can also update an existing mirrored site, and resume interrupted downloads. HTTrack is fully configurable, and has an integrated help system. 
+    
+    This will also install WebHTTrack, which is a graphical version of HTTrack that uses a locally served website as a GUI.
+    
+    To run HTTrack:
+    Run from Terminal: httrack
+    
+    To run WebHTTrack (graphical version of HTTrack):
+    Run from Terminal: webhttrack
+    Run from Menu: Menu -> Internet -> WebHTTrack Website Copier
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Lokinet/icon-64.png height=32> ***[Lokinet](https://github.com/Botspot/pi-apps/tree/master/apps/Lokinet)***
 https://wiki.oxen.io/wiki/Main_Page - This application is a product of ongoing research and various tool development of the Oxen Privacy Tech Foundation.
 https://optf.ngo/<br />
