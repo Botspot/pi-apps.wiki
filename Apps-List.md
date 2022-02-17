@@ -214,7 +214,7 @@ ARM32/ARM64
     To run: Menu -> Accessories -> Codex
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Cura/icon-64.png height=32> ***[Cura](https://github.com/Botspot/pi-apps/tree/master/apps/Cura)***
-https://community.ultimaker.com/topic/28746-experimental-cura-build-for-raspberry-pi-4-now-available/<br />
+https://github.com/smartavionics/Cura<br />
 ARM32/ARM64
 
     Takes a 3D model and slices it for use in a 3D printer.
@@ -1107,6 +1107,9 @@ ARM32/ARM64
     This is the full desktop app, so you can do virtual backgrounds and Gallery View!
     This works by running the 32-bit x86 Zoom Linux app inside the box86 emulator.
     Performance is good enough on the Pi4. Turning off HD video in Zoom's settings is recommended.
+    
+    To run: Menu -> Internet -> Zoom
+    To run in a terminal: ~/zoom/runzoom.sh
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Zoom%20PWA/icon-64.png height=32> ***[Zoom PWA](https://github.com/Botspot/pi-apps/tree/master/apps/Zoom%20PWA)***
 https://github.com/Botspot/zoom-pwa - Botspot<br />
@@ -1462,7 +1465,7 @@ ARM32/ARM64
     - Launch your favorite apps on boot so they are ready to use sooner.
     - See what other apps have added autostart entries, and customize/disable them.
     
-    To run: Menu -> Accessories -> AutoStar
+    To run: Menu -> Preferences -> AutoStar
     To run in terminal: ~/autostar/main.sh
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/BalenaEtcher/icon-64.png height=32> ***[BalenaEtcher](https://github.com/Botspot/pi-apps/tree/master/apps/BalenaEtcher)***
