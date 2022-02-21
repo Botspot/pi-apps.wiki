@@ -1185,7 +1185,7 @@ Package app
     To run: Menu  -> Internet -> Epiphany Web Browser
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Firefox%20Rapid%20Release/icon-64.png height=32> ***[Firefox Rapid Release](https://github.com/Botspot/pi-apps/tree/master/apps/Firefox%20Rapid%20Release)***
-Scripts made by chunky-milk
+https://firefox.com - Scripts made by chunky-milk
 Added to Pi-Apps by Tejas Singh YT
 Original Web-Browser made by Mozilla Foundation.<br />
 ARM32/ARM64
@@ -1738,7 +1738,7 @@ ARM32/ARM64
     As usual, this app will keep it updated.
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Pi-Apps%20Terminal%20Plugin%20(bash)/icon-64.png height=32> ***[Pi-Apps Terminal Plugin (bash)](https://github.com/Botspot/pi-apps/tree/master/apps/Pi-Apps%20Terminal%20Plugin%20(bash))***
-Created and added to pi-apps by Itai-Nelken<br />
+https://github.com/Itai-Nelken/PiApps-terminal_bash-edition - Created and added to pi-apps by Itai-Nelken<br />
 ARM32/ARM64
 >
     Pi-apps terminal is a script that lets you use pi-apps from the terminal, its written in bash.
@@ -1789,7 +1789,7 @@ ARM32/ARM64
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/piKiss/icon-64.png height=32> ***[piKiss](https://github.com/Botspot/pi-apps/tree/master/apps/piKiss)***
 https://github.com/jmcerrejon/PiKISS<br />
-ARM32 ONLY
+ARM32/ARM64
 >
     A bunch of scripts with a menu to make your life easier. 
     To run: Menu -> System Tools -> PiKiss
