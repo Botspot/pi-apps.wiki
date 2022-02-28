@@ -910,6 +910,14 @@ ARM32/ARM64
     
     
 
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Cawbird/icon-64.png height=32> ***[Cawbird](https://github.com/Botspot/pi-apps/tree/master/apps/Cawbird)***
+https://ibboard.co.uk/cawbird/ - IBBoard for continuously developing Cawbird.<br />
+ARM32/ARM64
+>
+    Cawbird is a fork of the Corebird GTK Twitter client that continues to work with Twitter.
+    
+    Cawbird works with the new APIs and includes a few fixes and modifications that have historically been patched in to IBBoard's custom Corebird build on his personal Open Build Service account.
+
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/CloudBuddy/icon-64.png height=32> ***[CloudBuddy](https://github.com/Botspot/pi-apps/tree/master/apps/CloudBuddy)***
 https://github.com/Botspot/cloudbuddy - Botspot made, Botspot added.<br />
 ARM32/ARM64
