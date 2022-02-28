@@ -321,6 +321,17 @@ ARM32 ONLY
     
     This program runs extremely well on RPi. The only problem I (Botspot) could find was the sound effects don't work.
 
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/LibreCAD/icon-64.png height=32> ***[LibreCAD](https://github.com/Botspot/pi-apps/tree/master/apps/LibreCAD)***
+https://librecad.org/ - @Jai-JAP for adding this app to pi-apps<br />
+Package app
+>
+    Open Source 2D-CAD
+    LibreCAD is a free Open Source CAD application for Windows, Apple and Linux. Support and documentation are free from our large, dedicated community of users, contributors and developers.
+    
+    Documentation available at: https://dokuwiki.librecad.org/doku.php
+    
+    To run: Menu -> Graphics -> LibreCAD
+
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/LibreOffice/icon-64.png height=32> ***[LibreOffice](https://github.com/Botspot/pi-apps/tree/master/apps/LibreOffice)***
 https://www.libreoffice.org - Botspot<br />
 Package app
@@ -1808,19 +1819,6 @@ ARM32/ARM64
     PiGro is a program designed to make all Debian-based distributions easier to use on the Pi.
     The most common terminal commands can be executed with one click.
 
-### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/piKiss/icon-64.png height=32> ***[piKiss](https://github.com/Botspot/pi-apps/tree/master/apps/piKiss)***
-https://github.com/jmcerrejon/PiKISS<br />
-ARM32/ARM64
->
-    A bunch of scripts with a menu to make your life easier. 
-    To run: Menu -> System Tools -> PiKiss
-    To run in a terminal: ~/piKiss/piKiss.sh
-     ∙ Easy system configuration
-     ∙ Ability to install your favourite games like Half Life
-     ∙ Emulators galore!
-     ∙ Install apps like OBS and Cool-Retro-Term!
-     ∙ AND MUCH MORE!
-
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/PiKISS%20GUI/icon-64.png height=32> ***[PiKISS GUI](https://github.com/Botspot/pi-apps/tree/master/apps/PiKISS%20GUI)***
 https://github.com/Jai-JAP/PiKISS-GUI - @krishenriksen on Github for creating PiKISS-GUI.
 @Jai-JAP on Github for modifying the app to add semi-automated app syncs from piKISS & adding this app to Pi-Apps.<br />
@@ -1835,6 +1833,19 @@ ARM32/ARM64
     Run: Menu -> Accessories -> PiKISS GUI Sync Apps
     (or)
     From terminal run: ~/local/share/pikiss-gui/getapps.sh
+
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/piKiss/icon-64.png height=32> ***[piKiss](https://github.com/Botspot/pi-apps/tree/master/apps/piKiss)***
+https://github.com/jmcerrejon/PiKISS<br />
+ARM32/ARM64
+>
+    A bunch of scripts with a menu to make your life easier. 
+    To run: Menu -> System Tools -> PiKiss
+    To run in a terminal: ~/piKiss/piKiss.sh
+     ∙ Easy system configuration
+     ∙ Ability to install your favourite games like Half Life
+     ∙ Emulators galore!
+     ∙ Install apps like OBS and Cool-Retro-Term!
+     ∙ AND MUCH MORE!
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Pi%20Power%20Tools/icon-64.png height=32> ***[Pi Power Tools](https://github.com/Botspot/pi-apps/tree/master/apps/Pi%20Power%20Tools)***
 https://github.com/Botspot/Pi-Power-Tools<br />
