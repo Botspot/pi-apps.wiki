@@ -66,8 +66,7 @@ The Arduino app was quite simple because it already included its own installatio
 `install_packages package1 /path/to/package2.deb https://example.com/package3.deb package4-* || exit 1`<br>
 That ⏫ is roughly equivalent to something like `sudo apt update && sudo apt install -y package1 package2 package3 || exit 1`  
 And to **remove** all packages your app installed earlier:  
-`"${DIRECTORY}/purge-installed" "$(dirname "$0")" || exit 1`  
-In case you were wondering, the `pkg-install` and `purge-installed` scripts know which app is running them thanks to the `"$(dirname "$0")"` portion.  
+`purge_packages || exit 1`  
  - Shortcut: create small text files using `echo` inside the install script. Many scripts use this technique to create menu button files:
 ```
 echo "[Desktop Entry]
@@ -92,18 +91,26 @@ It should **undo all changes** made during installation, with one exception: uni
 Here's the Arduino app's `uninstall` script. ⏬
 ```bash
 #!/bin/bash
-arduino-1.8.13/uninstall.sh
-sudo arduino-1.8.13/uninstall.sh
-rm -rf arduino-1.8.13
+VERSION=arduino-1.8.19
+
+if [ -f "$HOME/.local/share/$VERSION/uninstall.sh" ]; then
+  sudo $HOME/.local/share/$VERSION/uninstall.sh || error "Failed to run Arduino uninstall script!"
+  rm -rf $HOME/.local/share/$VERSION || error "Failed to remove $HOME/.local/share/$VERSION folder"
+elif [ -f "$HOME/.local/share/$VERSION/install.sh" ]; then
+  #there is an option to uninstall Arduino in its install script, if uninstall script not found, use sudo $VERSION/install.sh -u instead
+  sudo $HOME/.local/share/$VERSION/install.sh -u || error "Failed to run sudo ~/.local/share/$VERSION/install.sh -u"
+  rm -rf $HOME/.local/share/$VERSION || error "Failed to remove $HOME/.local/share/$VERSION folder"
+else
+  echo "WARNING: Arduino's install and uninstall script were not found! Most likely it was never fully installed. Removing $HOME/.local/share/$VERSION folder..."
+  rm -rf $HOME/.local/share/$VERSION || error "Failed to remove $HOME/.local/share/$VERSION folder"
+fi
 ```
-You may notice that the `DIRECTORY=` and `function error` lines are missing. ⏫ In this case, leaving them out is fine, but it's bad form. Updating the Arduino app now would trigger an unneeded pop-up for all users, so it stays as-is.  
 Script explanation:  
 - These run scripts that have resided in Arduino's folder. ⏬ They will remove the menu buttons for us and take care of most of the uninstall process.  
 ```
-arduino-1.8.13/uninstall.sh
-sudo arduino-1.8.13/uninstall.sh
+sudo $HOME/.local/share/$VERSION/uninstall.sh
 ```
-- And this will delete the Arduino folder. ⏬
+- And this will delete the Arduino folder if the uninstall and install scripts are not found. ⏬
 ```
-rm -rf arduino-1.8.13
+rm -rf $HOME/.local/share/$VERSION
 ```
