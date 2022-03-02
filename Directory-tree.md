@@ -12,9 +12,9 @@
 ![main window](https://github.com/Botspot/pi-apps/blob/master/icons/screenshots/main%20window.png?raw=true)
    - `install` This script is used to install Pi-Apps. Adds a couple menu launchers, and makes sure YAD is installed.
    - `manage` This script handles installing, uninstalling, and updating Apps. It does not check or update any files outside the `apps/` directory.
-   - `pkg-install` If an App requires some `apt` packages in order to run, its `install` script will run `pkg-install`. Pkg-install records which app installed what (in the installed-packages folder BTW), so when you uninstall an App, those packages will be removed.
+   - `install_packages` If an App requires some `apt` packages in order to run, its `install` script will run the `install_packages` function. install_packages records which app installed what (using a dummy deb file based on the hash of the app name), so when you uninstall an App, those packages will be removed.
    - `preload` This script generates the app list for the `gui` script. If no files have been modified since last launch, `preload` won't regenerate the app list, but instead will return a previously saved version of the list. This approach reduces Pi-Apps's launch time by around 1 second.
-   - `purge-installed` This does exactly the opposite of `pkg-install` This script is run when an App is being uninstalled. Purge-installed will uninstall all packages the app installed.
+   - `purge_packages` This does exactly the opposite of `install_packages` This function is run when an App is being uninstalled. purge_packages will uninstall all packages the app installed.
    - `README.md` The main description of Pi-Apps.
    - `settings` This GUI script is executed when you launch 'Pi-Apps Settings' from the Menu.  
 ![settings](https://github.com/Botspot/pi-apps/blob/master/icons/screenshots/settings.png?raw=true)
