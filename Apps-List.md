@@ -801,7 +801,8 @@ MultiMC5 supports minecraft versions from the old beta/alphas all the way up to 
 A custom meta repo is used for arm32 and arm64 to provide lwjgl 2.9.4, 3.1.2(fake), 3.1.6, 3.2.1, 3.2.2, and 3.2.3(unused) native libraries. (https://github.com/theofficialgman/meta-multimc)
 This supports all currently released versions of minecraft.
 
-Note: MultiMC5 github/discord does support this CUSTOM BUILD, any issues should be directed to the Pi-Apps Discord, Forum Post, or Pi-Apps github issues.```
+Note: MultiMC5 github/discord does support this CUSTOM BUILD, any issues should be directed to the Pi-Apps Discord, Forum Post, or Pi-Apps github issues.
+```
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Minecraft%20Java%20Server/icon-64.png height=32> ***[Minecraft Java Server](https://github.com/Botspot/pi-apps/tree/master/apps/Minecraft%20Java%20Server)***
 https://serverjars.com - Thanks to:
@@ -1081,7 +1082,8 @@ Run from Terminal: httrack
 
 To run WebHTTrack (graphical version of HTTrack):
 Run from Terminal: webhttrack
-Run from Menu: Menu -> Internet -> WebHTTrack Website Copier```
+Run from Menu: Menu -> Internet -> WebHTTrack Website Copier
+```
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Lokinet/icon-64.png height=32> ***[Lokinet](https://github.com/Botspot/pi-apps/tree/master/apps/Lokinet)***
 https://wiki.oxen.io/wiki/Main_Page - This application is a product of ongoing research and various tool development of the Oxen Privacy Tech Foundation.
@@ -1219,7 +1221,8 @@ A simple Whatsapp Web chromium webapp wrapped in electron with nativefier.
 it has a tray icon, so it doesn't take space on the taskbar, but keeps running in the background.
 
 To run:
-menu>internet>Whatsapp Web```
+menu>internet>Whatsapp Web
+```
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Xtreme%20Download%20Manager/icon-64.png height=32> ***[Xtreme Download Manager](https://github.com/Botspot/pi-apps/tree/master/apps/Xtreme%20Download%20Manager)***
 https://xtremedownloadmanager.com<br />
@@ -1890,7 +1893,8 @@ How do I know if it's working? There are a few ways to check.
 
 What about Novaspirit Tech's popular ZRAM tutorial from a few years ago? Is this app better? Yes. First, Novaspirit created four swapdisks, while only one is necessary. Also, he used LZ4 compression, while this app uses the new ZSTD compression algorithm. (ZSTD is slightly slower than LZ4, but its compression ratio is far better) Also, he didn't tweak any kernel parameters, severaly limiting ZRAM's effectiveness.
 
-Overall, this app is designed to get the most out of ZRAM. Even if your Pi never uses all available RAM, installing this app will unlock more space for file-caching, thereby improving performance while reducing writes to the SD card.```
+Overall, this app is designed to get the most out of ZRAM. Even if your Pi never uses all available RAM, installing this app will unlock more space for file-caching, thereby improving performance while reducing writes to the SD card.
+```
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Nautilus/icon-64.png height=32> ***[Nautilus](https://github.com/Botspot/pi-apps/tree/master/apps/Nautilus)***
 https://wiki.gnome.org/Apps/Files - Botspot<br />
@@ -1968,7 +1972,8 @@ Available Arguments:
 "update"  Update pi-apps
 "gui"  Launches gui for pi-apps
 
-Run "pi-apps help" to get this information```
+Run "pi-apps help" to get this information
+```
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/PiGro/icon-64.png height=32> ***[PiGro](https://github.com/Botspot/pi-apps/tree/master/apps/PiGro)***
 https://github.com/actionschnitzel/PiGro-Aid-<br />
