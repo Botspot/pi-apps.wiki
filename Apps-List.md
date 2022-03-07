@@ -660,7 +660,7 @@ ARM32 ONLY
     To run in a terminal: ~/.fheroes2/fheroes2-rpi
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/LineRider/icon-64.png height=32> ***[LineRider](https://github.com/Botspot/pi-apps/tree/master/apps/LineRider)***
-https://github.com/RatherBeLunar/LRA-Community-Edition - Sussy-OS (rb24#0032), Cycool, and theofficialgman for writing the install script, Boštjan Čadež for the original https://linerider.com game.<br />
+https://github.com/Sussy-OS/LRA-Community-Edition - Sussy-OS (rb24#0032), Cycool, and theofficialgman for writing the install script, Boštjan Čadež for the original https://linerider.com game.<br />
 ARM32/ARM64
 >
     An Open Source spiritual successor to the flash game Line Rider
