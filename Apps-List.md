@@ -1845,6 +1845,24 @@ This app uses Wine to run a windows exe file.
 To launch: Menu -> Applications -> HTTPS File Server
 ```
 
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Hyper/icon-64.png height=32> ***[Hyper](https://github.com/Botspot/pi-apps/tree/master/apps/Hyper)***
+https://hyper.is - Thanks to:
+ - vercel and all contributors for creating Hyper!
+ - @Jai-JAP on GitHub for armv7l build & fixing arm64 build
+ - @Crilum on GitHub for the simple scripts<br />
+ARM32/ARM64
+```
+A modern electron terminal
+
+Hyper is an Electron-based terminal.
+ - Built on HTML/CSS/JS
+ - Fully extensible
+ - Install themes and plugins from the command line
+
+Run from Terminal: hyper
+Run from Menu: Menu -> Accessories -> Hyper
+```
+
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Imager/icon-64.png height=32> ***[Imager](https://github.com/Botspot/pi-apps/tree/master/apps/Imager)***
 https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility - Botspot<br />
 Package app
