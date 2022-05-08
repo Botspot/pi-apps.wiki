@@ -1819,6 +1819,17 @@ Find out today with Geekbench 5.
 To run in terminal: geekbench
 ```
 
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Github%20Desktop/icon-64.png height=32> ***[Github Desktop](https://github.com/Botspot/pi-apps/tree/master/apps/Github%20Desktop)***
+https://desktop.github.com/ - Added to pi-apps and compiled by theofficialgman<br />
+ARM32/ARM64
+```
+Github Desktop is a GUI git client.
+Focus on what matters instead of fighting with Git. Whether you're new to Git or a seasoned user, GitHub Desktop simplifies your development workflow.
+
+Run from Menu: Menu -> Accessories -> Github Desktop
+Run from Terminal: github-desktop
+```
+
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Github-CLI/icon-64.png height=32> ***[Github-CLI](https://github.com/Botspot/pi-apps/tree/master/apps/Github-CLI)***
 https://cli.github.com/ - Added to pi-apps by Itai-Nelken<br />
 ARM32/ARM64
