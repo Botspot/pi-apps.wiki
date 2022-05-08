@@ -1519,6 +1519,23 @@ To run: Menu -> Sound & Video -> OBS Studio
 To run in a terminal: obs
 ```
 
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Reaper/icon-64.png height=32> ***[Reaper](https://github.com/Botspot/pi-apps/tree/master/apps/Reaper)***
+https://reaper.fm - Thanks to @Crilum on GitHub for adding this app to Pi-Apps<br />
+ARM32/ARM64
+```
+REAPER is a complete digital audio production application for computers, offering a full multitrack audio and MIDI recording, editing, processing, mixing and mastering toolset.
+REAPER supports a vast range of hardware, digital formats and plugins, and can be comprehensively extended, scripted and modified.
+
+REAPER's full, flexible feature set and renowned stability have found a home wherever digital audio is used: commercial and home studios, broadcast, location recording, education, science and research, sound design, game development, and more.
+
+From mission-critical professional environments to students' laptops, there is a single version of REAPER, fully featured with no artificial limitations. You can evaluate REAPER in full for 60 days. A REAPER license is affordably priced and DRM-free.
+
+This is a free 60-day trial of Reaper.
+
+To run from Teminal: reaper
+To run from Menu: Menu -> Sound and Video -> Reaper 
+```
+
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Renoise%20(Demo)/icon-64.png height=32> ***[Renoise (Demo)](https://github.com/Botspot/pi-apps/tree/master/apps/Renoise%20(Demo))***
 https://renoise.com - Thanks to:
  - Renoise developer for making Renoise, and providing Raspberry Pi builds!
