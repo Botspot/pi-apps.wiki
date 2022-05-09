@@ -243,6 +243,18 @@ To run: Menu -> Programming -> Ultimaker Cura
 To run in a terminal: ~/Cura.AppImage
 ```
 
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Dot%20Matrix/icon-64.png height=32> ***[Dot Matrix](https://github.com/Botspot/pi-apps/tree/master/apps/Dot%20Matrix)***
+https://github.com/lainsce/dot-matrix - Thanks to:
+ - @lainsce (Lains) on GitHub, as well as all the other contributors for creating Dot Matrix!
+ - @Crilum on GitHub for creating the scripts and submitting the app to Pi-Apps.<br />
+ARM64 ONLY
+```
+The glyph playground of creativity from simple lines
+
+Run from Menu: Menu -> Graphics -> Dot Matrix
+Run from Terminal: flatpak run io.github.lainsce.DotMatrix
+```
+
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Drawing/icon-64.png height=32> ***[Drawing](https://github.com/Botspot/pi-apps/tree/master/apps/Drawing)***
 https://github.com/maoschanz/drawing - Botspot<br />
 ARM32/ARM64
