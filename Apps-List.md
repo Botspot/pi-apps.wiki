@@ -226,6 +226,15 @@ Takes a 3D model and slices it for use in a 3D printer.
 ```
 # Creative Arts
 
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/BlockBench/icon-64.png height=32> ***[BlockBench](https://github.com/Botspot/pi-apps/tree/master/apps/BlockBench)***
+https://github.com/JannisX11/blockbench - JannisX11 (GitHub) for creating the program
+ryanfortner (GitHub) for writing scripts, and hosting the debs
+cycool29 (GitHub) for compiling debs<br />
+ARM32/ARM64
+```
+Blockbench is a free, modern model editor for low-poly and boxy models with pixel art textures. Models can be exported into standardized formats, to be shared, rendered, 3D-printed, or used in game engines. There are also multiple dedicated formats for Minecraft Java and Bedrock Edition with format-specific features.
+```
+
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Boxy%20SVG/icon-64.png height=32> ***[Boxy SVG](https://github.com/Botspot/pi-apps/tree/master/apps/Boxy%20SVG)***
 https://github.com/Botspot/Boxy-SVG-RPi - Shout-out to ItzCutePikachu for figuring out how to remove the annoying "Boxy SVG will stop working" pop-up from the javascript.<br />
 ARM32/ARM64
@@ -670,16 +679,6 @@ Build your civilization, research technologies, expand your cities and
 defeat your foes!
 
 To run: Menu -> Games -> Unciv
-```
-# Graphics
-
-### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/BlockBench/icon-64.png height=32> ***[BlockBench](https://github.com/Botspot/pi-apps/tree/master/apps/BlockBench)***
-https://github.com/JannisX11/blockbench - JannisX11 (GitHub) for creating the program
-ryanfortner (GitHub) for writing scripts, and hosting the debs
-cycool29 (GitHub) for compiling debs<br />
-ARM32/ARM64
-```
-Blockbench is a free, modern model editor for low-poly and boxy models with pixel art textures. Models can be exported into standardized formats, to be shared, rendered, 3D-printed, or used in game engines. There are also multiple dedicated formats for Minecraft Java and Bedrock Edition with format-specific features.
 ```
 # Internet
 
