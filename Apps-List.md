@@ -705,7 +705,9 @@ AnyDesk is the ultimate remote desktop solution for editing and maintaining a de
 Enjoy smooth and seamless remote operation of external computer systems.
 
 AnyDesk is free for private use and offers flexible license models for organizations.
-HOW TO RUN: JUST CLICK AND RUN.
+
+Run from Menu -> Internet -> AnyDesk
+Run from Terminal: anydesk
 ```
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/CloudBuddy/icon-64.png height=32> ***[CloudBuddy](https://github.com/Botspot/pi-apps/tree/master/apps/CloudBuddy)***
