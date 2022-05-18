@@ -2263,17 +2263,6 @@ To run: Menu -> Accessories -> PiSafe
 To run in a terminal: pisafe
 ```
 
-### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Raspi2png/icon-64.png height=32> ***[Raspi2png](https://github.com/Botspot/pi-apps/tree/master/apps/Raspi2png)***
-https://github.com/AndrewFromMelbourne/raspi2png<br />
-ARM32/ARM64
-```
-Takes a screenshot of the framebuffer.
-Useful for overlay applications, like Minecraft or VLC, as this will capture them properly.
-
-Run in a terminal: raspi2png
-The resulting image will be saved to /home/pi/snapshot.png
-```
-
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Scrcpy/icon-64.png height=32> ***[Scrcpy](https://github.com/Botspot/pi-apps/tree/master/apps/Scrcpy)***
 https://github.com/Genymobile/scrcpy<br />
 ARM32/ARM64
