@@ -1,4 +1,15 @@
 # 
+
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Neofetch/icon-64.png height=32> ***[Neofetch](https://github.com/Botspot/pi-apps/tree/master/apps/Neofetch)***
+https://github.com/dylanaraps/neofetch - App Credit: dylanaraps - (GitHub: https://github.com/dylanaraps)
+
+Added to Pi-Apps by nikoloiz - (GitHub: https://github.com/nikoloiz)<br />
+Package app
+```
+An aesthetically pleasing bash script to show system information.
+
+To run in terminal: 'neofetch'
+```
 # Appearance
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Color%20Emoji%20font/icon-64.png height=32> ***[Color Emoji font](https://github.com/Botspot/pi-apps/tree/master/apps/Color%20Emoji%20font)***
