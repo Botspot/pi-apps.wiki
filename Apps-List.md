@@ -1817,6 +1817,17 @@ To run: Menu -> System Tools -> GParted
 To run in a terminal: sudo gparted
 ```
 
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Neofetch/icon-64.png height=32> ***[Neofetch](https://github.com/Botspot/pi-apps/tree/master/apps/Neofetch)***
+https://github.com/dylanaraps/neofetch - App Credit: dylanaraps - (GitHub: https://github.com/dylanaraps)
+
+Added to Pi-Apps by nikoloiz - (GitHub: https://github.com/nikoloiz)<br />
+Package app
+```
+An aesthetically pleasing bash script to show system information.
+
+To run in terminal: 'neofetch'
+```
+
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Pi%20Power%20Tools/icon-64.png height=32> ***[Pi Power Tools](https://github.com/Botspot/pi-apps/tree/master/apps/Pi%20Power%20Tools)***
 https://github.com/Botspot/Pi-Power-Tools<br />
 ARM32/ARM64
