@@ -1397,6 +1397,21 @@ Simple YouTube search engine, downloader and player.
 ```
 # Office
 
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/AbiWord/icon-64.png height=32> ***[AbiWord](https://github.com/Botspot/pi-apps/tree/master/apps/AbiWord)***
+http://www.abisource.com/ -  open-sorcerer64<br />
+Package app
+```
+A free and open-source alternative to Microsoft Word.  
+
+AbiWord is a lightweight word processor compatible with a wide variety of file formats. It doesn't have all the bells and whistles of Microsoft Word or Libre Office's Writer, but it is more than enough for the average user.
+The source code is available at https://gitlab.gnome.org/World/AbiWord.
+
+NOTE: AbiWord uses .abw extension by default.
+
+To run: Menu -> Office -> Abiword.
+To run in terminal:  abiword.
+```
+
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Libreoffice%20MS%20theme/icon-64.png height=32> ***[Libreoffice MS theme](https://github.com/Botspot/pi-apps/tree/master/apps/Libreoffice%20MS%20theme)***
 https://github.com/Botspot/libreoffice-ms-theme - Botspot made this script and theme.<br />
 ARM32/ARM64
