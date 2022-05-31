@@ -355,6 +355,8 @@ https://github.com/davidk/PrusaSlicer-ARM.AppImage<br />
 ARM32/ARM64
 ```
 Takes a 3D model and slices it for use in a 3D printer.
+To run: Menu -> Programming -> PrusaSlicer
+To run in a terminal: ~/PrusaSlicer.AppImage
 ```
 # Games
 
