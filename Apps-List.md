@@ -2505,6 +2505,16 @@ To run the command-line interface in a terminal: ~/wor-flasher/install-wor.sh
 
 If you encounter problems, we recommend you run WoR-flasher in a terminal to catch any errors.
 ```
+
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Xfburn/icon-64.png height=32> ***[Xfburn](https://github.com/Botspot/pi-apps/tree/master/apps/Xfburn)***
+https://docs.xfce.org/apps/xfburn/start - @Rak1ta (GitHub)<br />
+Package app
+```
+Xfburn is a tool to help burning CDs and DVDs. It fits well in the Xfce Desktop Environment but can be used anywhere.
+
+To run: Menu -> Multimedia -> Xfburn
+To run in terminal: xfburn
+```
 # Tools/Emulation
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Box64/icon-64.png height=32> ***[Box64](https://github.com/Botspot/pi-apps/tree/master/apps/Box64)***
