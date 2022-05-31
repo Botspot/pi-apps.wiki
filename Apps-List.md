@@ -2225,6 +2225,8 @@ Features:
  - Hide SSID
  - Customize gateway IP address
  - Enable IEEE 80211n, IEEE 80211ac modes
+
+Note: Running Linux Wifi Hotspot from the Menu will turn on your Wifi, becuause trying to start a Hotspot with your Wifi off won't work.
 ```
 
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/More%20RAM/icon-64.png height=32> ***[More RAM](https://github.com/Botspot/pi-apps/tree/master/apps/More%20RAM)***
