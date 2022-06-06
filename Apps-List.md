@@ -1888,6 +1888,27 @@ An aesthetically pleasing bash script to show system information.
 To run in terminal: 'neofetch'
 ```
 
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Pika%20Backup/icon-64.png height=32> ***[Pika Backup](https://github.com/Botspot/pi-apps/tree/master/apps/Pika%20Backup)***
+https://github.com/sophie-h/pika-backup - Thanks to:
+ - @sophie-h on GitHUb for creating this app
+ - @Crilum on GitHub forr adding this app to Pi-Apps<br />
+ARM64 ONLY
+```
+An easy way to backup all your drives. 
+
+Doing backups the easy way. Plugin your USB drive and let the Pika do the rest for you.
+
+ - Create backups locally and remote
+ - Set a schedule for regular backups
+ - Save time and disk space because Pika
+ - Backup does not need to copy known data again
+ - Encrypt your backups
+ - List created archives and browse through their contents
+ - Recover files or folders via your file browser
+
+Pika Backup is designed to save your personal data and does not support complete system recovery. Pika Backup is powered by the well-tested BorgBackup software.
+```
+
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Pi%20Power%20Tools/icon-64.png height=32> ***[Pi Power Tools](https://github.com/Botspot/pi-apps/tree/master/apps/Pi%20Power%20Tools)***
 https://github.com/Botspot/Pi-Power-Tools<br />
 ARM32/ARM64
