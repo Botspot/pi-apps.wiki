@@ -1479,6 +1479,18 @@ To run: Menu -> Internet -> NixNote2
 To run in a terminal: nixnote2
 ```
 
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Notejot/icon-64.png height=32> ***[Notejot](https://github.com/Botspot/pi-apps/tree/master/apps/Notejot)***
+https://github.com/lainsce/notejot - Thanks to:
+ - @lainsce on GitHub for creating the app!
+ - @Crilum on GitHub for adding this app to Pi-Apps<br />
+ARM64 ONLY
+```
+A minimalist note-taking app with Markdown support
+
+Run from Menu: Menu -> Accessories -> Notejot
+Run from Terminal: flatpak run io.github.lainsce.Notejot
+```
+
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/WPS%20Office/icon-64.png height=32> ***[WPS Office](https://github.com/Botspot/pi-apps/tree/master/apps/WPS%20Office)***
 https://www.wps.com - Botspot figured out how to install WPS Office on PiOS64. (dependency handling)
 Botspot figured out how to install WPS Office on PiOS32. (chroot setup)<br />
