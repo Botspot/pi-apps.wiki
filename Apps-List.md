@@ -616,6 +616,15 @@ To make a crafting table, press "E" and then go to the Craft menu in the upper l
 Mouse scroll doesn't exist, you need to use your mouse to drag stuff like the crafting menu.
 ```
 
+### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/Pac-Man/icon-64.png height=32> ***[Pac-Man](https://github.com/Botspot/pi-apps/tree/master/apps/Pac-Man)***
+https://github.com/ebuc99/pacman - Pac-Man source code from ebuc99 on github https://github.com/ebuc99/pacman<br />
+ARM32/ARM64
+```
+Pac-Man clone in SLD2 and C/C++
+To run: Menu -> Games -> Pacman (SDL)
+To run in a terminal: pacman
+```
+
 ### <img src=https://github.com/Botspot/pi-apps/blob/master/apps/PPSSPP%20(PSP%20emulator)/icon-64.png height=32> ***[PPSSPP (PSP emulator)](https://github.com/Botspot/pi-apps/tree/master/apps/PPSSPP%20(PSP%20emulator))***
 http://ppsspp.org - Added to pi-apps by @ryanfortner (Github)<br />
 ARM32/ARM64
