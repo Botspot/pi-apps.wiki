@@ -654,6 +654,27 @@ A PSP emulator that can run PSP games in full HD and can upscale textures also.
 How to run: Menu > Games > PPSSPP
 ```
 
+### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Project%20OutFox/icon-64.png" height=32> ***[Project OutFox](https://github.com/Botspot/pi-apps/tree/master/apps/Project%20OutFox)***
+https://projectoutfox.com/ - All the hardworking stepmania contributors: https://github.com/stepmania/stepmania/graphs/contributors
+Project OutFox contributors: https://projectoutfox.com/about<br />
+ARM32/ARM64
+```
+Project OutFox is a free BUT CLOSED SOURCE, cross-platform rhythm game. It is a fork of the OPEN SOURCE game, StepMania. It supports common key-based rhythm game formats (including 4-panel and 5-panel dance games among others), as well as keyboard and dance pad controllers.
+It is customizable with user-made add-ons such as themes, and provides an integrated editor for creating your own simfiles.
+
+Project OutFox only comes with a couple of songs, so you are expected to add your own content! There are multiple websites out there for hosting songpacks, here is one of them: https://search.stepmaniaonline.net/
+There are also official Project OutFox packs here: https://projectoutfox.com/outfox-serenity
+
+To run: Menu -> Games -> Project OutFox
+To run in a terminal: ~/ProjectOutFox/*/OutFox
+
+How to customize Project OutFox (adding songpacks, theming, etc):
+https://outfox.wiki/user-guide/config/folders/
+
+Your User Data folder is where you place custom content (like songpacks):
+~/.project-outfox
+```
+
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Shattered%20Pixel%20Dungeon/icon-64.png" height=32> ***[Shattered Pixel Dungeon](https://github.com/Botspot/pi-apps/tree/master/apps/Shattered%20Pixel%20Dungeon)***
 https://shatteredpixel.com/ - Evan Debenham for his work on Shattered Pixel Dungeon and keeping it Open Source
 Watabou for the original Pixel Dungeon and making it Open Source<br />
@@ -683,6 +704,25 @@ Package app
 The Steam Link app brings desktop gaming to your Raspberry Pi. Just pair a controller to your device, connect to a computer running Steam on the same local network, and start playing your existing Steam games.
 To run: Menu -> Games -> Steam Link
 To run in a terminal: steamlink
+```
+
+### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/StepMania/icon-64.png" height=32> ***[StepMania](https://github.com/Botspot/pi-apps/tree/master/apps/StepMania)***
+https://www.stepmania.com/ - All the hardworking stepmania contributors: https://github.com/stepmania/stepmania/graphs/contributors<br />
+ARM32/ARM64
+```
+StepMania is a free and open source, cross-platform rhythm game. It supports common key-based rhythm game formats (including 4-panel and 5-panel dance games among others), as well as keyboard and dance pad controllers.
+It is customizable with user-made add-ons such as themes, and provides an integrated editor for creating your own simfiles.
+
+Stepmania by default only comes with three songs, so you are expected to add your own content! There are multiple websites out there for hosting songpacks, here is one of them: https://search.stepmaniaonline.net/
+
+To run: Menu -> Games -> Stepmania
+To run in a terminal: /usr/local/stepmania-5.1/stepmania
+
+How to customize stepmania (adding songpacks, theming, etc):
+https://github.com/stepmania/stepmania/wiki/Customization
+
+Your User Data folder is where you place custom content (like songpacks):
+~/.stepmania-5.1
 ```
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Stunt%20Rally/icon-64.png" height=32> ***[Stunt Rally](https://github.com/Botspot/pi-apps/tree/master/apps/Stunt%20Rally)***
