@@ -1173,6 +1173,15 @@ Official Vivaldi browser for ARM Linux.
 ```
 # Internet/Communication
 
+### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/ArmCord/icon-64.png" height=32> ***[ArmCord](https://github.com/Botspot/pi-apps/tree/master/apps/ArmCord)***
+https://github.com/ArmCord/ArmCord - @ryanfortner (GitHub)<br />
+ARM32/ARM64
+```
+ArmCord is a custom client designed to enhance your Discord experience while keeping everything lightweight.
+
+Run from the Menu > Internet > ArmCord, or simply run `armcord` in a terminal.
+```
+
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Caprine/icon-64.png" height=32> ***[Caprine](https://github.com/Botspot/pi-apps/tree/master/apps/Caprine)***
 https://sindresorhus.com/caprine/<br />
 ARM32/ARM64
