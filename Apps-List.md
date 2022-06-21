@@ -2734,9 +2734,7 @@ debs compiled and packaged using QEMU2DEB (tool by Itai-Nelken) by ryanfortner.<
 ARM32/ARM64
 ```
 QEMU is a generic and open source machine emulator and virtualizer.
-Latest version of QEMU, Not outdated like the repository's QEMU.
-If you ever had trouble using the repository's QEMU, this version will work way better.
-(for example the MacOS 9 dock doesn't appear using the repository's QEMU).
+QEMU 6.1 for Buster, system QEMU for other distros (Bullseye is currently using 7.0).
 ```
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Wine%20(x86)/icon-64.png" height=32> ***[Wine (x86)](https://github.com/Botspot/pi-apps/tree/master/apps/Wine%20(x86))***
