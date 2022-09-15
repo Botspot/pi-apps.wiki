@@ -302,7 +302,7 @@ To run: Menu -> Graphics -> LibreCAD
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/LibrePCB/icon-64.png" height=32> ***[LibrePCB](https://github.com/Botspot/pi-apps/tree/master/apps/LibrePCB)***
 https://librepcb.discourse.group/t/how-to-install-librepcb-on-a-raspberry-pi/212<br />
-ARM32/ARM64
+ARM64 ONLY
 ```
 Develop printed circuit boards.
 ```
@@ -1268,7 +1268,7 @@ Build with nativefier.
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Telegram/icon-64.png" height=32> ***[Telegram](https://github.com/Botspot/pi-apps/tree/master/apps/Telegram)***
 https://github.com/telegramdesktop/tdesktop<br />
-ARM32/ARM64
+ARM64 ONLY
 ```
 Telegram is a free and open source, cross-platform, cloud-based instant messaging software. This service also provides end-to-end encrypted video calling, VoIP, file sharing and several other features. 
 
