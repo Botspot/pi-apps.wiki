@@ -1782,6 +1782,14 @@ An IDE with visualizations for improving software comprehensibility.
 This IDE is used by many learning institutions and colleges for their classes.
 ```
 
+### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Mu/icon-64.png" height=32> ***[Mu](https://github.com/Botspot/pi-apps/tree/master/apps/Mu)***
+https://codewith.mu/ - Botspot<br />
+Package app
+```
+A simple Python editor for beginner programmers.
+This is probably the simplest Python code editor available, with an intuitive UI designed to make sense on first run. Mu is the recommended Python IDE by the Raspberry Pi Foundation.
+```
+
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Notepad%20++/icon-64.png" height=32> ***[Notepad ++](https://github.com/Botspot/pi-apps/tree/master/apps/Notepad%20++)***
 https://notepad-plus-plus.org/ - App added to pi-apps by RPICoder<br />
 ARM32 ONLY
