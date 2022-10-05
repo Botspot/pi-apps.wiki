@@ -2063,8 +2063,8 @@ To run in terminal: 'neofetch'
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Pika%20Backup/icon-64.png" height=32> ***[Pika Backup](https://github.com/Botspot/pi-apps/tree/master/apps/Pika%20Backup)***
 https://github.com/sophie-h/pika-backup - Thanks to:
- - @sophie-h on GitHUb for creating this app
- - @Crilum on GitHub forr adding this app to Pi-Apps<br />
+ - @sophie-h on GitHub for creating this app
+ - @Crilum on GitHub for adding this app to Pi-Apps<br />
 ARM64 ONLY
 ```
 An easy way to backup all your drives. 
