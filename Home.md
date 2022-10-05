@@ -7,9 +7,15 @@
 4) [Directory tree](/Botspot/pi-apps/wiki/Directory-tree)
 
 ## Badge
-If your application is on Pi-Apps, please consider adding this pretty badge/hyperlink to your README:  
-[![badge](https://github.com/Botspot/pi-apps/blob/master/icons/badge.png?raw=true)](https://github.com/Botspot/pi-apps)  
-Embed code:  
+If your application is on Pi-Apps, please consider adding this pretty badge/hyperlink to your README (dark and light modes available):  
+
+[![badge](https://github.com/Botspot/pi-apps/blob/master/icons/badge.png?raw=true)](https://github.com/Botspot/pi-apps)  [![badge](https://github.com/Botspot/pi-apps/blob/master/icons/badge-light.png?raw=true)](https://github.com/Botspot/pi-apps)
+
+Embed code (Dark):  
 ```
-[![badge](https://github.com/Botspot/pi-apps/blob/master/icons/badge.png?raw=true)](https://github.com/Botspot/pi-apps)  
+[![badge](https://github.com/Botspot/pi-apps/blob/master/icons/badge.png?raw=true)](https://github.com/Botspot/pi-apps)
+```
+Embed code (Light):  
+```
+[![badge](https://github.com/Botspot/pi-apps/blob/master/icons/badge-light.png?raw=true)](https://github.com/Botspot/pi-apps)
 ```
