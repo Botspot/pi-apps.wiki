@@ -705,7 +705,7 @@ How to run: Menu > Games > PPSSPP
 ```
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Project%20OutFox/icon-64.png" height=32> ***[Project OutFox](https://github.com/Botspot/pi-apps/tree/master/apps/Project%20OutFox)***
-https://projectoutfox.com/ - All the hardworking stepmania contributors: https://github.com/stepmania/stepmania/graphs/contributors
+https://projectoutfox.com/ - Stepmania contributors: https://github.com/stepmania/stepmania/graphs/contributors
 Project OutFox contributors: https://projectoutfox.com/about<br />
 ARM32/ARM64 - 177 Users
 ```
@@ -771,7 +771,7 @@ To run in a terminal: steamlink
 ```
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/StepMania/icon-64.png" height=32> ***[StepMania](https://github.com/Botspot/pi-apps/tree/master/apps/StepMania)***
-https://www.stepmania.com/ - All the hardworking stepmania contributors: https://github.com/stepmania/stepmania/graphs/contributors<br />
+https://www.stepmania.com/ - Stepmania contributors: https://github.com/stepmania/stepmania/graphs/contributors<br />
 ARM32/ARM64 - 109 Users
 ```
 StepMania is a free and open source, cross-platform rhythm game. It supports common key-based rhythm game formats (including 4-panel and 5-panel dance games among others), as well as keyboard and dance pad controllers.
