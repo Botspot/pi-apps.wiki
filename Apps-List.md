@@ -636,6 +636,20 @@ This supports all currently released versions of minecraft.
 Note: MultiMC5 GitHub/Discord does NOT support this CUSTOM BUILD, any issues should be directed to the Pi-Apps Discord or Pi-Apps GitHub issues.
 ```
 
+### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Minecraft%20Java%20Prism%20Launcher/icon-64.png" height=32> ***[Minecraft Java Prism Launcher](https://github.com/Botspot/pi-apps/tree/master/apps/Minecraft%20Java%20Prism%20Launcher)***
+https://prismlauncher.org/ - Prism Launcher contributors: https://github.com/PrismLauncher/PrismLauncher/graphs/contributors
+theofficialgman for packaging arm32/arm64 debs<br />
+ARM32/ARM64
+```
+Prism Launcher is an Open Source Minecraft launcher with the ability to manage multiple instances, accounts and mods. Focused on user freedom and free redistributability.
+Includes Microsoft, Mojang, and PC GamePass Account support as well as Curseforge Modrinth FTB ATLauncher and Technic Mod and Modpack installation.
+
+NOTE: The use of performance enhancing mods is highly encouraged, such as optifine with Optifabric and Fabric/Forge or Sodium/Lithium/Starlight Fabric Mods.
+
+To run: Menu -> Games -> Prism Launcher
+To run in a terminal: MESA_GL_VERSION_OVERRIDE=3.3 prismlauncher
+```
+
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Minecraft%20Java%20Server/icon-64.png" height=32> ***[Minecraft Java Server](https://github.com/Botspot/pi-apps/tree/master/apps/Minecraft%20Java%20Server)***
 https://serverjars.com - Thanks to:
 Mojang for creating the Minecraft server.
