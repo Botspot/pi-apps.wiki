@@ -2035,10 +2035,10 @@ Run with the command "clamscan" or go to Menu > Utility > ClamTK.
 https://github.com/Jack477/CommanderPi<br />
 ARM32/ARM64 - 26089 Users!!
 ```
-Easy RaspberryPi4 GUI system managment
+Easy RaspberryPi4 GUI system management
 Using CommanderPi, you can change overclock settings, bootloader settings, switch kernels, and view performance diagnostics.
 To run: Menu -> Accessories -> CommanderPi
-To run in a terminal: /home/pi/CommanderPi/src/start.sh
+To run in a terminal: ~/CommanderPi/src/start.sh
 ```
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Disk%20Usage%20Analyzer/icon-64.png" height=32> ***[Disk Usage Analyzer](https://github.com/Botspot/pi-apps/tree/master/apps/Disk%20Usage%20Analyzer)***
