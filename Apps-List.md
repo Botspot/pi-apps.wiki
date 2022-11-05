@@ -1703,10 +1703,12 @@ If you are using a 64-bit OS:
 https://www.arduino.cc/en/main/software<br />
 ARM32/ARM64 - 14469 Users!!
 ```
-Latest version of Arduino IDE. Not outdated like the repository's Arduino IDE.
+Arduino IDE 1.8.X. Now called Arduino IDE Legacy, based on the Java abd Python Frameworks.
+Arduino IDE 2.X has not been released for ARMhf/ARM64 Linux, based on the Electron and Javascript/Typescript Frameworks.
+
 Use this to flash your code to Arduino microprocessors.
 To run: Menu -> Programming -> Arduino IDE.
-To run in a terminal: /home/pi/arduino-1.8.13/arduino
+To run in a terminal: arduino
 ```
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/BlockPi/icon-64.png" height=32> ***[BlockPi](https://github.com/Botspot/pi-apps/tree/master/apps/BlockPi)***
