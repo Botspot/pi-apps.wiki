@@ -1703,7 +1703,7 @@ If you are using a 64-bit OS:
 https://www.arduino.cc/en/main/software<br />
 ARM32/ARM64 - 14469 Users!!
 ```
-Arduino IDE 1.8.X. Now called Arduino IDE Legacy, based on the Java abd Python Frameworks.
+Arduino IDE 1.8.X. Now called Arduino IDE Legacy, based on the Java and Python Frameworks.
 Arduino IDE 2.X has not been released for ARMhf/ARM64 Linux, based on the Electron and Javascript/Typescript Frameworks.
 
 Use this to flash your code to Arduino microprocessors.
