@@ -2319,8 +2319,8 @@ https://www.raspberrypi.org/forums/viewtopic.php?f=62&t=255205&start=25#p1564958
 ARM32/ARM64 - 23410 Users!!
 ```
 Flash SD cards with a disk image. Many file types supported.
-To run: Menu -> Accessories -> BalenaEtcher
-To run in a terminal: /opt/balenaEtcher/balena-etcher-electron
+To run: Menu -> Accessories -> balenaEtcher
+To run in a terminal: balena-etcher
 ```
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/ckb-next/icon-64.png" height=32> ***[ckb-next](https://github.com/Botspot/pi-apps/tree/master/apps/ckb-next)***
