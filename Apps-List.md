@@ -2314,7 +2314,8 @@ Run from Terminal: antimicrox
 ```
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/BalenaEtcher/icon-64.png" height=32> ***[BalenaEtcher](https://github.com/Botspot/pi-apps/tree/master/apps/BalenaEtcher)***
-https://www.raspberrypi.org/forums/viewtopic.php?f=62&t=255205&start=25#p1564958 - @Itai-Nelken (GitHub)
+https://github.com/Pi-Apps-Coders/files/blob/main/CompileCommands.md#balenaetcher - @theofficialgman (GitHub)
+@Itai-Nelken (GitHub)
 @ryanfortner (GitHub)<br />
 ARM32/ARM64 - 23410 Users!!
 ```
