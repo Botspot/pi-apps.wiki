@@ -2160,18 +2160,22 @@ Run via the Main Menu > System Tools > System Monitoring Center.
 ```
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Timeshift/icon-64.png" height=32> ***[Timeshift](https://github.com/Botspot/pi-apps/tree/master/apps/Timeshift)***
-https://github.com/teejee2008/timeshift - app created by: teejee2008 
+https://github.com/linuxmint/timeshift - app created by: teejee2008 
 https://github.com/teejee2008/
 
-Added to pi-apps by: Itai-Nelken
+maintenance taken on by linuxmint:
+https://github.com/linuxmint/timeshift
+
+Added and updated on pi-apps: Itai-Nelken and theofficialgman
 https://github.com/Itai-Nelken/
-https://bit.ly/raspberry-pi-stuff-YT<br />
+https://github.com/theofficialgman<br />
 ARM32/ARM64 - 4685 Users!
 ```
 System restore tool for Linux that provides functionality similar to the System Restore feature in Windows and the Time Machine tool in Mac OS.
-System restore tool for Linux. Creates filesystem snapshots using rsync+hardlinks, or BTRFS snapshots. Supports scheduled snapshots, multiple backup levels, and exclude filters. Snapshots can be restored while system is running or from Live CD/USB.
+Creates filesystem snapshots using rsync+hardlinks, or BTRFS snapshots. Supports scheduled snapshots, multiple backup levels, and exclude filters. Snapshots can be restored while system is running or from Live CD/USB.
 
-to run from terminal: timeshift
+To run GUI: Menu -> Tools -> Timeshift
+to run CLI interface from terminal: timeshift
 ```
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Update%20Buddy/icon-64.png" height=32> ***[Update Buddy](https://github.com/Botspot/pi-apps/tree/master/apps/Update%20Buddy)***
