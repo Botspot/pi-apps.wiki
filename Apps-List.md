@@ -1036,9 +1036,9 @@ Note: Torrents can contain illegal material, like pirated movies or cracked game
 ```
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Web%20Apps/icon-64.png" height=32> ***[Web Apps](https://github.com/Botspot/pi-apps/tree/master/apps/Web%20Apps)***
-https://itsfoss.com/web-app-manager-linux-mint/ - Phoenixbyrd for making it install successfully
-Botspot made the app.<br />
-ARM32 ONLY - 4638 Users!
+https://itsfoss.com/web-app-manager-linux-mint/ - linuxmint for maintaining the application
+theofficialgman for packaging it for pi-apps<br />
+ARM32/ARM64 - 4638 Users!
 ```
 Run websites as if they were apps.
 This is Linux Mint's official Web Apps program. Using it, you can run any website as a standalone app.
