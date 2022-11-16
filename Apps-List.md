@@ -1248,8 +1248,6 @@ Caprine is an unofficial and privacy focused Facebook Messenger app with many us
 Built with Electron, Caprine features a Dark mode, keyboard shortcuts, ability to toggle last seen/typing indicators, work chat support, code blocks, custom text size, and an interface that adapts to resizing windows.
 
 Caprine is a third-party app and is not affiliated with Facebook. 
-
-
 ```
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Cawbird/icon-64.png" height=32> ***[Cawbird](https://github.com/Botspot/pi-apps/tree/master/apps/Cawbird)***
