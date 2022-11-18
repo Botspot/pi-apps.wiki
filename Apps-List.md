@@ -571,14 +571,25 @@ Run with the menu app "Minecraft Bedrock Launcher" or with the command "GALLIUM_
 https://gdevs.io/ - theofficialgman<br />
 ARM32/ARM64 - 595 Users
 ```
-GDLauncher is simple, yet powerful Minecraft launcher with a strong focus on the user experience. Includes Microsoft, Mojang, and PC GamePass Account support as well as CurseForge Mod and Modpack installation. This is a CUSTOM BUILD of GDLauncher for ARM32/ARM64 support.
+GDLauncher is simple, yet powerful Minecraft launcher with a strong focus on the user experience. This is a CUSTOM BUILD of GDLauncher for ARM32/ARM64 support.
+
+Features of the launcher:
+- Microsoft, Mojang, and PC GamePass Account support
+- Curseforge and FTB Mod and Modpack installation and updating
+- Automatic Java 8/17 installation
+- Fabric and Forge mod loading
+
+Features NOT in this launcher (but available in others):
+- Modrinth ATLauncher and Technic Mod and Modpack installation and updating
+- Quilt mod loading
+- Old Snapshots
 
 NOTE: The use of performance enhancing mods is highly encouraged, such as optifine with Optifabric and Fabric/Forge or Sodium/Lithium/Starlight Fabric Mods.
 
 To run: Menu -> Games -> GDLauncher
 To run in a terminal: MESA_GL_VERSION_OVERRIDE=3.3 gdlauncher
 
-A custom meta repo is used for arm32/arm64 lwjgl 2.9.4, 3.1.2(fake), 3.1.6, 3.2.1, 3.2.2, and 3.3.1 native libraries. (https://github.com/theofficialgman/piston-meta-arm32 https://github.com/theofficialgman/piston-meta-arm64)
+theofficialgman's custom meta repo is used for arm32 and arm64 native libraries. (https://github.com/theofficialgman/piston-meta-arm32 https://github.com/theofficialgman/piston-meta-arm64)
 This supports all currently released versions of minecraft.
 
 Note: GDLauncher GitHub/Discord does NOT support this CUSTOM BUILD, any issues should be directed to the Pi-Apps Discord or Pi-Apps GitHub issues.
@@ -592,7 +603,17 @@ Install script written by RaspberryPiNews on Youtube/mobilegmYT on Github
 Scripts re-written by Botspot and theofficialgman<br />
 ARM32/ARM64 - 40183 Users!!
 ```
-Lunar Client is an all-in-one modpack integrated Launcher available for ONLY popular versions of Minecraft 
+Lunar Client is an all-in-one modpack integrated Launcher available for ONLY popular versions of Minecraft.
+
+Features of the launcher:
+- Microsoft, Mojang, and PC GamePass Account support
+- Automatic Java 8/17 installation
+- Supports a selected list of minecraft versions with with a highly modified client geared toward PVP
+
+Features NOT in this launcher (but available in others):
+- Modloading support
+- Mod/Modpack installation and updating
+- Support for many versions of Minecraft
 
 This installs a fork of Lunar Client with patched dependencies for ARMhf/ARM64 support.
 
@@ -601,12 +622,6 @@ To run in a terminal: ~/.local/bin/lunarclient.AppImage --no-sandbox
 
 NOTE: For best performance, we recommend an older version of Minecraft like 1.12.2 or 1.8
 
-Why lunar?
-- It's easy to use and to setup.
-- It supports Microsoft and Mojang accounts.
-- This fork of Lunar for ARM automatically switches lwjgl2/3 libraries (for playing older versions)
-- It's easy to install in a self contained AppImage.
-
 Need help? Please open an issue on this repository: https://github.com/gl91306/lunar
 ```
 
@@ -614,7 +629,20 @@ Need help? Please open an issue on this repository: https://github.com/gl91306/l
 https://github.com/MultiMC/Launcher - Install script written by theofficialgman based on the version for the L4T Megascript<br />
 ARM32/ARM64 - 10216 Users!!
 ```
-CUSTOM BUILD of MultiMC5/Launcher code for ARMhf/ARM64 support. Includes Microsoft, Mojang, and PC GamePass Account support. This launcher allows you to easily manage multiple instances of minecraft and your mods at once.
+CUSTOM BUILD of MultiMC5/Launcher. MultiMC is an alternative launcher for Minecraft. It allows you to have multiple, cleanly separated instances of Minecraft (each with their own mods, resource packs, saves, etc) and helps you manage them and their associated options with a simple and powerful interface. 
+
+Features of the launcher:
+- Microsoft, Mojang, and PC GamePass Account support
+- Modrinth FTB ATLauncher and Technic Modpack ONLY installation
+- Automatic Java 8/17 installation
+- Fabric, Forge, and Quilt mod loading
+- Supports minecraft versions from the old beta/alphas all the way up the latest snapshots
+
+Features NOT in this launcher (but available in others):
+- Mod installation
+- Curseforge Modpack installation
+- Mod/Modpack updating
+- Old Snapshots
 
 NOTE: The use of performance enhancing mods is highly encouraged, such as optifine with Optifabric and Fabric/Forge or Sodium/Lithium/Starlight Fabric Mods.
 
@@ -626,11 +654,7 @@ IMPORTANT: How to choose the correct Java version: https://github.com/MultiMC/La
 The MultiMC5 Wiki can be found here: https://github.com/MultiMC/MultiMC5/wiki
 If you need help installing Optifine: https://github.com/MultiMC/MultiMC5/wiki/MultiMC-and-OptiFine
 
-Ubuntu and Debian/Raspbian based systems supported. Includes automatic Java LTS 8/11/17 installation.
-
-MultiMC5 supports minecraft versions from the old beta/alphas all the way up to 1.19+. Fabric, Forge, and Quilt mod loading is fully supported.
-
-A custom meta repo is used for arm32 and arm64 lwjgl 2.9.4, 3.1.2(fake), 3.1.6, 3.2.1, 3.2.2, and 3.3.1 native libraries. (https://github.com/theofficialgman/meta-multimc)
+theofficialgman's custom meta repo is used for arm32 and arm64 native libraries. (https://github.com/theofficialgman/meta-multimc)
 This supports all currently released versions of minecraft.
 
 Note: MultiMC5 GitHub/Discord does NOT support this CUSTOM BUILD, any issues should be directed to the Pi-Apps Discord or Pi-Apps GitHub issues.
@@ -642,12 +666,27 @@ theofficialgman for packaging arm32/arm64 debs<br />
 ARM32/ARM64 - 220 Users
 ```
 Prism Launcher is an Open Source Minecraft launcher with the ability to manage multiple instances, accounts and mods. Focused on user freedom and free redistributability.
-Includes Microsoft, Mojang, and PC GamePass Account support as well as Curseforge Modrinth FTB ATLauncher and Technic Mod and Modpack installation.
+
+Features of the launcher:
+- Microsoft, Mojang, and PC GamePass Account support
+- Curseforge Modrinth FTB ATLauncher and Technic Mod and Modpack installation and updating
+- Automatic Java 8/17 installation
+- Fabric, Forge, and Quilt mod loading
+- Supports minecraft versions from the old beta/alphas and old snapshots all the way up the latest snapshots
+
+Features NOT in this launcher (but available in others):
+- NONE
 
 NOTE: The use of performance enhancing mods is highly encouraged, such as optifine with Optifabric and Fabric/Forge or Sodium/Lithium/Starlight Fabric Mods.
 
 To run: Menu -> Games -> Prism Launcher
 To run in a terminal: MESA_GL_VERSION_OVERRIDE=3.3 prismlauncher
+
+The Prism Launcher Wiki can be found here: https://prismlauncher.org/wiki/
+Optifine alternatives: https://prismlauncher.org/wiki/getting-started/install-of-alternatives/
+If you need help installing Optifine: https://prismlauncher.org/wiki/getting-started/installing-optifine/
+
+Note: Prism Launcher officially supports Linux and MacOS ARM through community collaboration.
 ```
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Minecraft%20Java%20Server/icon-64.png" height=32> ***[Minecraft Java Server](https://github.com/Botspot/pi-apps/tree/master/apps/Minecraft%20Java%20Server)***
