@@ -119,18 +119,6 @@ Note: If you don't have Wine installed, this app will install it for you.
 
 In addition to the Windows Screensavers, Botspot's Screensaver GUI also allows convenient installation of GPU-accelerated Xscreensaver, preset to enable the best ones out of 230 screensavers.
 ```
-
-### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/XSnow/icon-64.png" height=32> ***[XSnow](https://github.com/Botspot/pi-apps/tree/master/apps/XSnow)***
-https://www.ratrabbit.nl/ratrabbit/xsnow/ - Thanks to Willem Vermin for developing this project.<br />
-ARM32/ARM64 - 917 Users
-```
-This turns your desktop wallpaper into an animated winter wonderland!
-Features falling snowflakes, flying birds, scenery like trees and deer, the moon, Santa, flapping birds, and more.
-Over time, snow will begin to collect on the top of your windows.
-
-To run: Menu -> Games -> xsnow
-To run in terminal: xsnow
-```
 # Creative Arts
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/BlockBench/icon-64.png" height=32> ***[BlockBench](https://github.com/Botspot/pi-apps/tree/master/apps/BlockBench)***
@@ -1012,22 +1000,6 @@ Run from Terminal: httrack
 To run WebHTTrack (graphical version of HTTrack):
 Run from Terminal: webhttrack
 Run from Menu: Menu -> Internet -> WebHTTrack Website Copier
-```
-
-### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Lokinet/icon-64.png" height=32> ***[Lokinet](https://github.com/Botspot/pi-apps/tree/master/apps/Lokinet)***
-https://wiki.oxen.io/wiki/Main_Page - This application is a product of ongoing research and various tool development of the Oxen Privacy Tech Foundation.
-https://optf.ngo/<br />
-ARM32/ARM64 - 1784 Users!
-```
-Lokinet is a privacy focused network anyone can access using the latest in decentralized onion routing technology.
-
-Lokinet requires no internet IP Address but instead provides it's own network addresses which can be either ephemeral, persistent or personalized depending on the users desired application. Information is onion routed through a globally distributed network of over one thousand nodes.
-
-Hosting on Lokinet is quite easy and allows users to instantly create static addresses that can be privately accessed remotely over the internet for hosting their own online content. Using a Lokinet "SNApp" alleviates many of the challenges associated with hosting when it comes to configuring ports on a network. WIth SNApps there are no ports to forward. SNApps can be easily hosted on as little as an SBC inside a network and privately accessible anywhere in the world. SNApps also can hosted on a VPN using webservers such as Nginx, Apache, python etc. thereby allowing private anonymized global access your own personal content or sharing content privately among other users of the network. Web based applications such as IRC, Mumble, PeerTube, Pleroma, forums, streaming content etc. are all supportable through the network. The location and origin of the server is hidden and users anonymized while additionally the server can be secured in traditional ways. One can also register custom domains if they so choose to but this is not required to immediately generate a static address.
-
-Users wishing to access the regular internet anonymously need not pay for access to use Lokinet but may chose to subscribe to an exit provider should they wish to enhance anonymous access the internet through such a provider. Additionally the network generally has free exit nodes available offered through individuals providing voluntary support to the network.
-
-Currently the Oxen Privacy Tech Foundation offers free Lokinet exit node access at address "exit.loki". A wiki for Lokinet is located at https://wiki.oxen.io/wiki/Main_Page
 ```
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Persepolis%20Download%20Manager/icon-64.png" height=32> ***[Persepolis Download Manager](https://github.com/Botspot/pi-apps/tree/master/apps/Persepolis%20Download%20Manager)***
