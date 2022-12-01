@@ -563,12 +563,12 @@ GDLauncher is simple, yet powerful Minecraft launcher with a strong focus on the
 
 Features of the launcher:
 - Microsoft, Mojang, and PC GamePass Account support
-- Curseforge and FTB Mod and Modpack installation and updating
+- Curseforge and FTB Mod and Modpack browser and updater
 - Automatic Java 8/17 installation
 - Fabric and Forge mod loading
 
 Features NOT in this launcher (but available in others):
-- Modrinth ATLauncher and Technic Mod and Modpack installation and updating
+- Modrinth ATLauncher and Technic Mod and Modpack browser and updater
 - Quilt mod loading
 - Old Snapshots
 
@@ -624,15 +624,15 @@ All users are encouraged to instead install Prism Launcher (a PolyMC/MultiMC5 fo
 
 Features of the launcher:
 - Microsoft, Mojang, and PC GamePass Account support
-- Modrinth FTB ATLauncher and Technic Modpack ONLY installation
+- Modrinth FTB ATLauncher and Technic Modpack ONLY browser
 - Automatic Java 8/17 installation
 - Fabric, Forge, and Quilt mod loading
 - Supports minecraft versions from the old beta/alphas all the way up the latest snapshots
 
 Features NOT in this launcher (but available in others):
-- Mod installation
-- Curseforge Modpack installation
-- Mod/Modpack updating
+- Mod browser
+- Curseforge Modpack browser
+- Mod/Modpack updater
 - Old Snapshots
 
 NOTE: The use of performance enhancing mods is highly encouraged, such as optifine with Optifabric and Fabric/Forge or Sodium/Lithium/Starlight Fabric Mods.
@@ -660,7 +660,7 @@ Prism Launcher is an Open Source Minecraft launcher with the ability to manage m
 
 Features of the launcher:
 - Microsoft, Mojang, and PC GamePass Account support
-- Curseforge Modrinth FTB ATLauncher and Technic Mod and Modpack installation and updating
+- Curseforge Modrinth FTB ATLauncher and Technic Mod and Modpack browser and updater
 - Automatic Java 8/17 installation
 - Fabric, Forge, and Quilt mod loading
 - Supports minecraft versions from the old beta/alphas and old snapshots all the way up the latest snapshots
