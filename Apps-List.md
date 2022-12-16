@@ -409,7 +409,7 @@ You can now double-click your console in Chiaki's main window to start remote pl
 ```
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/DDNet/icon-64.png" height=32> ***[DDNet](https://github.com/Botspot/pi-apps/tree/master/apps/DDNet)***
-https://ddnet.tw/ - Install Script made by Kolpix#1391
+https://ddnet.org/ - Install Script made by Kolpix#1391
 Thanks to Crilum on Github for helping<br />
 ARM32/ARM64 - 512 Users
 ```
