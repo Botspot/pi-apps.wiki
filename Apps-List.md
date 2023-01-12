@@ -746,7 +746,7 @@ ARM32/ARM64 - 3487 Users!
 ```
 Pac-Man clone in SLD2 and C/C++
 To run: Menu -> Games -> Pacman (SDL)
-To run in a terminal: pacman
+To run in a terminal: pacman_sdl
 ```
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/PPSSPP%20(PSP%20emulator)/icon-64.png" height=32> ***[PPSSPP (PSP emulator)](https://github.com/Botspot/pi-apps/tree/master/apps/PPSSPP%20(PSP%20emulator))***
