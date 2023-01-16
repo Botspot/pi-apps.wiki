@@ -1,6 +1,6 @@
 # Appearance
 
-### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Color%20Emoji%20font/icon-64.png" height=32> ***[Color Emoji font](https://github.com/Botspot/pi-apps/tree/master/apps/Color%20Emoji%20font)***
+### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Color%20Emoji%20font/icon-64.png?raw=true" height=32> ***[Color Emoji font](https://github.com/Botspot/pi-apps/tree/master/apps/Color%20Emoji%20font)***
 ARM32/ARM64 - 5374 Users!
 ```
 Installs two fonts to display all emojis in the Unicode Emoji 13.0.
@@ -598,7 +598,8 @@ https://www.lunarclient.com/ - Lunar Client is developed by MoonsworthLLC
 The ARM fork of Lunar Client is maintained by gl91306 on Github: https://github.com/gl91306/lunar
 ARM lwjgl2/3 libs from theofficialgman
 Install script written by RaspberryPiNews on Youtube/mobilegmYT on Github
-Scripts re-written by Botspot and theofficialgman<br />
+Scripts re-written by Botspot and theofficialgman
+<br />
 ARM32/ARM64 - 40627 Users!!
 ```
 Lunar Client is an all-in-one modpack integrated Launcher available for ONLY popular versions of Minecraft.
