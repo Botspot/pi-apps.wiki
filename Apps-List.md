@@ -1512,7 +1512,8 @@ Features:
 ```
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/MuseScore/icon-64.png?raw=true" height=32> ***[MuseScore](https://github.com/Botspot/pi-apps/tree/master/apps/MuseScore)***
-https://musescore.org - Botspot<br />
+https://musescore.org - Botspot
+theofficialgman for appimages<br />
 ARM32/ARM64 - 1379 Users
 ```
 Professional music notation software - LATEST MuseScore 4!
