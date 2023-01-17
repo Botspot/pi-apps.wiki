@@ -131,14 +131,11 @@ Blockbench is a free, modern model editor for low-poly and boxy models with pixe
 ```
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Boxy%20SVG/icon-64.png?raw=true" height=32> ***[Boxy SVG](https://github.com/Botspot/pi-apps/tree/master/apps/Boxy%20SVG)***
-https://github.com/Botspot/Boxy-SVG-RPi - Botspot<br />
+https://boxy-svg.com/ - Botspot<br />
 ARM32/ARM64 - 3583 Users!
 ```
 The best vector graphics image editor for Raspberry Pi.
-This downloads Boxy SVG from Snap, but avoids using Snap to do so.
-Performance is excellent, and I (Botspot) have been using it on my RPi for for all graphics editing. (Including the Pi-Apps logo!)
-
-If you have a problem using Boxy SVG, please report it on Botspot's github page, not to the Boxy SVG website! If there's too many RPi-based bug reports, the Boxy SVG dev may withdraw his permission for it to be on Pi-Apps, and nobody wants that to happen.
+Performance is excellent, and I (Botspot) use it on my RPi for for all graphics editing. (Including the Pi-Apps logo!)
 
 Note: also see the Inkscape app.
 ```
