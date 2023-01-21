@@ -119,6 +119,18 @@ Note: If you don't have Wine installed, this app will install it for you.
 
 In addition to the Windows Screensavers, Botspot's Screensaver GUI also allows convenient installation of GPU-accelerated Xscreensaver, preset to enable the best ones out of 230 screensavers.
 ```
+
+### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/XSnow/icon-64.png?raw=true" height=32> ***[XSnow](https://github.com/Botspot/pi-apps/tree/master/apps/XSnow)***
+https://www.ratrabbit.nl/ratrabbit/xsnow/ - Thanks to Willem Vermin for developing this project.<br />
+ARM32/ARM64 - 921 Users
+```
+This turns your desktop wallpaper into an animated winter wonderland!
+Features falling snowflakes, flying birds, scenery like trees and deer, the moon, Santa, flapping birds, and more.
+Over time, snow will begin to collect on the top of your windows.
+
+To run: Menu -> Games -> xsnow
+To run in terminal: xsnow
+```
 # Creative Arts
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/BlockBench/icon-64.png?raw=true" height=32> ***[BlockBench](https://github.com/Botspot/pi-apps/tree/master/apps/BlockBench)***
