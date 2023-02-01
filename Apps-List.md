@@ -140,6 +140,11 @@ cycool29 (GitHub) for compiling debs<br />
 ARM32/ARM64 - 1730 Users!
 ```
 Blockbench is a free, modern model editor for low-poly and boxy models with pixel art textures. Models can be exported into standardized formats, to be shared, rendered, 3D-printed, or used in game engines. There are also multiple dedicated formats for Minecraft Java and Bedrock Edition with format-specific features.
+
+To run:
+Menu -> Programming -> Blockbench
+To run in a terminal:
+/opt/Blockbench/blockbench
 ```
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Boxy%20SVG/icon-64.png?raw=true" height=32> ***[Boxy SVG](https://github.com/Botspot/pi-apps/tree/master/apps/Boxy%20SVG)***
