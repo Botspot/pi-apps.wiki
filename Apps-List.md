@@ -824,14 +824,6 @@ To run: Menu -> Games -> Shattered Pixel Dungeon
 Saves and configs are stored in: ~/.local/share/.shatteredpixel/shattered-pixel-dungeon
 ```
 
-### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Steam/icon-64.png?raw=true" height=32> ***[Steam](https://github.com/Botspot/pi-apps/tree/master/apps/Steam)***
-https://www.tomshardware.com/how-to/raspberry-pi-install-steam<br />
-ARM32 ONLY - 17973 Users!!
-```
-This emulates the x86_32bit Linux version of Steam using Box86.
-To run: Menu -> Games -> Steam
-```
-
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Steam%20Link/icon-64.png?raw=true" height=32> ***[Steam Link](https://github.com/Botspot/pi-apps/tree/master/apps/Steam%20Link)***
 Botspot<br />
 Package app - 6096 Users!
