@@ -1,7 +1,7 @@
 # Appearance
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Color%20Emoji%20font/icon-64.png?raw=true" height=32> ***[Color Emoji font](https://github.com/Botspot/pi-apps/tree/master/apps/Color%20Emoji%20font)***
-ARM32/ARM64 - 5558 Users!
+ARM32/ARM64 - 5560 Users!
 ```
 Installs two fonts to display all emojis in the Unicode Emoji 13.0.
 This installs Noto Color Emoji font.
@@ -10,7 +10,7 @@ To test if it works, go to: https://tmh.conlang.org/emoji-language/all-emoji.htm
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Conky/icon-64.png?raw=true" height=32> ***[Conky](https://github.com/Botspot/pi-apps/tree/master/apps/Conky)***
 https://github.com/Botspot/rpi_conky<br />
-ARM32/ARM64 - 21870 Users!!
+ARM32/ARM64 - 21891 Users!!
 ```
 Monitors CPU, RAM, disk usage, and more.
 This sits on your desktop, refreshing once a second, with pretty graphs showing you all you need to know.
@@ -22,7 +22,7 @@ To run in a terminal: conky
 https://github.com/Botspot/rpi_conky/tree/master/conky_rings - phoenixbyrd for the files
 ryanfortner for the scripts
 Botspot for coloring the theme<br />
-ARM32/ARM64 - 4122 Users!
+ARM32/ARM64 - 4125 Users!
 ```
 Animated gauges and graphs of your system, on your desktop.
 Displays system uptime, core-specific CPU usage, CPU speed, CPU temperature, top 5 processes by CPU usage, storage usage for boot and root partitions, RAM usage, SWAP usage, top 5 processes by RAM usage, and describes the current Linux environment.
@@ -30,7 +30,7 @@ Displays system uptime, core-specific CPU usage, CPU speed, CPU temperature, top
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Geany%20Dark%20Mode/icon-64.png?raw=true" height=32> ***[Geany Dark Mode](https://github.com/Botspot/pi-apps/tree/master/apps/Geany%20Dark%20Mode)***
 https://github.com/codebrainz/geany-themes - Botspot. Oh yeah.<br />
-ARM32/ARM64 - 3455 Users!
+ARM32/ARM64 - 3458 Users!
 ```
 Proper appearance theme for the Geany text editor.
 Geany's default color scheme looks horrible. Fortunately, this app will make it look good.
@@ -40,7 +40,7 @@ By default, this will apply the "spyder-dark" theme, (Botspot's favorite!), but 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Lightpad/icon-64.png?raw=true" height=32> ***[Lightpad](https://github.com/Botspot/pi-apps/tree/master/apps/Lightpad)***
 https://github.com/libredeb/lightpad - Installation Script Made By RPICoder
 App Added To Pi-Apps by RPICoder<br />
-ARM32/ARM64 - 5803 Users!
+ARM32/ARM64 - 5805 Users!
 ```
 LightPad is a lightweight, simple and powerful application launcher.
 To run: Menu -> Accessories -> Lightpad
@@ -49,7 +49,7 @@ To run in a terminal: com.github.libredeb.lightpad
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Mac%20OS%20Theme/icon-64.png?raw=true" height=32> ***[Mac OS Theme](https://github.com/Botspot/pi-apps/tree/master/apps/Mac%20OS%20Theme)***
 https://github.com/techcoder20/MacOSBigSurThemeConverter - App Made By And Added To Pi-Apps By RPI Coder<br />
-ARM32 ONLY - 10132 Users!!
+ARM32 ONLY - 10139 Users!!
 ```
 Realistic Light/Dark Mac OS Big Sur appearance theme. Uses XFCE desktop.
 This is a bash script that will make your plain Raspberry Pi OS LXDE desktop look similar to MacOSBigSur. You can switch between light and dark themes using the themeconverter.
@@ -60,7 +60,7 @@ Uninstalling this app should restore all of your original theme configuration. I
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Oomox%20Theme%20Designer/icon-64.png?raw=true" height=32> ***[Oomox Theme Designer](https://github.com/Botspot/pi-apps/tree/master/apps/Oomox%20Theme%20Designer)***
 https://github.com/themix-project/oomox<br />
-ARM32/ARM64 - 1841 Users!
+ARM32/ARM64 - 1842 Users!
 ```
 A tool to customize icons, xrdb and GTK themes. 
 
@@ -75,7 +75,7 @@ To run in a terminal: oomox-gui
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Powerline-Shell/icon-64.png?raw=true" height=32> ***[Powerline-Shell](https://github.com/Botspot/pi-apps/tree/master/apps/Powerline-Shell)***
 https://github.com/techcoder20/RPI-PowerlineShell-Installer.git - Installation Script Created By RPICoder
 Added To Pi Apps By Botspot<br />
-ARM32/ARM64 - 2995 Users!
+ARM32/ARM64 - 2996 Users!
 ```
 A beautiful and useful prompt generator for Bash, ZSH, Fish, and tcsh:
 
@@ -89,7 +89,7 @@ A beautiful and useful prompt generator for Bash, ZSH, Fish, and tcsh:
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Ulauncher/icon-64.png?raw=true" height=32> ***[Ulauncher](https://github.com/Botspot/pi-apps/tree/master/apps/Ulauncher)***
 https://ulauncher.io/ - RPiCoder on Discord recommended this.
 Botspot made the scripts.<br />
-ARM32/ARM64 - 6027 Users!
+ARM32/ARM64 - 6032 Users!
 ```
 All-in-one application launcher, Google search engine, calculator, file manager...
 This is the best app launcher I've ever seen, though it can be a bit slow when searching. - Botspot
@@ -97,7 +97,7 @@ This is the best app launcher I've ever seen, though it can be a bit slow when s
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Windows%2010%20Theme/icon-64.png?raw=true" height=32> ***[Windows 10 Theme](https://github.com/Botspot/pi-apps/tree/master/apps/Windows%2010%20Theme)***
 https://github.com/Botspot/Windows-10<br />
-ARM32 ONLY - 12966 Users!!
+ARM32 ONLY - 12972 Users!!
 ```
 Make Raspberry Pi OS look as close to Windows 10 as possible.
 Installs an icon theme, GTK theme, openbox theme, mouse cursor theme, window shadows, window fading, desktop background and custom panel.
@@ -105,7 +105,7 @@ Installs an icon theme, GTK theme, openbox theme, mouse cursor theme, window sha
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Windows%20Screensavers/icon-64.png?raw=true" height=32> ***[Windows Screensavers](https://github.com/Botspot/pi-apps/tree/master/apps/Windows%20Screensavers)***
 https://github.com/Botspot/Screensavers - Botspot<br />
-ARM32 ONLY - 2068 Users!
+ARM32 ONLY - 2067 Users!
 ```
 14 Windows screensavers that run well on Raspberry Pi.
 
@@ -122,7 +122,7 @@ In addition to the Windows Screensavers, Botspot's Screensaver GUI also allows c
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/XSnow/icon-64.png?raw=true" height=32> ***[XSnow](https://github.com/Botspot/pi-apps/tree/master/apps/XSnow)***
 https://www.ratrabbit.nl/ratrabbit/xsnow/ - Thanks to Willem Vermin for developing this project.<br />
-ARM32/ARM64 - 1008 Users
+ARM32/ARM64 - 1010 Users
 ```
 This turns your desktop wallpaper into an animated winter wonderland!
 Features falling snowflakes, flying birds, scenery like trees and deer, the moon, Santa, flapping birds, and more.
@@ -137,7 +137,7 @@ To run in terminal: xsnow
 https://github.com/JannisX11/blockbench - JannisX11 (GitHub) for creating the program
 ryanfortner (GitHub) for writing scripts, and hosting the debs
 cycool29 (GitHub) for compiling debs<br />
-ARM32/ARM64 - 1830 Users!
+ARM32/ARM64 - 1831 Users!
 ```
 Blockbench is a free, modern model editor for low-poly and boxy models with pixel art textures. Models can be exported into standardized formats, to be shared, rendered, 3D-printed, or used in game engines. There are also multiple dedicated formats for Minecraft Java and Bedrock Edition with format-specific features.
 
@@ -149,7 +149,7 @@ To run in a terminal:
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Boxy%20SVG/icon-64.png?raw=true" height=32> ***[Boxy SVG](https://github.com/Botspot/pi-apps/tree/master/apps/Boxy%20SVG)***
 https://boxy-svg.com/ - Botspot<br />
-ARM32/ARM64 - 3714 Users!
+ARM32/ARM64 - 3717 Users!
 ```
 The best vector graphics image editor for Raspberry Pi.
 Performance is excellent, and I (Botspot) use it on my RPi for for all graphics editing. (Including the Pi-Apps logo!)
@@ -171,7 +171,7 @@ Run from Terminal: flatpak run io.github.lainsce.DotMatrix
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Drawing/icon-64.png?raw=true" height=32> ***[Drawing](https://github.com/Botspot/pi-apps/tree/master/apps/Drawing)***
 https://github.com/maoschanz/drawing - Botspot<br />
-ARM32/ARM64 - 2692 Users!
+ARM32/ARM64 - 2694 Users!
 ```
 Simple program used to hand-draw png images.
 
@@ -185,7 +185,7 @@ sudo apt install kolourpaint
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/GIMP/icon-64.png?raw=true" height=32> ***[GIMP](https://github.com/Botspot/pi-apps/tree/master/apps/GIMP)***
 https://www.gimp.org/ - Made by The GIMP Team
 Added to Pi Apps by Lightstrike on Discord<br />
-Package app - 30347 Users!!
+Package app - 30422 Users!!
 ```
 Create images and edit photographs
 
@@ -198,7 +198,7 @@ To run in terminal: gimp
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Inkscape/icon-64.png?raw=true" height=32> ***[Inkscape](https://github.com/Botspot/pi-apps/tree/master/apps/Inkscape)***
 https://inkscape.org - 1Spinne in issue #1262<br />
-Package app - 7569 Users!
+Package app - 7587 Users!
 ```
 Popular free vector graphics editor
 
@@ -214,7 +214,7 @@ Note: Also see the Boxy SVG tool.
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Kolourpaint/icon-64.png?raw=true" height=32> ***[Kolourpaint](https://github.com/Botspot/pi-apps/tree/master/apps/Kolourpaint)***
 https://apps.kde.org/kolourpaint/ - Botspot<br />
-Package app - 2684 Users!
+Package app - 2690 Users!
 ```
 An easy-to-use paint program.
 KolourPaint is a simple painting program to quickly create raster images. It is useful as a touch-up tool and simple image editing tasks.
@@ -230,7 +230,7 @@ To run in terminal: kolourpaint
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Lego%20Digital%20Designer/icon-64.png?raw=true" height=32> ***[Lego Digital Designer](https://github.com/Botspot/pi-apps/tree/master/apps/Lego%20Digital%20Designer)***
 https://github.com/Botspot/lego-digital-designer-rpi - Botspot<br />
-ARM32 ONLY - 3027 Users!
+ARM32 ONLY - 3029 Users!
 ```
 Play with virtual Lego blocks and create your own plans!
 This is Lego's official (discontinued) brick design program. With it, you can build your own sets within the editor and paint the pieces any color you wish.
@@ -241,7 +241,7 @@ This program runs extremely well on RPi. The only problem I (Botspot) could find
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Pinta/icon-64.png?raw=true" height=32> ***[Pinta](https://github.com/Botspot/pi-apps/tree/master/apps/Pinta)***
 https://www.pinta-project.com/ - Botspot<br />
-Package app - 2047 Users!
+Package app - 2056 Users!
 ```
 A powerful painting program including numberous adjustments, drawing tools, multiple layers, and a flexible interface.
 
@@ -253,7 +253,7 @@ To run in a terminal: pinta
 https://orama-interactive.itch.io/pixelorama - Emmanouil Papadeas for writing Pixelorama
 
 theofficialgman for compiling godot and Pixelorama<br />
-ARM32/ARM64 - 312 Users
+ARM32/ARM64 - 314 Users
 ```
 Pixelorama is a free and open source pixel art editor, proudly created with the Godot Engine, by Orama Interactive.
 Whether you want to make animated pixel art, game graphics, tiles and any kind of pixel art you want, Pixelorama has you covered with its variety of tools and features. Free to use for everyone, forever!
@@ -261,7 +261,7 @@ Whether you want to make animated pixel art, game graphics, tiles and any kind o
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Shotwell/icon-64.png?raw=true" height=32> ***[Shotwell](https://github.com/Botspot/pi-apps/tree/master/apps/Shotwell)***
 https://shotwell-project.org/doc/html/ - Botspot<br />
-Package app - 12557 Users!!
+Package app - 12590 Users!!
 ```
 Organize, edit, and publish your photos.
 To run: Menu -> Graphics -> Shotwell
@@ -271,7 +271,7 @@ To run in terminal: shotwell
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Cura/icon-64.png?raw=true" height=32> ***[Cura](https://github.com/Botspot/pi-apps/tree/master/apps/Cura)***
 https://github.com/smartavionics/Cura<br />
-ARM32/ARM64 - 8228 Users!
+ARM32/ARM64 - 8232 Users!
 ```
 Takes a 3D model and slices it for use in a 3D printer.
 To run: Menu -> Programming -> Ultimaker Cura
@@ -280,7 +280,7 @@ To run in a terminal: ~/Cura.AppImage
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Eagle%20CAD/icon-64.png?raw=true" height=32> ***[Eagle CAD](https://github.com/Botspot/pi-apps/tree/master/apps/Eagle%20CAD)***
 http://eagle.autodesk.com/eagle/software-versions/1 - Botspot made this app.<br />
-ARM32 ONLY - 2117 Users!
+ARM32 ONLY - 2118 Users!
 ```
 Design printed circuit boards.
 This is Eagle CAD's last 32-bit Linux release (7.7.0), emulated using Box86. Subsequent Eagle releases dropped 32-bit support.
@@ -302,7 +302,7 @@ To run in a terminal: Fritzing --parts $HOME/.local/share/fritzing/parts
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/LibreCAD/icon-64.png?raw=true" height=32> ***[LibreCAD](https://github.com/Botspot/pi-apps/tree/master/apps/LibreCAD)***
 https://librecad.org/ - @Jai-JAP for adding this app to pi-apps<br />
-Package app - 2336 Users!
+Package app - 2338 Users!
 ```
 Open Source 2D-CAD
 LibreCAD is a free Open Source CAD application for Windows, Apple and Linux. Support and documentation are free from our large, dedicated community of users, contributors and developers.
@@ -314,7 +314,7 @@ To run: Menu -> Graphics -> LibreCAD
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/LibrePCB/icon-64.png?raw=true" height=32> ***[LibrePCB](https://github.com/Botspot/pi-apps/tree/master/apps/LibrePCB)***
 https://librepcb.org/<br />
-ARM64 ONLY - 3000 Users!
+ARM64 ONLY - 3002 Users!
 ```
 LibrePCB is a free, cross-platform, easy-to-use electronic design automation suite to draw schematics and design printed circuit boards – for makers, students and professionals, from beginners to experts.
 
@@ -324,7 +324,7 @@ No costs. No restrictions. No online account. No unnecessary complexity.
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/MatterControl/icon-64.png?raw=true" height=32> ***[MatterControl](https://github.com/Botspot/pi-apps/tree/master/apps/MatterControl)***
 https://mattercontrol.com - Botspot and theofficialgman<br />
-ARM32/ARM64 - 738 Users
+ARM32/ARM64 - 739 Users
 ```
 MatterControl is an all-in-one program to create, edit, slice, and manage your 3D prints.
 While not quite as popular as Cura or PrusaSlicer, this program offers features and supports printers that alternative programs don't.
@@ -345,7 +345,7 @@ Mission Planner is a free, open-source ground station for communicating with aut
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/OpenSCAD/icon-64.png?raw=true" height=32> ***[OpenSCAD](https://github.com/Botspot/pi-apps/tree/master/apps/OpenSCAD)***
 http://www.openscad.org/
 https://github.com/koendv/openscad-raspberrypi<br />
-ARM32/ARM64 - 2448 Users!
+ARM32/ARM64 - 2449 Users!
 ```
 OpenSCAD is software for creating solid 3D CAD models.
 
@@ -367,7 +367,7 @@ To run in a terminal: OpenSCAD.AppImage
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/PrusaSlicer/icon-64.png?raw=true" height=32> ***[PrusaSlicer](https://github.com/Botspot/pi-apps/tree/master/apps/PrusaSlicer)***
 https://github.com/davidk/PrusaSlicer-ARM.AppImage<br />
-ARM32/ARM64 - 2957 Users!
+ARM32/ARM64 - 2956 Users!
 ```
 Takes a 3D model and slices it for use in a 3D printer.
 To run: Menu -> Programming -> PrusaSlicer
@@ -379,7 +379,7 @@ To run in a terminal: ~/PrusaSlicer.AppImage
 https://github.com/midwan/amiberry/ - Program created by Dimitris Panokostas (midwan) on GitHub.
 Debian packages created by @ryanfortner (GitHub)
 Scripts created by @ryanfortner (GitHub)<br />
-ARM32/ARM64 - 2643 Users!
+ARM32/ARM64 - 2649 Users!
 ```
 Amiberry is a well-optimized, high-performance emulator for running Amiga games on low-power ARM boards like Raspberry Pi.
 
@@ -390,7 +390,7 @@ Run it via the main Menu > Games > Amiberry.
 https://github.com/viewizard/astromenace - All contributer in github page
 added to pi-apps by Painadath
 samuelpainadath@gmail.com<br />
-ARM32/ARM64 - 3215 Users!
+ARM32/ARM64 - 3220 Users!
 ```
 Immerse into a decisive battle against tons of cunning foes, face the terrifying bosses and protect your homeland throughout 15 diverse levels of the game. The hardcore gameplay of AstroMenace, packed with pure non-stop action, will become a full scale test for your basic instinct of survival.
 ```
@@ -399,7 +399,7 @@ Immerse into a decisive battle against tons of cunning foes, face the terrifying
 lemon32767 for the classic celeste port
 theofficialgman for better controller support additions and the pi-apps script
 Matt Thorson and Noel Berry for making the original game<br />
-ARM32/ARM64 - 1095 Users
+ARM32/ARM64 - 1098 Users
 ```
 This is a C source port of the original celeste (Celeste classic) for the PICO-8, designed to be portable.
 
@@ -438,7 +438,7 @@ You can now double-click your console in Chiaki's main window to start remote pl
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/DDNet/icon-64.png?raw=true" height=32> ***[DDNet](https://github.com/Botspot/pi-apps/tree/master/apps/DDNet)***
 https://ddnet.org/ - Install Script made by Kolpix#1391
 Thanks to Crilum on Github for helping<br />
-ARM32/ARM64 - 621 Users
+ARM32/ARM64 - 622 Users
 ```
 DDRaceNetwork is a 2D cooperative platformer experience. Work together with up to 64 people and push your way through maps.
 You will see the best and worst in your teammates when they save you from certain death or leave you behind in the dust.
@@ -454,7 +454,7 @@ You have to create a Port Forwarding with the protocol udp and the Port of your 
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Descent%201/icon-64.png?raw=true" height=32> ***[Descent 1](https://github.com/Botspot/pi-apps/tree/master/apps/Descent%201)***
 https://www.dxx-rebirth.com/<br />
-ARM32 ONLY - 2240 Users!
+ARM32 ONLY - 2242 Users!
 ```
 D1X-Rebirth - source port of Descent: First Strike from 1995
 This package installs the shareware version, if you own the full game you can copy the game data to ~/.d1x-rebirth directory (replacing existing files).
@@ -465,7 +465,7 @@ To exit: select "Quit" in the game's main menu.
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Descent%202/icon-64.png?raw=true" height=32> ***[Descent 2](https://github.com/Botspot/pi-apps/tree/master/apps/Descent%202)***
 https://www.dxx-rebirth.com/<br />
-ARM32 ONLY - 2060 Users!
+ARM32 ONLY - 2061 Users!
 ```
 D2X-Rebirth - source port of Descent 2: Counterstrike from 1996
 This package installs the shareware version, if you own the full game you can copy the game data to ~/.d2x-rebirth directory (replacing existing files).
@@ -482,7 +482,7 @@ Testers:
 Lukefrenner
 Botspot
 Nikolay Dubnov<br />
-ARM32/ARM64 - 16536 Users!!
+ARM32/ARM64 - 16544 Users!!
 ```
 Doom 3 is a 2004 horror first-person shooter video game developed by id Software and published by Activision.
 In this game a massive demonic invasion has overwhelmed the Union Aerospace Corporation's (UAC) Mars Research Facility, leaving only chaos and horror in its wake.
@@ -494,7 +494,7 @@ https://github.com/HTV04/funkin-rewritten - HTV04 For this Engine.
 LOVE2D devs
 AM7999#8935 For putting this up on Pi-Apps
 And ninjamuffin99 for the original Friday Night Funkin' Game<br />
-ARM32/ARM64 - 1210 Users
+ARM32/ARM64 - 1211 Users
 ```
 Friday Night Funkin’ is a musical rhythm game where you compete in freestyle music battles.
 The father of your girlfriend is always a pain, because no matter what you do, you may never be good enough for his daughter. In Friday Night Funkin, you are the "Boyfriend", and this cliché comes together in a colorful and musical mash. The fun of Friday and the stress of meeting your significant other's father will make your knees shake and your heart tingle.
@@ -513,7 +513,7 @@ As this game is still a work in progress, some settings (like setting fullscreen
 https://github.com/hiulit/Unofficial-Godot-Engine-Raspberry-Pi - Credits to Irtexo for putting it on Pi-Apps.
 Credits to Hiulit for porting it to the Raspberry Pi.
 Credits to Juan Linietsky and Ariel Manzur for creating Godot Engine.<br />
-ARM32/ARM64 - 2719 Users!
+ARM32/ARM64 - 2721 Users!
 ```
 Open Source Game Engine that runs fine on the Raspberry Pi (for 2d games).
 For the export instructions for Raspberry Pi, go to the website.
@@ -525,7 +525,7 @@ To run in a terminal: ~/Godot/godot_*-stable_rpi4_editor*
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Heroes%202/icon-64.png?raw=true" height=32> ***[Heroes 2](https://github.com/Botspot/pi-apps/tree/master/apps/Heroes%202)***
 https://github.com/ihhub/fheroes2<br />
-ARM32 ONLY - 3385 Users!
+ARM32 ONLY - 3386 Users!
 ```
 Free implementation of Heroes of Might and Magic II game engine.
 This package installs the shareware version, if you own the full game you can copy the game data to ~/.fheroes2 directory (replacing existing files).
@@ -550,7 +550,7 @@ To view other's creations, go to https://reddit.com/r/linerider or https://disco
 https://https://alephone.lhowon.org - Rak1ta on github for the install scripts
 theofficialgman for tweaking them and adding them to pi-apps
 The developers at https://github.com/Aleph-One-Marathon<br />
-ARM32/ARM64 - 511 Users
+ARM32/ARM64 - 513 Users
 ```
 Marathon, Marathon 2 and Marathon Infinity are single and online multiplayer old school 1st person shooter games.
 Aleph One is the open source continuation of Bungie™’s Marathon® 2 game engine and played these games.
@@ -570,7 +570,7 @@ To run in a terminal:
 https://github.com/ChristopherHX/linux-packaging-scripts/releases/tag/appimage - Install script written by RaspberryPiNews on YT
 Appimage made by ChristopherHX on Github
 Program made by everyone at [minecraft-linux](https://github.com/minecraft-linux) on Github<br />
-ARM32/ARM64 - 22141 Users!!
+ARM32/ARM64 - 22150 Users!!
 ```
 Unofficial launcher for Minecraft Bedrock edition
 NOTE: For better performance and smooth FPS, we recommend an older Bedrock version like 1.16.40 as it doesn't contain renderdragon or RTX code.
@@ -584,7 +584,7 @@ Run with the menu app "Minecraft Bedrock Launcher" or with the command "GALLIUM_
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Minecraft%20Java%20GDLauncher/icon-64.png?raw=true" height=32> ***[Minecraft Java GDLauncher](https://github.com/Botspot/pi-apps/tree/master/apps/Minecraft%20Java%20GDLauncher)***
 https://gdevs.io/ - theofficialgman<br />
-ARM32/ARM64 - 1398 Users
+ARM32/ARM64 - 1401 Users
 ```
 GDLauncher is simple, yet powerful Minecraft launcher with a strong focus on the user experience. This is a CUSTOM BUILD of GDLauncher for ARM32/ARM64 support.
 
@@ -616,7 +616,7 @@ The ARM fork of Lunar Client is maintained by gl91306 on Github: https://github.
 ARM lwjgl2/3 libs from theofficialgman
 Install script written by RaspberryPiNews on Youtube/mobilegmYT on Github
 Scripts re-written by Botspot and theofficialgman<br />
-ARM32/ARM64 - 41034 Users!!
+ARM32/ARM64 - 41038 Users!!
 ```
 Lunar Client is an all-in-one modpack integrated Launcher available for ONLY popular versions of Minecraft.
 
@@ -642,7 +642,7 @@ Need help? Please open an issue on this repository: https://github.com/gl91306/l
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Minecraft%20Java%20MultiMC5/icon-64.png?raw=true" height=32> ***[Minecraft Java MultiMC5](https://github.com/Botspot/pi-apps/tree/master/apps/Minecraft%20Java%20MultiMC5)***
 https://github.com/MultiMC/Launcher - Install script written by theofficialgman based on the version for the L4T Megascript<br />
-ARM32/ARM64 - 10963 Users!!
+ARM32/ARM64 - 10968 Users!!
 ```
 CUSTOM BUILD of MultiMC5/Launcher. MultiMC is an alternative launcher for Minecraft. It allows you to have multiple, cleanly separated instances of Minecraft (each with their own mods, resource packs, saves, etc) and helps you manage them and their associated options with a simple and powerful interface. 
 
@@ -681,7 +681,7 @@ Note: MultiMC5 GitHub/Discord does NOT support this CUSTOM BUILD, any issues sho
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Minecraft%20Java%20Prism%20Launcher/icon-64.png?raw=true" height=32> ***[Minecraft Java Prism Launcher](https://github.com/Botspot/pi-apps/tree/master/apps/Minecraft%20Java%20Prism%20Launcher)***
 https://prismlauncher.org/ - Prism Launcher contributors: https://github.com/PrismLauncher/PrismLauncher/graphs/contributors
 theofficialgman for packaging arm32/arm64 debs<br />
-ARM32/ARM64 - 1093 Users
+ARM32/ARM64 - 1098 Users
 ```
 Prism Launcher is an Open Source Minecraft launcher with the ability to manage multiple instances, accounts and mods. Focused on user freedom and free redistributability.
 
@@ -713,7 +713,7 @@ Mojang for creating the Minecraft server.
 theofficialgman who wrote the script
 GYKGAMER for the initial idea/implementation
 Crilum for bugtesting<br />
-ARM32/ARM64 - 4318 Users!
+ARM32/ARM64 - 4321 Users!
 ```
 This is a simple tool to create a Minecraft server: Vanilla, Fabric, Forge, Paper, Bukkit, Spigot, Sponge, Purpur and Tuinity are supported
 
@@ -738,7 +738,7 @@ If you uninstall or update this app for whatever reason, your world, mod, and ve
 https://discord.com/invite/aDqejQGMMy - Game mods made by TheBrokenRail#5376 on Discord
 
 Ported to Pi-Apps by TheBrokenRail#5376 on Discord with a little help from Botspot.<br />
-ARM32/ARM64 - 36667 Users!!
+ARM32/ARM64 - 36680 Users!!
 ```
 A modded version of Minecraft: Pi Edition with things like survival mode, multiplayer support, and more!
 
@@ -759,7 +759,7 @@ Mouse scroll doesn't exist, you need to use your mouse to drag stuff like the cr
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Pac-Man/icon-64.png?raw=true" height=32> ***[Pac-Man](https://github.com/Botspot/pi-apps/tree/master/apps/Pac-Man)***
 https://github.com/ebuc99/pacman - Pac-Man source code from ebuc99 on github https://github.com/ebuc99/pacman<br />
-ARM32/ARM64 - 4220 Users!
+ARM32/ARM64 - 4231 Users!
 ```
 Pac-Man clone in SLD2 and C/C++
 To run: Menu -> Games -> Pacman (SDL)
@@ -768,7 +768,7 @@ To run in a terminal: pacman_sdl
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/PPSSPP%20(PSP%20emulator)/icon-64.png?raw=true" height=32> ***[PPSSPP (PSP emulator)](https://github.com/Botspot/pi-apps/tree/master/apps/PPSSPP%20(PSP%20emulator))***
 http://ppsspp.org - Added to pi-apps by @ryanfortner (Github)<br />
-ARM32/ARM64 - 10628 Users!!
+ARM32/ARM64 - 10632 Users!!
 ```
 A PSP emulator that can run PSP games in full HD and can upscale textures also.
 
@@ -778,7 +778,7 @@ How to run: Menu > Games > PPSSPP
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Project%20OutFox/icon-64.png?raw=true" height=32> ***[Project OutFox](https://github.com/Botspot/pi-apps/tree/master/apps/Project%20OutFox)***
 https://projectoutfox.com/ - Stepmania contributors: https://github.com/stepmania/stepmania/graphs/contributors
 Project OutFox contributors: https://projectoutfox.com/about<br />
-ARM32/ARM64 - 281 Users
+ARM32/ARM64 - 282 Users
 ```
 Project OutFox is a free BUT CLOSED SOURCE, cross-platform rhythm game. It is a fork of the OPEN SOURCE game, StepMania. It supports common key-based rhythm game formats (including 4-panel and 5-panel dance games among others), as well as keyboard and dance pad controllers.
 It is customizable with user-made add-ons such as themes, and provides an integrated editor for creating your own simfiles.
@@ -799,7 +799,7 @@ Your User Data folder is where you place custom content (like songpacks):
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/PyChess/icon-64.png?raw=true" height=32> ***[PyChess](https://github.com/Botspot/pi-apps/tree/master/apps/PyChess)***
 http://www.pychess.org/ - Rak1ta
 Crilum<br />
-ARM32/ARM64 - 1763 Users!
+ARM32/ARM64 - 1771 Users!
 ```
 PyChess is a chess client for playing and analyzing chess games. It is intended to be usable both for those totally new to chess as well as advanced users who want to use a computer to further enhance their play.
 When you get sick of playing computer players you can login to FICS (the Free Internet Chess Server) and play against people all over the world. PyChess has a built-in Timeseal client, so you won't lose clock time during a game due to lag. PyChess also has pre-move support, which means you can make (or start making) a move before your opponent has made their move.
@@ -813,7 +813,7 @@ To run in terminal: pychess
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Shattered%20Pixel%20Dungeon/icon-64.png?raw=true" height=32> ***[Shattered Pixel Dungeon](https://github.com/Botspot/pi-apps/tree/master/apps/Shattered%20Pixel%20Dungeon)***
 https://shatteredpixel.com/ - Evan Debenham for his work on Shattered Pixel Dungeon and keeping it Open Source
 Watabou for the original Pixel Dungeon and making it Open Source<br />
-ARM32/ARM64 - 1382 Users
+ARM32/ARM64 - 1389 Users
 ```
 Shattered Pixel Dungeon is a Roguelike Dungeon Crawler RPG with pixel art graphics.
 Every game is a unique challenge, with four different playable characters, randomized levels and enemies, and hundreds of items to collect and use.
@@ -826,7 +826,7 @@ Saves and configs are stored in: ~/.local/share/.shatteredpixel/shattered-pixel-
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Steam%20Link/icon-64.png?raw=true" height=32> ***[Steam Link](https://github.com/Botspot/pi-apps/tree/master/apps/Steam%20Link)***
 Botspot<br />
-Package app - 6115 Users!
+Package app - 6119 Users!
 ```
 The Steam Link app brings desktop gaming to your Raspberry Pi. Just pair a controller to your device, connect to a computer running Steam on the same local network, and start playing your existing Steam games.
 To run: Menu -> Games -> Steam Link
@@ -835,7 +835,7 @@ To run in a terminal: steamlink
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/StepMania/icon-64.png?raw=true" height=32> ***[StepMania](https://github.com/Botspot/pi-apps/tree/master/apps/StepMania)***
 https://www.stepmania.com/ - Stepmania contributors: https://github.com/stepmania/stepmania/graphs/contributors<br />
-ARM32/ARM64 - 152 Users
+ARM32/ARM64 - 153 Users
 ```
 StepMania is a free and open source, cross-platform rhythm game. It supports common key-based rhythm game formats (including 4-panel and 5-panel dance games among others), as well as keyboard and dance pad controllers.
 It is customizable with user-made add-ons such as themes, and provides an integrated editor for creating your own simfiles.
@@ -855,7 +855,7 @@ Your User Data folder is where you place custom content (like songpacks):
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Stunt%20Rally/icon-64.png?raw=true" height=32> ***[Stunt Rally](https://github.com/Botspot/pi-apps/tree/master/apps/Stunt%20Rally)***
 http://stuntrally.tuxfamily.org/ - Compiled and packaged into a deb by Itai-Nelken and ryanfortner.
 Added to pi-apps by Itai-Nelken.<br />
-ARM32/ARM64 - 6883 Users!
+ARM32/ARM64 - 6886 Users!
 ```
 Racing game with rally style driving, mostly on gravel.
 WARNING: at least 2GB of free disk space is needed!
@@ -881,7 +881,7 @@ To run in terminal: sr-editor
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Tetris%20CLI/icon-64.png?raw=true" height=32> ***[Tetris CLI](https://github.com/Botspot/pi-apps/tree/master/apps/Tetris%20CLI)***
 https://github.com/k-vernooy/tetris - DEB packages hosted by ryanfortner<br />
-ARM32/ARM64 - 3419 Users!
+ARM32/ARM64 - 3425 Users!
 ```
 ASCII/CLI rendition of the Tetris game.
 
@@ -904,7 +904,7 @@ Enhanced Descriptions and Script Reviews by cycool29
 
 Tested by Botspot
   Github: https://github.com/Botspot<br />
-ARM32/ARM64 - 2031 Users!
+ARM32/ARM64 - 2035 Users!
 ```
 An open-source, mod-friendly Android+Desktop remake of Civ V
 
@@ -920,7 +920,7 @@ To run: Menu -> Games -> Unciv
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/WorldPainter/icon-64.png?raw=true" height=32> ***[WorldPainter](https://github.com/Botspot/pi-apps/tree/master/apps/WorldPainter)***
 https://www.worldpainter.net/ - Credits to Irtexo for creating the initial scripts.
 Credits to the worldpainter creators : https://www.worldpainter.net/trac/wiki/Credits<br />
-ARM32/ARM64 - 1033 Users
+ARM32/ARM64 - 1035 Users
 ```
 WorldPainter is an interactive map generator for Minecraft.
 It allows you to "paint" landscapes using similar tools as a regular paint program.
@@ -931,7 +931,7 @@ Sculpt and mould the terrain, paint materials, trees, snow and ice, etc. onto it
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Angry%20IP%20scanner/icon-64.png?raw=true" height=32> ***[Angry IP scanner](https://github.com/Botspot/pi-apps/tree/master/apps/Angry%20IP%20scanner)***
 https://angryip.org - @Itai-Nelken (GitHub)
 @ryanfortner (GitHub)<br />
-ARM32/ARM64 - 14613 Users!!
+ARM32/ARM64 - 14627 Users!!
 ```
 Scans local networks as well as Internet
 IP Range, Random or file in any format.
@@ -958,7 +958,7 @@ Run from Terminal: anydesk
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/CloudBuddy/icon-64.png?raw=true" height=32> ***[CloudBuddy](https://github.com/Botspot/pi-apps/tree/master/apps/CloudBuddy)***
 https://github.com/Botspot/cloudbuddy - Botspot made, Botspot added.<br />
-ARM32/ARM64 - 4294 Users!
+ARM32/ARM64 - 4303 Users!
 ```
 CloudBuddy is the ultimate wizard for cloud storage. Google Drive, Onedrive, Dropbox, and many more.
 Botspot made this gui frontend for the popular rclone tool to connect to your cloud drives, download from them, upload to them, mount them to your file manager, and more. In addition, CloudBuddy features an interactive file browser to easily generate shareable links and to perform various server-side operations.
@@ -969,7 +969,7 @@ To run in terminal: ~/cloudbuddy/main.sh
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Deluge/icon-64.png?raw=true" height=32> ***[Deluge](https://github.com/Botspot/pi-apps/tree/master/apps/Deluge)***
 https://www.deluge-torrent.org - Botspot<br />
-Package app - 4363 Users!
+Package app - 4364 Users!
 ```
 Lightweight BitTorrent client
 Use this to download torrent files from the Internet. For example, you can download a Torrent version of Raspberry Pi OS.
@@ -985,7 +985,7 @@ Note: Torrents can contain illegal material, like pirated movies or cracked game
 https://deskreen.com/ - Thanks to pavlobu and all contibuters for developing Deskreen.
 Thanks to Crilum on GitHub for making the scripts.
 Thanks to ryanfortner on GitHub for having and hosting the debs!<br />
-ARM32/ARM64 - 1833 Users!
+ARM32/ARM64 - 1835 Users!
 ```
 Share your desktop to your browser, and turn any device into a second screen!
 
@@ -995,7 +995,7 @@ or run from your Terminal: deskreen
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Filezilla/icon-64.png?raw=true" height=32> ***[Filezilla](https://github.com/Botspot/pi-apps/tree/master/apps/Filezilla)***
 https://filezilla-project.org/ - Botspot<br />
-Package app - 8359 Users!
+Package app - 8381 Users!
 ```
 Download and upload files via FTP, FTPS, and HTTP
 This all allows you to connect to file-sharing servers on your home network or on the world wide web.
@@ -1008,7 +1008,7 @@ Note: For more cloud-storage, see the CloudBuddy app.
 https://httrack.com - Thanks to:
  - Xavier Roche and all contributors for creating HTTrack!
  - Thanks to Crilum on GitHub for adding HTTrack to Pi-Apps!<br />
-Package app - 1572 Users!
+Package app - 1571 Users!
 ```
 HTTrack is a free and easy-to-use offline browser utility.
 
@@ -1035,7 +1035,7 @@ It's written in Python. Persepolis is a Sample of Free and open source software.
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/SpeedTest-CLI/icon-64.png?raw=true" height=32> ***[SpeedTest-CLI](https://github.com/Botspot/pi-apps/tree/master/apps/SpeedTest-CLI)***
 https://www.speedtest.net/<br />
-ARM32/ARM64 - 12857 Users!!
+ARM32/ARM64 - 12863 Users!!
 ```
 Test your internet speed from a terminal!
 Are you familiar with speedtest.net? This tool is created by the same team.
@@ -1047,7 +1047,7 @@ To run in a terminal: speedtest
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/TeamViewer/icon-64.png?raw=true" height=32> ***[TeamViewer](https://github.com/Botspot/pi-apps/tree/master/apps/TeamViewer)***
 https://github.com/Benmac83/Teamviewer-installer-for-pi - Benmac83 on the Botspot discord server, GYKGamer on GitHub for the heads up on the client/host preview, and theofficialgman for the scripts<br />
-ARM32/ARM64 - 4834 Users!
+ARM32/ARM64 - 4842 Users!
 ```
 Remote desktop server and client software.
 To run: Menu -> Internet -> TeamViewer
@@ -1057,7 +1057,7 @@ If you get an error running it from command line follow the instructions it give
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Transmission/icon-64.png?raw=true" height=32> ***[Transmission](https://github.com/Botspot/pi-apps/tree/master/apps/Transmission)***
 https://transmissionbt.com - Botspot<br />
-Package app - 7944 Users!
+Package app - 7965 Users!
 ```
 Lightweight BitTorrent client
 Use this to download torrent files from the Internet. For example, you can download a Torrent version of Raspberry Pi OS.
@@ -1071,7 +1071,7 @@ Note: Torrents can contain illegal material, like pirated movies or cracked game
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Web%20Apps/icon-64.png?raw=true" height=32> ***[Web Apps](https://github.com/Botspot/pi-apps/tree/master/apps/Web%20Apps)***
 https://itsfoss.com/web-app-manager-linux-mint/ - linuxmint for maintaining the application
 theofficialgman for packaging it for pi-apps<br />
-ARM32/ARM64 - 5553 Users!
+ARM32/ARM64 - 5555 Users!
 ```
 Run websites as if they were apps.
 This is Linux Mint's official Web Apps program. Using it, you can run any website as a standalone app.
@@ -1084,7 +1084,7 @@ To run in a terminal: webapp-manager
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Xtreme%20Download%20Manager/icon-64.png?raw=true" height=32> ***[Xtreme Download Manager](https://github.com/Botspot/pi-apps/tree/master/apps/Xtreme%20Download%20Manager)***
 https://xtremedownloadmanager.com<br />
-ARM32/ARM64 - 4525 Users!
+ARM32/ARM64 - 4531 Users!
 ```
 Xtreme Download Manager is a powerful tool to increase download speed up-to 500%, save and convert streaming videos from thousands of websites, resume broken/dead downloads and schedule downloads.
 
@@ -1098,7 +1098,7 @@ Support for HTTP, HTTPS, FTP, DASH, HLS, HDS protocols, firewalls, proxy servers
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Better%20Chromium/icon-64.png?raw=true" height=32> ***[Better Chromium](https://github.com/Botspot/pi-apps/tree/master/apps/Better%20Chromium)***
 Botspot<br />
-ARM32/ARM64 - 9930 Users!
+ARM32/ARM64 - 9962 Users!
 ```
 Make the most of your browser.
 This is a collection of improvements for various aspects of Chromium.
@@ -1120,7 +1120,7 @@ With the exception of Widevine, this script simply adds files to the /etc/chromi
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Browsh/icon-64.png?raw=true" height=32> ***[Browsh](https://github.com/Botspot/pi-apps/tree/master/apps/Browsh)***
 https://www.brow.sh/<br />
-ARM32/ARM64 - 2335 Users!
+ARM32/ARM64 - 2336 Users!
 ```
 The modern text-based terminal browser.
 Browsh is a modern text-based browser for the terminal. It renders anything that a modern browser can; HTML5, CSS3, JS, video and even WebGL. Its main purpose is to be run on a remote server and accessed via SSH/Mosh or the in-browser HTML service in order to significantly reduce bandwidth and thus both increase browsing speeds and decrease bandwidth costs.
@@ -1133,7 +1133,7 @@ NOTE: This will also install firefox-esr
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Chromium/icon-64.png?raw=true" height=32> ***[Chromium](https://github.com/Botspot/pi-apps/tree/master/apps/Chromium)***
 Botspot<br />
-Package app - 155752 Users!!
+Package app - 156161 Users!!
 ```
 Open-source version of Google Chrome.
 If you are using Raspberry Pi OS, this browser has been optimized by the Raspberry Pi Foundation to include hardware acceleration and other various performance improvements.
@@ -1158,7 +1158,7 @@ All deb files are downloaded from https://archive.raspberrypi.org/debian/pool/ma
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Epiphany/icon-64.png?raw=true" height=32> ***[Epiphany](https://github.com/Botspot/pi-apps/tree/master/apps/Epiphany)***
 https://gitlab.gnome.org/GNOME/epiphany - open-sorcerrer64<br />
-Package app - 4154 Users!
+Package app - 4158 Users!
 ```
 Epiphany is a lightweight web browser based on the WebKit rendering engine. It is also known as GNOME Web.
 
@@ -1171,7 +1171,7 @@ To run: Menu  -> Internet -> Epiphany Web Browser
 https://firefox.com - Scripts made by chunky-milk
 Added to Pi-Apps by Tejas Singh YT
 Original Web-Browser made by Mozilla Foundation.<br />
-ARM32/ARM64 - 20079 Users!!
+ARM32/ARM64 - 20118 Users!!
 ```
 Latest stable Mozilla Firefox version available. (Downloaded from Ubuntu Repo)
 Mozilla Firefox, is a free and open-source web browser developed by the Mozilla Foundation.
@@ -1182,7 +1182,7 @@ To run in terminal: firefox
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Flow/icon-64.png?raw=true" height=32> ***[Flow](https://github.com/Botspot/pi-apps/tree/master/apps/Flow)***
 https://www.ekioh.com/flow-browser/ - Botspot<br />
-ARM32/ARM64 - 832 Users
+ARM32/ARM64 - 834 Users
 ```
 High-performance browser built from the ground up without relying on Chromium.
 This is a closed source web browser specifically designed for running on the Raspberry Pi platform. It makes extensive usage of the GPU, and it outperforms many faster computers on the same benchmark.
@@ -1195,7 +1195,7 @@ To run in a terminal: flow
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Min/icon-64.png?raw=true" height=32> ***[Min](https://github.com/Botspot/pi-apps/tree/master/apps/Min)***
 https://minbrowser.org/ - @ryanfortner (GitHub)<br />
-ARM32/ARM64 - 2398 Users!
+ARM32/ARM64 - 2401 Users!
 ```
 A fast, minimal browser that protects your privacy.
 
@@ -1205,7 +1205,7 @@ To run in terminal: min
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Pale%20Moon/icon-64.png?raw=true" height=32> ***[Pale Moon](https://github.com/Botspot/pi-apps/tree/master/apps/Pale%20Moon)***
 https://www.palemoon.org/ - Botspot<br />
-ARM32/ARM64 - 1536 Users!
+ARM32/ARM64 - 1539 Users!
 ```
 A distant fork of Firefox, this is a lightweight and customizable web browser.
 Pale Moon offers you a browsing experience in a browser completely built
@@ -1221,7 +1221,7 @@ To run in terminal: palemoon
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Puffin/icon-64.png?raw=true" height=32> ***[Puffin](https://github.com/Botspot/pi-apps/tree/master/apps/Puffin)***
 https://www.puffin.com/raspberry-pi/ - Botspot added this app to Pi-Apps.<br />
-ARM32/ARM64 - 6973 Users!
+ARM32/ARM64 - 6988 Users!
 ```
 Speeds up web browsing thanks to cloud servers.
 This web browser uses cloud servers to load websites for you, instead of making your Pi do it all.
@@ -1233,7 +1233,7 @@ To run in a terminal: puffin-internet-terminal-demo
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Quartz/icon-64.png?raw=true" height=32> ***[Quartz](https://github.com/Botspot/pi-apps/tree/master/apps/Quartz)***
 https://github.com/ksharindam/quartz-browser-qt5<br />
-ARM32/ARM64 - 850 Users
+ARM32/ARM64 - 851 Users
 ```
 A useful fast Web Browser for Windows and Linux written in pyqt5 webkit.
 
@@ -1246,7 +1246,7 @@ To save pages to read later, print feature can be used to save as pdf. And it ca
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Tor/icon-64.png?raw=true" height=32> ***[Tor](https://github.com/Botspot/pi-apps/tree/master/apps/Tor)***
 https://sourceforge.net/projects/tor-browser-ports/files/<br />
-ARM32/ARM64 - 14329 Users!!
+ARM32/ARM64 - 14350 Users!!
 ```
 The Tor Browser is a web broswer that anonymizes your web traffic using the Tor network, making it easy to protect your identity online.
 ```
@@ -1256,7 +1256,7 @@ https://vivaldi.com - Big thanks to chunky-milk for app idea and install script:
 https://github.com/chunky-milk/pi-bashscripts-files/tree/main/vivaldi
 
 Icon, description, and everything else required by pi-apps by Itai-Nelken<br />
-ARM32/ARM64 - 6669 Users!
+ARM32/ARM64 - 6677 Users!
 ```
 Fast, private browser with unique features.
 
@@ -1266,7 +1266,7 @@ Official Vivaldi browser for ARM Linux.
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/ArmCord/icon-64.png?raw=true" height=32> ***[ArmCord](https://github.com/Botspot/pi-apps/tree/master/apps/ArmCord)***
 https://github.com/ArmCord/ArmCord - @ryanfortner (GitHub)<br />
-ARM32/ARM64 - 1027 Users
+ARM32/ARM64 - 1029 Users
 ```
 ArmCord is a custom client designed to enhance your Discord experience while keeping everything lightweight.
 
@@ -1275,7 +1275,7 @@ Run from the Menu > Internet > ArmCord, or simply run `armcord` in a terminal.
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Caprine/icon-64.png?raw=true" height=32> ***[Caprine](https://github.com/Botspot/pi-apps/tree/master/apps/Caprine)***
 https://sindresorhus.com/caprine/<br />
-ARM32/ARM64 - 1673 Users!
+ARM32/ARM64 - 1677 Users!
 ```
 Caprine is an unofficial and privacy focused Facebook Messenger app with many useful features. 
 Built with Electron, Caprine features a Dark mode, keyboard shortcuts, ability to toggle last seen/typing indicators, work chat support, code blocks, custom text size, and an interface that adapts to resizing windows.
@@ -1285,7 +1285,7 @@ Caprine is a third-party app and is not affiliated with Facebook.
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Cawbird/icon-64.png?raw=true" height=32> ***[Cawbird](https://github.com/Botspot/pi-apps/tree/master/apps/Cawbird)***
 https://ibboard.co.uk/cawbird/ - IBBoard for continuously developing Cawbird.<br />
-ARM32/ARM64 - 440 Users
+ARM32/ARM64 - 441 Users
 ```
 Cawbird is a fork of the Corebird GTK Twitter client that continues to work with Twitter.
 
@@ -1294,7 +1294,7 @@ Cawbird works with the new APIs and includes a few fixes and modifications that 
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Discord/icon-64.png?raw=true" height=32> ***[Discord](https://github.com/Botspot/pi-apps/tree/master/apps/Discord)***
 https://github.com/SpacingBat3/WebCord/ - Discord app by SpacingBat3<br />
-ARM32/ARM64 - 34285 Users!!
+ARM32/ARM64 - 34303 Users!!
 ```
 Fast Discord client for ARM that mimics the official Discord client.
 The app runs independent to chromium and can be hidden to the system tray unlike other solutions out there.
@@ -1316,7 +1316,7 @@ Originally adapted from: https://learn.adafruit.com/raspberry-pi-e-mail-notifier
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Microsoft%20Teams/icon-64.png?raw=true" height=32> ***[Microsoft Teams](https://github.com/Botspot/pi-apps/tree/master/apps/Microsoft%20Teams)***
 https://github.com/IsmaelMartinez/teams-for-linux - @IsmaelMartinez on GitHub for the creation of the app.<br />
-ARM32/ARM64 - 3677 Users!
+ARM32/ARM64 - 3682 Users!
 ```
 Microsoft Teams is a proprietary business communication platform developed by Microsoft, as part of the Microsoft 365 family of products. 
 Teams primarily competes with the similar service Slack, offering workspace chat and videoconferencing, file storage, and application integration. 
@@ -1328,7 +1328,7 @@ Build with nativefier.
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Telegram/icon-64.png?raw=true" height=32> ***[Telegram](https://github.com/Botspot/pi-apps/tree/master/apps/Telegram)***
 https://github.com/telegramdesktop/tdesktop<br />
-ARM64 ONLY - 5688 Users!
+ARM64 ONLY - 5694 Users!
 ```
 Telegram is a free and open source, cross-platform, cloud-based instant messaging software. This service also provides end-to-end encrypted video calling, VoIP, file sharing and several other features. 
 
@@ -1338,7 +1338,7 @@ To run from terminal: telegram-desktop
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Thunderbird/icon-64.png?raw=true" height=32> ***[Thunderbird](https://github.com/Botspot/pi-apps/tree/master/apps/Thunderbird)***
 https://www.thunderbird.net/features - Botspot<br />
-Package app - 13938 Users!!
+Package app - 13971 Users!!
 ```
 Email client with many features like a tabbed interface, smart spam filter, address book, search and filter tools, encryption, and numerous add-ons.
 To run: Menu -> Internet -> Thunderbird
@@ -1368,7 +1368,7 @@ To run: Menu -> Internet -> WeChat
 no website - Apps compiled using Nativefier and DEB packages hosted by cycool29
 Nativefier made by jiahaog.
 Thanks to Botspot for help with debugging the menu shortcut and for creating pi-apps!<br />
-ARM32/ARM64 - 6921 Users!
+ARM32/ARM64 - 6927 Users!
 ```
 Nativefier Whatsapp Web webapp
 
@@ -1381,7 +1381,7 @@ menu>internet>Whatsapp Web
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Zoom/icon-64.png?raw=true" height=32> ***[Zoom](https://github.com/Botspot/pi-apps/tree/master/apps/Zoom)***
 https://github.com/Botspot/pi-apps/issues/188<br />
-ARM32/ARM64 - 19273 Users!!
+ARM32/ARM64 - 19278 Users!!
 ```
 Zoom video calls on the Raspberry Pi.
 This is the full desktop app, so you can do virtual backgrounds and Gallery View!
@@ -1394,7 +1394,7 @@ To run in a terminal: ~/zoom/runzoom.sh
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Zoom%20PWA/icon-64.png?raw=true" height=32> ***[Zoom PWA](https://github.com/Botspot/pi-apps/tree/master/apps/Zoom%20PWA)***
 https://github.com/Botspot/zoom-pwa - Botspot<br />
-ARM32/ARM64 - 1543 Users!
+ARM32/ARM64 - 1546 Users!
 ```
 Web-app for Zoom
 This is basically a web browser running Zoom's new Progressive Web App. Performance is better in some ways and worse in others.
@@ -1410,7 +1410,7 @@ To run in a terminal: cat ~/.local/share/applications/chrome-gbmplfifepjenigdepe
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Audacious/icon-64.png?raw=true" height=32> ***[Audacious](https://github.com/Botspot/pi-apps/tree/master/apps/Audacious)***
 https://audacious-media-player.org/ - Botspot<br />
-Package app - 19141 Users!!
+Package app - 19176 Users!!
 ```
 Lightweight but flexible audio player
 This is a playlist-style audio player, allowing you to drag folders and files to the list. It includes numerous audio effects, visualizations, and skins - even several Winamp ones!
@@ -1420,7 +1420,7 @@ To run in a terminal: audacious
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Audacity/icon-64.png?raw=true" height=32> ***[Audacity](https://github.com/Botspot/pi-apps/tree/master/apps/Audacity)***
 https://www.audacityteam.org/ - Botspot<br />
-Package app - 9087 Users!
+Package app - 9100 Users!
 ```
 Easy-to-use audio editor with numerous features
 Supports live-recording, import/export, editing, effects, plugins, visualizations, keyboard shurtcuts, and much more.
@@ -1432,7 +1432,7 @@ Also see MuseScore2 and Sonic-Pi
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Bongo%20Cam/icon-64.png?raw=true" height=32> ***[Bongo Cam](https://github.com/Botspot/pi-apps/tree/master/apps/Bongo%20Cam)***
 https://github.com/kuroni/bongocat-osu - Install code made by Raspberry Pi News on Youtube
 Original app made by kuromi: https://github.com/kuroni/bongocat-osu<br />
-ARM32 ONLY - 2579 Users!
+ARM32 ONLY - 2578 Users!
 ```
 If you want to make a video but don't want to show your face, why not use this animated cat program?
 This app displays a cat. It can type on the keyboard or move the mouse. It mirrors your mouse movements.
@@ -1445,7 +1445,7 @@ NOTE: The app files are stored in ~/bongocam/
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Chromium%20Widevine/icon-64.png?raw=true" height=32> ***[Chromium Widevine](https://github.com/Botspot/pi-apps/tree/master/apps/Chromium%20Widevine)***
 https://github.com/Botspot/chromium-v84-widevine<br />
-ARM32 ONLY - 16717 Users!!
+ARM32 ONLY - 16721 Users!!
 ```
 Widevine DRM support for any version of chromium-browser.
 This adds ChromeOS's Widevine video decoding library to Chromium, and creates a second menu button with a ChromeOS user-agent. All websites will think your Pi is a Chromebook!
@@ -1471,7 +1471,7 @@ This is known to work on these websites:
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/FreeTube/icon-64.png?raw=true" height=32> ***[FreeTube](https://github.com/Botspot/pi-apps/tree/master/apps/FreeTube)***
 https://freetubeapp.io/ - Installation Script and added to Pi-Apps by RPICoder<br />
-ARM32/ARM64 - 13320 Users!!
+ARM32/ARM64 - 13329 Users!!
 ```
 Privacy-friendly YouTube player.
 Use YouTube without advertisements and prevent Google from tracking you with their cookies and JavaScript.
@@ -1482,7 +1482,7 @@ Disabling the compositor improves playback performance.
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Kodi/icon-64.png?raw=true" height=32> ***[Kodi](https://github.com/Botspot/pi-apps/tree/master/apps/Kodi)***
 https://kodi.tv/about - Botspot<br />
-ARM32/ARM64 - 7888 Users!
+ARM32/ARM64 - 7902 Users!
 ```
 Kodi is the ultimate entertainment center.
 Kodi excels at:
@@ -1504,7 +1504,7 @@ To make this run on startup, consider using the Autostar app.
 https://lmms.io - Thanks to:
  - the LMMS community for developing LMMS
  - @Crilum on GitHub for adding LMMS to Pi-Apps <br />
-Package app - 1769 Users!
+Package app - 1770 Users!
 ```
 LMMS (Let’s Make Music) is a free, open-source and cross-platform software for making music on your computer, made by musicians, for musicians. It comes with a user-friendly and modern interface.
 
@@ -1523,7 +1523,7 @@ Features:
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/MuseScore/icon-64.png?raw=true" height=32> ***[MuseScore](https://github.com/Botspot/pi-apps/tree/master/apps/MuseScore)***
 https://musescore.org - Botspot
 theofficialgman for appimages<br />
-ARM32/ARM64 - 1465 Users
+ARM32/ARM64 - 1466 Users
 ```
 Professional music notation software - LATEST MuseScore 4!
 To run: Menu -> Sound & Video -> MuseScore 4
@@ -1532,7 +1532,7 @@ To run in terminal: mscore
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/OBS%20Studio/icon-64.png?raw=true" height=32> ***[OBS Studio](https://github.com/Botspot/pi-apps/tree/master/apps/OBS%20Studio)***
 https://obsproject.com/ - Install script made by Botspot and RPICoder :)<br />
-ARM32/ARM64 - 16890 Users!!
+ARM32/ARM64 - 16905 Users!!
 ```
 Free and open source software for video recording and live streaming.
 
@@ -1542,7 +1542,7 @@ To run in a terminal: obs
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Reaper/icon-64.png?raw=true" height=32> ***[Reaper](https://github.com/Botspot/pi-apps/tree/master/apps/Reaper)***
 https://reaper.fm - Thanks to @Crilum on GitHub for adding this app to Pi-Apps<br />
-ARM32/ARM64 - 811 Users
+ARM32/ARM64 - 815 Users
 ```
 REAPER is a complete digital audio production application for computers, offering a full multitrack audio and MIDI recording, editing, processing, mixing and mastering toolset.
 REAPER supports a vast range of hardware, digital formats and plugins, and can be comprehensively extended, scripted and modified.
@@ -1588,7 +1588,7 @@ To run in Terminal: renoise
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/SimpleScreenRecorder/icon-64.png?raw=true" height=32> ***[SimpleScreenRecorder](https://github.com/Botspot/pi-apps/tree/master/apps/SimpleScreenRecorder)***
 https://www.maartenbaert.be/simplescreenrecorder/ - App Made by: MaartenBaert
 Suggestion from Kolpix<br />
-Package app - 4513 Users!
+Package app - 4519 Users!
 ```
 Feature-rich screen recorder for X11 and OpenGL
 Simple Screen Recorder is, despite its name, an actually feature-rich screen recorder. The name reflects the fact that it is simple to use unlike many other free screen recording applications available. It can be easily configured to start recording from an intuitive wizard-like interface.
@@ -1613,14 +1613,14 @@ To run in a terminal: sonic-pi
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/WACUP%20(new%20WinAmp)/icon-64.png?raw=true" height=32> ***[WACUP (new WinAmp)](https://github.com/Botspot/pi-apps/tree/master/apps/WACUP%20(new%20WinAmp))***
 https://getwacup.com/ - Botspot for the scripts
 ralf1307 (github) issue #192 for the suggestion.<br />
-ARM32 ONLY - 2368 Users!
+ARM32 ONLY - 2369 Users!
 ```
 Cross-platform audio player - emulated Windows app
 ```
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Waveform/icon-64.png?raw=true" height=32> ***[Waveform](https://github.com/Botspot/pi-apps/tree/master/apps/Waveform)***
 https://tracktion.com/products/waveform-free - Thanks to @Crilum on GitHub for adding this app to Pi-Apps!<br />
-ARM32/ARM64 - 428 Users
+ARM32/ARM64 - 431 Users
 ```
 Waveform is a proprietary Digital Audio Workstation specializing in creative and inspirational workflows.
 
@@ -1635,7 +1635,7 @@ To run from Terminal: Waveform11
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/YouTubuddy/icon-64.png?raw=true" height=32> ***[YouTubuddy](https://github.com/Botspot/pi-apps/tree/master/apps/YouTubuddy)***
 https://github.com/Botspot/youtubuddy - Botspot added this to Pi-Apps.<br />
-ARM32/ARM64 - 15094 Users!!
+ARM32/ARM64 - 15105 Users!!
 ```
 Simple YouTube search engine, downloader and player.
 - No web browser required! Easily search for videos and play them with a few clicks.
@@ -1647,7 +1647,7 @@ Simple YouTube search engine, downloader and player.
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/AbiWord/icon-64.png?raw=true" height=32> ***[AbiWord](https://github.com/Botspot/pi-apps/tree/master/apps/AbiWord)***
 http://www.abisource.com/ -  open-sorcerer64<br />
-Package app - 1793 Users!
+Package app - 1795 Users!
 ```
 A free and open-source alternative to Microsoft Word.  
 
@@ -1662,7 +1662,7 @@ To run in terminal:  abiword.
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Libreoffice%20MS%20theme/icon-64.png?raw=true" height=32> ***[Libreoffice MS theme](https://github.com/Botspot/pi-apps/tree/master/apps/Libreoffice%20MS%20theme)***
 https://github.com/Botspot/libreoffice-ms-theme - Botspot made this script and theme.<br />
-ARM32/ARM64 - 6818 Users!
+ARM32/ARM64 - 6822 Users!
 ```
 Make Libreoffice to look like Microsoft office - icon theme and tabbed interface.
 The icon theme was obtained from here: https://www.deviantart.com/charliecnr/art/Office-2013-theme-for-LibreOffice-512127527
@@ -1672,7 +1672,7 @@ Currently, the tabbed interface works for Calc, Impress, and Writer. Base and Ma
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/LibreOffice/icon-64.png?raw=true" height=32> ***[LibreOffice](https://github.com/Botspot/pi-apps/tree/master/apps/LibreOffice)***
 https://www.libreoffice.org - Botspot<br />
-Package app - 67061 Users!!
+Package app - 67199 Users!!
 ```
 Free office suite including a word editor, slideshow, spreadsheet, database, and image editor
 To run: Menu -> Office -> LibreOffice
@@ -1682,7 +1682,7 @@ To make it look and feel like Microsoft Office, see the "Libreoffice MS Theme" a
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/NixNote2/icon-64.png?raw=true" height=32> ***[NixNote2](https://github.com/Botspot/pi-apps/tree/master/apps/NixNote2)***
 https://github.com/baumgarr/Nixnote2 - Botspot<br />
-Package app - 1216 Users
+Package app - 1217 Users
 ```
 Take notes, organize your schedule, and save websites with this offline and open-source Evernote client.
 To run: Menu -> Internet -> NixNote2
@@ -1704,7 +1704,7 @@ Run from Terminal: flatpak run io.github.lainsce.Notejot
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/WPS%20Office/icon-64.png?raw=true" height=32> ***[WPS Office](https://github.com/Botspot/pi-apps/tree/master/apps/WPS%20Office)***
 https://www.wps.com - Botspot figured out how to install WPS Office on PiOS64. (dependency handling)
 Botspot figured out how to install WPS Office on PiOS32. (chroot setup)<br />
-ARM32/ARM64 - 3026 Users!
+ARM32/ARM64 - 3029 Users!
 ```
 This is a Chinese clone of Microsoft Office.
 It includes Word, Excel, PowerPoint, a PDF viewer, and a web browser. It appears to be free software and you don't need to create an account to use it.
@@ -1733,7 +1733,7 @@ If you are using a 64-bit OS:
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Arduino/icon-64.png?raw=true" height=32> ***[Arduino](https://github.com/Botspot/pi-apps/tree/master/apps/Arduino)***
 https://www.arduino.cc/en/main/software<br />
-ARM32/ARM64 - 16187 Users!!
+ARM32/ARM64 - 16201 Users!!
 ```
 Arduino IDE 1.8.X. Now called Arduino IDE Legacy, based on the Java and Python Frameworks.
 Arduino IDE 2.X has not been released for ARMhf/ARM64 Linux, based on the Electron and Javascript/Typescript Frameworks.
@@ -1745,7 +1745,7 @@ To run in a terminal: arduino
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/BlockPi/icon-64.png?raw=true" height=32> ***[BlockPi](https://github.com/Botspot/pi-apps/tree/master/apps/BlockPi)***
 https://github.com/alienzhangyw/BlockPi - Botspot made the app's install scripts<br />
-ARM32/ARM64 - 3961 Users!
+ARM32/ARM64 - 3964 Users!
 ```
 Create python programs using drag-n-drop blocks
 A visual programming editor app for Raspberry Pi, built on Google Blockly, made for RPi users or kids to learn coding.
@@ -1756,7 +1756,7 @@ To run in a terminal: /opt/BlockPi/blockpi
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/BlueJ%20Java%20IDE/icon-64.png?raw=true" height=32> ***[BlueJ Java IDE](https://github.com/Botspot/pi-apps/tree/master/apps/BlueJ%20Java%20IDE)***
 https://bluej.org - open-sorcerer64<br />
-Package app - 24555 Users!!
+Package app - 24580 Users!!
 ```
 A simple but powerful Java IDE.
 
@@ -1767,7 +1767,7 @@ To run: Menu -> Programming -> BlueJ Java IDE
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Codex/icon-64.png?raw=true" height=32> ***[Codex](https://github.com/Botspot/pi-apps/tree/master/apps/Codex)***
 https://github.com/jcv8000/Codex<br />
-ARM32/ARM64 - 1297 Users
+ARM32/ARM64 - 1299 Users
 ```
 A free note-taking software for programmers and Computer Science students.
 
@@ -1778,7 +1778,7 @@ To run: Menu -> Accessories -> Codex
 https://www.electronjs.org/fiddle - Thanks to:
  - All contributers to Electron, and Electron Fiddle.
  - Crilum on GitHub for making the scripts.<br />
-ARM32/ARM64 - 503 Users
+ARM32/ARM64 - 504 Users
 ```
 Electron Fiddle lets you create and play with small Electron experiments. 
 
@@ -1792,7 +1792,7 @@ Run from Terminal: electron-fiddle
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Github-CLI/icon-64.png?raw=true" height=32> ***[Github-CLI](https://github.com/Botspot/pi-apps/tree/master/apps/Github-CLI)***
 https://cli.github.com/ - Added to pi-apps by Itai-Nelken<br />
-ARM32/ARM64 - 4987 Users!
+ARM32/ARM64 - 4988 Users!
 ```
 gh is GitHub on the command line.
 It brings pull requests, issues, and other GitHub concepts to the terminal next to where you are already working with git and your code.
@@ -1802,7 +1802,7 @@ to run (terminal only): gh
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Github%20Desktop/icon-64.png?raw=true" height=32> ***[Github Desktop](https://github.com/Botspot/pi-apps/tree/master/apps/Github%20Desktop)***
 https://desktop.github.com/ - Added to pi-apps and compiled by theofficialgman<br />
-ARM32/ARM64 - 2431 Users!
+ARM32/ARM64 - 2433 Users!
 ```
 Github Desktop is a GUI git client.
 Focus on what matters instead of fighting with Git. Whether you're new to Git or a seasoned user, GitHub Desktop simplifies your development workflow.
@@ -1813,7 +1813,7 @@ Run from Terminal: github-desktop
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Gnome%20Builder%20IDE/icon-64.png?raw=true" height=32> ***[Gnome Builder IDE](https://github.com/Botspot/pi-apps/tree/master/apps/Gnome%20Builder%20IDE)***
 https://wiki.gnome.org/Apps/Builder<br />
-ARM64 ONLY - 23 Users
+ARM64 ONLY - 24 Users
 ```
 Builder is an actively developed Integrated Development Environment for GNOME.
 It combines integrated support for essential GNOME technologies such as GTK+, GLib, and GNOME APIs with features that any developer will appreciate, like syntax highlighting and snippets.
@@ -1824,7 +1824,7 @@ You can rely on predictable releases of Builder with each new release of GNOME e
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Intellij%20IDEA/icon-64.png?raw=true" height=32> ***[Intellij IDEA](https://github.com/Botspot/pi-apps/tree/master/apps/Intellij%20IDEA)***
 https://www.jetbrains.com/idea/ - Thanks to GlacierPark19 for suggesting this app be added.
 Botspot made it.<br />
-ARM32/ARM64 - 2966 Users!
+ARM32/ARM64 - 2967 Users!
 ```
 IntelliJ IDEA is an IDE designed to maximize developer productivity.
 It does the routine and repetitive tasks for you by providing clever code completion, static code analysis, and refactorings, and lets you focus on the bright side of software development, making it not only productive but also an enjoyable experience.
@@ -1840,7 +1840,7 @@ This IDE is used by many learning institutions and colleges for their classes.
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Mu/icon-64.png?raw=true" height=32> ***[Mu](https://github.com/Botspot/pi-apps/tree/master/apps/Mu)***
 https://codewith.mu/ - Botspot<br />
-Package app - 15878 Users!!
+Package app - 15940 Users!!
 ```
 A simple Python editor for beginner programmers.
 This is probably the simplest Python code editor available, with an intuitive UI designed to make sense on first run. Mu is the recommended Python IDE by the Raspberry Pi Foundation.
@@ -1848,7 +1848,7 @@ This is probably the simplest Python code editor available, with an intuitive UI
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Notepad%20++/icon-64.png?raw=true" height=32> ***[Notepad ++](https://github.com/Botspot/pi-apps/tree/master/apps/Notepad%20++)***
 https://notepad-plus-plus.org/ - App added to pi-apps by RPICoder<br />
-ARM32 ONLY - 8266 Users!
+ARM32 ONLY - 8271 Users!
 ```
 Notepad++ is a free source code editor and Notepad replacement that supports several languages. 
 To Run:  Menu -> Accessories -> Notepad++
@@ -1871,7 +1871,7 @@ To run in a terminal: ~/.local/share/processing-*/processing
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Pycharm%20CE/icon-64.png?raw=true" height=32> ***[Pycharm CE](https://github.com/Botspot/pi-apps/tree/master/apps/Pycharm%20CE)***
 https://www.jetbrains.com/pycharm/ - Thanks to gam3t3chelectronicshobbyhouse a.k.a 'Gam3t3ch' for "Installing PyCharm on Raspberry Pi 4" from element14. Also, fabianmendes for introducing it into pi-apps.<br />
-ARM32/ARM64 - 7999 Users!
+ARM32/ARM64 - 8006 Users!
 ```
 Python Community Edition IDE for Professional and Educational Developers.
 To run: Menu -> Programming -> Pycharm Community Edition
@@ -1884,7 +1884,7 @@ For Educational purposes, the "EDUtools" plugin can be installed. Go to the righ
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Remarkable/icon-64.png?raw=true" height=32> ***[Remarkable](https://github.com/Botspot/pi-apps/tree/master/apps/Remarkable)***
 https://remarkableapp.github.io - Added to Pi-Apps by Itai-Nelken.
 Thanks to seiferteric on GitHub for providing the DEB package fix.<br />
-ARM32/ARM64 - 1417 Users
+ARM32/ARM64 - 1418 Users
 ```
 A fully featured Markdown editor for Linux.
 Remarkable has many features including:
@@ -1900,7 +1900,7 @@ Remarkable has many features including:
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Scratch%202/icon-64.png?raw=true" height=32> ***[Scratch 2](https://github.com/Botspot/pi-apps/tree/master/apps/Scratch%202)***
 https://github.com/Botspot/scratch2 - Botspot<br />
-ARM32 ONLY - 2353 Users!
+ARM32 ONLY - 2356 Users!
 ```
 Scratch 2 was removed from RPiOS in January. Install it back with this app!
 Scratch 2 is significantly faster than Scratch 3. It uses far less CPU, and generally will run better than Scratch 3 on older Pies.
@@ -1910,7 +1910,7 @@ To run in a terminal: scratch2
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Scratch%203/icon-64.png?raw=true" height=32> ***[Scratch 3](https://github.com/Botspot/pi-apps/tree/master/apps/Scratch%203)***
 https://scratch.mit.edu - Botspot<br />
-Package app - 35056 Users!!
+Package app - 35120 Users!!
 ```
 Enjoy learning computer programming with drag-n-drop blocks!
 This is Raspberry Pi's official electron build of Scratch 3 and it runs offline.
@@ -1957,7 +1957,7 @@ To run in a terminal: ~/stackedit/StackEdit
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Sublime%20Text/icon-64.png?raw=true" height=32> ***[Sublime Text](https://github.com/Botspot/pi-apps/tree/master/apps/Sublime%20Text)***
 https://www.sublimetext.com/ - Added to pi-apps by Itai Nelken<br />
-ARM32/ARM64 - 5461 Users!
+ARM32/ARM64 - 5464 Users!
 ```
 Cross-platform source code editor with a Python application programming interface.
 It natively supports many programming languages and markup languages. Additional features can be added with plugins.
@@ -1972,7 +1972,7 @@ However on arm64 based Operating Systems this runs the latest Sublime Text 4 wit
 https://turbowarp.org/ - App added to pi-apps by Raspberry Pi News (bit.ly/rpnsite)
 
 Made by the TurboWarp dev team (https://github.com/TurboWarp/)<br />
-ARM32/ARM64 - 1958 Users!
+ARM32/ARM64 - 1960 Users!
 ```
 Scratch 3 Desktop, but runs much faster. Also known as 'TurboWarp'
 TurboWarp is a Scratch mod that compiles projects to JavaScript to make them run really fast. Also has dark mode, addons, and more. It even works when you're offline, just like the original Scratch Desktop.
@@ -1984,7 +1984,7 @@ To run: Menu -> Programming -> TurboWarp
 https://code.visualstudio.com/ - Install script written by RaspberryPiNews on YT
 Small change to description by CleanMachine1
 Original program made by Microsoft<br />
-ARM32/ARM64 - 17371 Users!!
+ARM32/ARM64 - 17390 Users!!
 ```
 Visual Studio Code is a free source-code editor made by Microsoft.
 Features include support for debugging, syntax highlighting, intelligent code completion, snippets, code refactoring, and embedded Git
@@ -1995,7 +1995,7 @@ Note: If you are using Raspberry Pi OS, you don't need to install this app. Just
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/VSCodium/icon-64.png?raw=true" height=32> ***[VSCodium](https://github.com/Botspot/pi-apps/tree/master/apps/VSCodium)***
 https://vscodium.com/ - Added to pi-apps by @ryanfortner (Github)<br />
-ARM32/ARM64 - 2913 Users!
+ARM32/ARM64 - 2915 Users!
 ```
 Visual Studio Code builds without the telemetry and tracking.
 Microsoft's vscode source code is open source (MIT-licensed), but the product available for download (Visual Studio Code) is licensed under this not-FLOSS license and contains telemetry/tracking.
@@ -2004,7 +2004,7 @@ Microsoft's vscode source code is open source (MIT-licensed), but the product av
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/All%20Is%20Well/icon-64.png?raw=true" height=32> ***[All Is Well](https://github.com/Botspot/pi-apps/tree/master/apps/All%20Is%20Well)***
 https://github.com/spectrumgamer75/All-is-well<br />
-ARM32/ARM64 - 15774 Users!!
+ARM32/ARM64 - 15786 Users!!
 ```
 ALL IS WELL is a bash script that allows users to easily update and upgrade their repositories and packages on linux.
 It will also fix any broken packages and dependencies. Forget about typing all update/upgrade commands  manually, when ALL IS WELL!
@@ -2012,7 +2012,7 @@ It will also fix any broken packages and dependencies. Forget about typing all u
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Autostar/icon-64.png?raw=true" height=32> ***[Autostar](https://github.com/Botspot/pi-apps/tree/master/apps/Autostar)***
 https://github.com/Botspot/autostar - Botspot made, Botspot added.<br />
-ARM32/ARM64 - 5277 Users!
+ARM32/ARM64 - 5288 Users!
 ```
 Simple utility to make programs run on boot. The sky's the limit.
 People use this to:
@@ -2027,7 +2027,7 @@ To run in terminal: ~/autostar/main.sh
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/BleachBit/icon-64.png?raw=true" height=32> ***[BleachBit](https://github.com/Botspot/pi-apps/tree/master/apps/BleachBit)***
 https://www.bleachbit.org/<br />
-ARM32/ARM64 - 5190 Users!
+ARM32/ARM64 - 5195 Users!
 ```
 BleachBit is a free and open-source disk space cleaner, privacy manager, and computer system optimizer. Not outdated like the APT repo's BleachBit.
 
@@ -2049,7 +2049,7 @@ Comparison to APT version:
 https://github.com/aristocratos/btop - Thanks to:
  - aristocratos and all contributers.
  - Crilum on GitHub for writing the scripts.<br />
-ARM32/ARM64 - 3697 Users!
+ARM32/ARM64 - 3698 Users!
 ```
 Awesome terminal resource monitor and task manager, similar to htop.
 
@@ -2063,7 +2063,7 @@ If you want to look at screenshots of btop, go to the GitHub README.
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Clam%20Antivirus/icon-64.png?raw=true" height=32> ***[Clam Antivirus](https://github.com/Botspot/pi-apps/tree/master/apps/Clam%20Antivirus)***
 https://gitlab.com/dave_m/clamtk<br />
-ARM32/ARM64 - 9940 Users!
+ARM32/ARM64 - 9948 Users!
 ```
 Open-source antivirus for your pi
 Run with the command "clamtk" or go to Menu > Utility > ClamTK.
@@ -2076,7 +2076,7 @@ Run with the command "clamtk" or go to Menu > Utility > ClamTK.
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/CommanderPi/icon-64.png?raw=true" height=32> ***[CommanderPi](https://github.com/Botspot/pi-apps/tree/master/apps/CommanderPi)***
 https://github.com/Jack477/CommanderPi<br />
-ARM32/ARM64 - 29153 Users!!
+ARM32/ARM64 - 29171 Users!!
 ```
 Easy RaspberryPi4 GUI system management
 Using CommanderPi, you can change overclock settings, bootloader settings, switch kernels, and view performance diagnostics.
@@ -2086,7 +2086,7 @@ To run in a terminal: ~/CommanderPi/src/start.sh
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Disk%20Usage%20Analyzer/icon-64.png?raw=true" height=32> ***[Disk Usage Analyzer](https://github.com/Botspot/pi-apps/tree/master/apps/Disk%20Usage%20Analyzer)***
 https://wiki.gnome.org/Apps/DiskUsageAnalyzer - Botspot<br />
-Package app - 29922 Users!!
+Package app - 29997 Users!!
 ```
 Ever wonder where you put that big file, or why your SD card is full? Now you can, with a glance at a pie chart.
 To run: Menu -> System Tools -> Disk Usage Analyzer
@@ -2095,7 +2095,7 @@ To run in a terminal: baobab
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/GParted/icon-64.png?raw=true" height=32> ***[GParted](https://github.com/Botspot/pi-apps/tree/master/apps/GParted)***
 https://gparted.org - Botspot<br />
-Package app - 46897 Users!!
+Package app - 46988 Users!!
 ```
 Graphically manage disk partitions
 With GParted you can resize, copy, and move partitions without data loss, enabling you to:
@@ -2110,7 +2110,7 @@ To run in a terminal: sudo gparted
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Neofetch/icon-64.png?raw=true" height=32> ***[Neofetch](https://github.com/Botspot/pi-apps/tree/master/apps/Neofetch)***
 https://github.com/dylanaraps/neofetch - App Credit: dylanaraps - (GitHub: https://github.com/dylanaraps)
 Patches: theofficialgman<br />
-ARM32/ARM64 - 23900 Users!!
+ARM32/ARM64 - 23905 Users!!
 ```
 An aesthetically pleasing bash script to show system information.
 
@@ -2142,7 +2142,7 @@ Pika Backup is designed to save your personal data and does not support complete
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Pi%20Power%20Tools/icon-64.png?raw=true" height=32> ***[Pi Power Tools](https://github.com/Botspot/pi-apps/tree/master/apps/Pi%20Power%20Tools)***
 https://github.com/Botspot/Pi-Power-Tools<br />
-ARM32/ARM64 - 21165 Users!!
+ARM32/ARM64 - 21183 Users!!
 ```
 Easily edit RaspiOS image files with a suite of useful tools.
 All features: Advanced Mount, Shrink, Expand, Flash, Boot in a VM, Download, Mount (View), Edit partitions, and Repair.
@@ -2153,7 +2153,7 @@ To run in a terminal: ~/Pi-Power-Tools/home
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Synaptic/icon-64.png?raw=true" height=32> ***[Synaptic](https://github.com/Botspot/pi-apps/tree/master/apps/Synaptic)***
 https://www.lifewire.com/guide-to-synaptic-package-manager-220570y - Botspot<br />
-Package app - 17639 Users!!
+Package app - 17689 Users!!
 ```
 Advanced APT-package-management tool
 To run: Menu -> Preferences -> Synaptic Package Manager
@@ -2162,7 +2162,7 @@ To run in terminal: sudo synaptic
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Syncthing/icon-64.png?raw=true" height=32> ***[Syncthing](https://github.com/Botspot/pi-apps/tree/master/apps/Syncthing)***
 https://syncthing.net - @theofficialgman on GitHub for the scripts<br />
-ARM32/ARM64 - 786 Users
+ARM32/ARM64 - 787 Users
 ```
 A sync manager that syncs folders to different devices no matter where you are!
 to start, go to Internet => Syncthing start
@@ -2172,7 +2172,7 @@ Terminal: syncthing.
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Sysmon/icon-64.png?raw=true" height=32> ***[Sysmon](https://github.com/Botspot/pi-apps/tree/master/apps/Sysmon)***
 https://github.com/t0xic0der/sysmon - @t0xic0der on GitHub for the creation of the app
 @ryanfortner on GitHub for the scripts<br />
-ARM32/ARM64 - 2087 Users!
+ARM32/ARM64 - 2090 Users!
 ```
 Monitor your Raspberry Pi using a web browser on another computer.
 This is a background service that hosts a website at <your Pi's IP address>:6969. Using any computer on your local network, you can go to that website and view many useful statistics. (And some useless ones too)
@@ -2185,7 +2185,7 @@ As mentioned earlier, the website is only visible to computers in the local netw
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/SysMonTask/icon-64.png?raw=true" height=32> ***[SysMonTask](https://github.com/Botspot/pi-apps/tree/master/apps/SysMonTask)***
 https://github.com/KrispyCamel4u/SysMonTask - @KrispyCamel4u (GitHub) for the program
 @ryanfortner (GitHub) for the scripts<br />
-ARM32/ARM64 - 2959 Users!
+ARM32/ARM64 - 2962 Users!
 ```
 Linux system monitor similar to the Windows task manager, written in Python.
 Run via the Main Menu > System Tools > SysMonTask.
@@ -2194,7 +2194,7 @@ Run via the Main Menu > System Tools > SysMonTask.
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/System%20Monitoring%20Center/icon-64.png?raw=true" height=32> ***[System Monitoring Center](https://github.com/Botspot/pi-apps/tree/master/apps/System%20Monitoring%20Center)***
 https://github.com/hakandundar34coding/system-monitoring-center - @hakandundar34coding (GitHub)
 @ryanfortner (GitHub)<br />
-ARM32/ARM64 - 4504 Users!
+ARM32/ARM64 - 4511 Users!
 ```
 Graphical Linux System Monitor that provides information about CPU/RAM/Disk/Network/GPU performance, sensors, processes, users, startup programs, services and system info.
 
@@ -2222,7 +2222,7 @@ to run CLI interface from terminal: timeshift
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Update%20Buddy/icon-64.png?raw=true" height=32> ***[Update Buddy](https://github.com/Botspot/pi-apps/tree/master/apps/Update%20Buddy)***
 https://github.com/Botspot/update-buddy<br />
-ARM32/ARM64 - 12000 Users!!
+ARM32/ARM64 - 12006 Users!!
 ```
 Automatically check for APT updates on boot.
 If anything can be upgraded, asks permission to upgrade.
@@ -2234,7 +2234,7 @@ To run in a terminal: ~/update-buddy/onstartup.sh
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Alacritty%20Terminal/icon-64.png?raw=true" height=32> ***[Alacritty Terminal](https://github.com/Botspot/pi-apps/tree/master/apps/Alacritty%20Terminal)***
 https://github.com/alacritty/alacritty - theofficialgman for building the debs.
 barnumbirr on github for making the debian sources.<br />
-ARM32/ARM64 - 1962 Users!
+ARM32/ARM64 - 1963 Users!
 ```
 A fast, cross-platform, OpenGL terminal emulator
 
@@ -2256,7 +2256,7 @@ To run in terminal: ~/cool-retro-term/cool-retro-term
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/eDEX-UI/icon-64.png?raw=true" height=32> ***[eDEX-UI](https://github.com/Botspot/pi-apps/tree/master/apps/eDEX-UI)***
 https://github.com/GitSquared/edex-ui<br />
-ARM32/ARM64 - 6612 Users!
+ARM32/ARM64 - 6613 Users!
 ```
 Futuristic hacker terminal
 Inspired from Hollywood, this terminal is beautiful to look at and will impress your friends. It's a fully-functional bash terminal, system monitor, file manager, and on-screen keyboard, all in one fullscreen window.
@@ -2272,7 +2272,7 @@ Novaspirit Tech made an excellent walkthrough video a while ago: https://www.you
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Guake%20Terminal/icon-64.png?raw=true" height=32> ***[Guake Terminal](https://github.com/Botspot/pi-apps/tree/master/apps/Guake%20Terminal)***
 http://guake-project.org/ - Botspot<br />
-ARM32/ARM64 - 1522 Users!
+ARM32/ARM64 - 1523 Users!
 ```
 Guake is a top-down terminal, inspirated by the famous terminal used in Quake.
 
@@ -2288,7 +2288,7 @@ https://hyper.is - Thanks to:
  - vercel and all contributors for creating Hyper!
  - @Jai-JAP on GitHub for armv7l build & fixing arm64 build
  - @Crilum on GitHub for the simple scripts<br />
-ARM32/ARM64 - 1153 Users
+ARM32/ARM64 - 1154 Users
 ```
 A modern electron terminal
 
@@ -2304,7 +2304,7 @@ Run from Menu: Menu -> Accessories -> Hyper
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Microsoft%20PowerShell/icon-64.png?raw=true" height=32> ***[Microsoft PowerShell](https://github.com/Botspot/pi-apps/tree/master/apps/Microsoft%20PowerShell)***
 https://docs.microsoft.com/en-us/powershell/scripting/install/install-raspbian?view=powershell-7.2 - Made by Microsoft [ Open Source Code ]
 Ported by TurquoiseTNT<br />
-ARM32/ARM64 - 2013 Users!
+ARM32/ARM64 - 2017 Users!
 ```
 PowerShell is a cross-platform (Windows, Linux, and macOS) automation and configuration tool/framework that works well with your existing tools and is optimized for dealing with structured data (e.g. JSON, CSV, XML, etc.), REST APIs, and object models. It includes a command-line shell, an associated scripting language and a framework for processing cmdlets.
 
@@ -2316,7 +2316,7 @@ In terminal: pwsh
 https://tabby.sh/ - Thanks to:
  - Eugeny and all contributors for creating Tabby!
  - @Jai-JAP on GitHub for armv7l & arm64 builds & for the simple scripts<br />
-ARM32/ARM64 - 973 Users
+ARM32/ARM64 - 977 Users
 ```
  A terminal for a more modern age 
 Tabby (formerly Terminus) is a highly configurable terminal emulator, SSH and serial client for Windows, macOS and Linux.
@@ -2330,7 +2330,7 @@ Run from Menu: Menu -> Accessories -> Tabby
 https://gitlab.com/gazlene/droidbuddy - Made by gazlene#8088 on Discord
 
 Added to pi-apps by Raspberry Pi News and Botspot<br />
-ARM32/ARM64 - 9056 Users!
+ARM32/ARM64 - 9066 Users!
 ```
 A GUI for Android device recovery and maintenance.
 
@@ -2349,7 +2349,7 @@ https://antimicrox.github.io/ - Thanks to:
  - All contributers for creating AntiMicroX.
  - ryanfortner for his information on how to build AntiMicroX.
  - Crilum on GitHub for writing the install/uninstall scripts.<br />
-ARM32/ARM64 - 2688 Users!
+ARM32/ARM64 - 2692 Users!
 ```
 A graphical program used to map keyboard buttons and mouse controls to a gamepad.
 
@@ -2363,7 +2363,7 @@ Run from Terminal: antimicrox
 https://github.com/Pi-Apps-Coders/files/blob/main/CompileCommands.md#balenaetcher - @theofficialgman (GitHub)
 @Itai-Nelken (GitHub)
 @ryanfortner (GitHub)<br />
-ARM32/ARM64 - 25936 Users!!
+ARM32/ARM64 - 25961 Users!!
 ```
 Flash SD cards with a disk image. Many file types supported.
 To run: Menu -> Accessories -> balenaEtcher
@@ -2405,7 +2405,7 @@ To run the program: Main Menu -> Accessories -> Ducopanel
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/FF%20Multi%20Converter/icon-64.png?raw=true" height=32> ***[FF Multi Converter](https://github.com/Botspot/pi-apps/tree/master/apps/FF%20Multi%20Converter)***
 https://sites.google.com/site/ffmulticonverter/ - Thanks to Crilum on GitHub for writing the scripts.
 Thanks to ilstad on GitHub and all Contributors for creating FF Multi Converter!<br />
-ARM32/ARM64 - 2275 Users!
+ARM32/ARM64 - 2278 Users!
 ```
 FF Multi Converter is a simple graphical application for Linux which enables you to convert audio,
 video, image and document files.
@@ -2425,7 +2425,7 @@ https://flameshot.org/ - Flameshot.org for creating the tool + all github contri
 CleanMachine1 for the install scripts and suggestion
 Itai-Nelken for finding the .deb files for installing
 Chunky-Milk for hosting the .deb file in their Github<br />
-ARM32/ARM64 - 7047 Users!
+ARM32/ARM64 - 7054 Users!
 ```
 A simple tool to take screenshots of your screen or just parts of the screen. It is similar to Microsoft's Snipping Tool.
 
@@ -2436,7 +2436,7 @@ To run in a terminal: flameshot
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Geekbench/icon-64.png?raw=true" height=32> ***[Geekbench](https://github.com/Botspot/pi-apps/tree/master/apps/Geekbench)***
 https://www.geekbench.com/<br />
-ARM32/ARM64 - 4359 Users!
+ARM32/ARM64 - 4363 Users!
 ```
 Geekbench 5 is a cross-platform benchmark that measures your system's performance with the press of a button. 
 How will your mobile device or desktop computer perform when push comes to crunch? 
@@ -2459,7 +2459,7 @@ To launch: Menu -> Applications -> HTTPS File Server
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Imager/icon-64.png?raw=true" height=32> ***[Imager](https://github.com/Botspot/pi-apps/tree/master/apps/Imager)***
 https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility - Botspot<br />
-Package app - 130440 Users!!
+Package app - 130796 Users!!
 ```
 Raspberry Pi's official SD card imaging utility.
 This includes many features and customizations you can make to the image before flashing, and is overall very reliable.
@@ -2470,7 +2470,7 @@ To run in terminal: rpi-imager
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/KeePassXC/icon-64.png?raw=true" height=32> ***[KeePassXC](https://github.com/Botspot/pi-apps/tree/master/apps/KeePassXC)***
 https://github.com/keepassxreboot/keepassxc - @ryanfortner (GitHub) for the scripts
 @raspbian-addons maintainers for the deb<br />
-ARM32/ARM64 - 1359 Users
+ARM32/ARM64 - 1361 Users
 ```
 KeePassXC is a modern, secure, and open-source password manager that stores and manages sensitive information.
 Run via the Main Menu > Accessories > KeePassXC
@@ -2480,7 +2480,7 @@ Run via the Main Menu > Accessories > KeePassXC
 https://github.com/lakinduakash/linux-wifi-hotspot - Thanks to:
  - @lakinduakash on GitHub (as well as all contributors) for creating this app
  - @Crilum on GitHub for adding this app to Pi-Apps<br />
-ARM32/ARM64 - 2636 Users!
+ARM32/ARM64 - 2644 Users!
 ```
 A feature-rich wifi hotspot creator for Linux which provides both GUI and command-line interface.
 
@@ -2506,7 +2506,7 @@ Note: Running Linux Wifi Hotspot from the Menu will turn on your Wifi, becuause 
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/More%20RAM/icon-64.png?raw=true" height=32> ***[More RAM](https://github.com/Botspot/pi-apps/tree/master/apps/More%20RAM)***
 https://forums.raspberrypi.com/viewtopic.php?t=327238 - Botspot<br />
-ARM32/ARM64 - 16730 Users!!
+ARM32/ARM64 - 16776 Users!!
 ```
 Of course Pi-Apps lets you download more RAM!
 Have you ever been using your Raspberry Pi when the screen froze? Most likely, your system ran out of RAM.
@@ -2536,7 +2536,7 @@ Overall, this app is designed to get the most out of ZRAM. Even if your Pi never
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Nautilus/icon-64.png?raw=true" height=32> ***[Nautilus](https://github.com/Botspot/pi-apps/tree/master/apps/Nautilus)***
 https://wiki.gnome.org/Apps/Files - Botspot<br />
-Package app - 14133 Users!!
+Package app - 14192 Users!!
 ```
 Feature-rich file manager for the GNOME desktop
 To run: Menu -> Accessories -> Nautilus
@@ -2546,7 +2546,7 @@ To run in terminal: nautilus
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Nemo/icon-64.png?raw=true" height=32> ***[Nemo](https://github.com/Botspot/pi-apps/tree/master/apps/Nemo)***
 https://github.com/linuxmint/nemo - open-sorcerer64
 linuxmint<br />
-Package app - 3573 Users!
+Package app - 3581 Users!
 ```
 File manager and graphical shell for Cinnamon, also works well on other desktop environments.
 
@@ -2560,7 +2560,7 @@ To run in terminal: nemo
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Node.js/icon-64.png?raw=true" height=32> ***[Node.js](https://github.com/Botspot/pi-apps/tree/master/apps/Node.js)***
 https://nodesource.com/ - Script by ilobilo
 Script improved by Itai-Nelken<br />
-ARM32/ARM64 - 5333 Users!
+ARM32/ARM64 - 5339 Users!
 ```
 JavaScript code outside a web browser.
 Node.js is used for all npm packages and is the foundation of Electron.
@@ -2569,7 +2569,7 @@ As usual, this app will keep it updated.
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/PeaZip/icon-64.png?raw=true" height=32> ***[PeaZip](https://github.com/Botspot/pi-apps/tree/master/apps/PeaZip)***
 https://peazip.github.io - @ryanfortner (GitHub)<br />
-ARM64 ONLY - 1174 Users
+ARM64 ONLY - 1176 Users
 ```
 PeaZip is free file archiver utility, based on Open Source technologies of 7-Zip, p7zip, Brotli, FreeArc, PAQ, Zstandard, and PEA projects.
 
@@ -2578,7 +2578,7 @@ Cross-platform, full-featured but user-friendly alternative to WinRar, WinZip an
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Pi-Apps%20Terminal%20Plugin%20(bash)/icon-64.png?raw=true" height=32> ***[Pi-Apps Terminal Plugin (bash)](https://github.com/Botspot/pi-apps/tree/master/apps/Pi-Apps%20Terminal%20Plugin%20(bash))***
 https://github.com/Itai-Nelken/PiApps-terminal_bash-edition - Created and added to pi-apps by Itai-Nelken<br />
-ARM32/ARM64 - 2228 Users!
+ARM32/ARM64 - 2229 Users!
 ```
 Pi-apps terminal is a script that lets you use pi-apps from the terminal, its written in bash.
 It has all the commands you will ever need:
@@ -2601,7 +2601,7 @@ and it makes life easier by eliminating the use of quotes for apps with a space 
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Pi-Apps%20Terminal%20Plugin%20(python)/icon-64.png?raw=true" height=32> ***[Pi-Apps Terminal Plugin (python)](https://github.com/Botspot/pi-apps/tree/master/apps/Pi-Apps%20Terminal%20Plugin%20(python))***
 https://github.com/techcoder20/PiAppsTerminalAdvanced - App made by and added to pi-apps by RPICoder<br />
-ARM32 ONLY - 1205 Users
+ARM32 ONLY - 1207 Users
 ```
 This is a terminal version of pi apps but with more features.
 
@@ -2624,7 +2624,7 @@ Run "pi-apps help" to get this information
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/PiGro/icon-64.png?raw=true" height=32> ***[PiGro](https://github.com/Botspot/pi-apps/tree/master/apps/PiGro)***
 https://github.com/actionschnitzel/PiGro-Aid-<br />
-ARM32/ARM64 - 10070 Users!!
+ARM32/ARM64 - 10077 Users!!
 ```
 PiGro is a program designed to make all Debian-based distributions easier to use on the Pi.
 The most common terminal commands can be executed with one click.
@@ -2633,7 +2633,7 @@ The most common terminal commands can be executed with one click.
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/PiKISS%20GUI/icon-64.png?raw=true" height=32> ***[PiKISS GUI](https://github.com/Botspot/pi-apps/tree/master/apps/PiKISS%20GUI)***
 https://github.com/Jai-JAP/PiKISS-GUI - @krishenriksen on Github for creating PiKISS-GUI.
 @Jai-JAP on Github for modifying the app to add semi-automated app syncs from piKISS & adding this app to Pi-Apps.<br />
-ARM32/ARM64 - 5080 Users!
+ARM32/ARM64 - 5083 Users!
 ```
 PiKISS GUI is a GTK frontend for PiKISS
 
@@ -2648,7 +2648,7 @@ From terminal run: ~/local/share/pikiss-gui/getapps.sh
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/piKiss/icon-64.png?raw=true" height=32> ***[piKiss](https://github.com/Botspot/pi-apps/tree/master/apps/piKiss)***
 https://github.com/jmcerrejon/PiKISS<br />
-ARM32/ARM64 - 22281 Users!!
+ARM32/ARM64 - 22293 Users!!
 ```
 A bunch of scripts with a menu to make your life easier. 
 To run: Menu -> System Tools -> PiKiss
@@ -2664,7 +2664,7 @@ ATTENTION! The pi-kiss maintainer only uses edge versions of software. This mean
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/PiSafe/icon-64.png?raw=true" height=32> ***[PiSafe](https://github.com/Botspot/pi-apps/tree/master/apps/PiSafe)***
 https://github.com/RichardMidnight/pi-safe<br />
-ARM32/ARM64 - 3325 Users!
+ARM32/ARM64 - 3327 Users!
 ```
 Create compressed image files.  Flash SD cards from a disk image. Many file types supported.
 To run: Menu -> Accessories -> PiSafe
@@ -2673,7 +2673,7 @@ To run in a terminal: pisafe
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Scrcpy/icon-64.png?raw=true" height=32> ***[Scrcpy](https://github.com/Botspot/pi-apps/tree/master/apps/Scrcpy)***
 https://github.com/Genymobile/scrcpy<br />
-ARM32/ARM64 - 9711 Users!
+ARM32/ARM64 - 9726 Users!
 ```
 Connect and control your Android smartphone.
 This is similar to a remote desktop, where you can view the device's screen and navigate it normally.
@@ -2692,7 +2692,7 @@ Notes:
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Screenshot/icon-64.png?raw=true" height=32> ***[Screenshot](https://github.com/Botspot/pi-apps/tree/master/apps/Screenshot)***
 https://apps.gnome.org/app/org.gnome.Screenshot - Botspot<br />
-Package app - 13709 Users!!
+Package app - 13757 Users!!
 ```
 Simple interface for capturing screenshots, similar to the Windows Snipping Tool.
 To run: Menu -> Accessories -> Screenshot
@@ -2701,7 +2701,7 @@ To run in terminal: gnome-screenshot
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Snapdrop/icon-64.png?raw=true" height=32> ***[Snapdrop](https://github.com/Botspot/pi-apps/tree/master/apps/Snapdrop)***
 https://github.com/RobinLinus/snapdrop - @ryanfortner (GitHub)<br />
-ARM32/ARM64 - 5363 Users!
+ARM32/ARM64 - 5367 Users!
 ```
 Share files with nearby devices on the local network. Inspired by Apple's Airdrop.
 To run: Menu -> Internet -> Snapdrop
@@ -2711,7 +2711,7 @@ Now drag and drop files to the website, and the other device will see the files 
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Snap%20Store/icon-64.png?raw=true" height=32> ***[Snap Store](https://github.com/Botspot/pi-apps/tree/master/apps/Snap%20Store)***
 https://snapcraft.io/store - Installation script and made by RPICoder<br />
-ARM32/ARM64 - 22143 Users!!
+ARM32/ARM64 - 22150 Users!!
 ```
 Snaps are app packages for desktop, cloud and IoT that are easy to install, secure, cross‐platform and dependency‐free.
 Snaps are discoverable and installable from the Snap Store, the app store for Linux with an audience of millions.
@@ -2721,7 +2721,7 @@ Snaps are discoverable and installable from the Snap Store, the app store for Li
 https://github.com/musicpro/temps - Thanks to Crilum on GitHub for making the scripts.
 Thanks to jackd248 on GitHub for the original temps.
 Thanks to promusic on GitHub for forking and continuing development on this awesome app!<br />
-ARM32/ARM64 - 1518 Users!
+ARM32/ARM64 - 1520 Users!
 ```
 Temps is a modern and minimal menubar application based on Electron with actual weather information and forecast.
 
@@ -2732,7 +2732,7 @@ or from Terminal: temps
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/TiLP/icon-64.png?raw=true" height=32> ***[TiLP](https://github.com/Botspot/pi-apps/tree/master/apps/TiLP)***
 https://github.com/debrouxl/tilp_and_gfm - @ryanfortner (GitHub)<br />
-Package app - 473 Users
+Package app - 474 Users
 ```
 TiLP is a linking program for Texas Instruments graphing calculators. It can transfer apps, programs, and more to a calculator.
 ```
@@ -2740,7 +2740,7 @@ TiLP is a linking program for Texas Instruments graphing calculators. It can tra
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/tldr/icon-64.png?raw=true" height=32> ***[tldr](https://github.com/Botspot/pi-apps/tree/master/apps/tldr)***
 https://github.com/dbrgn/tealdeer - Ported to pi-apps by Raspberry Pi News on youtube
 Updated by CleanMachine1<br />
-ARM32/ARM64 - 2411 Users!
+ARM32/ARM64 - 2413 Users!
 ```
 The tldr project is a collection of community-maintained help pages for command-line tools, that aims to be a simpler, more approachable complement to traditional man pages.
 
@@ -2753,7 +2753,7 @@ It also is more digestable than man pages which blasts pages of useless stuff at
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/USBImager/icon-64.png?raw=true" height=32> ***[USBImager](https://github.com/Botspot/pi-apps/tree/master/apps/USBImager)***
 https://bztsrc.gitlab.io/usbimager/<br />
-ARM32/ARM64 - 8119 Users!
+ARM32/ARM64 - 8126 Users!
 ```
 A very minimal GUI app that can write compressed disk images to USB drives.
 USBImager is a very useful and minimal app that works like etcher and Raspberry Pi imager but needs less resources, (it's less then 400kb).
@@ -2764,7 +2764,7 @@ To run from terminal, type: usbimager.
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/VeraCrypt/icon-64.png?raw=true" height=32> ***[VeraCrypt](https://github.com/Botspot/pi-apps/tree/master/apps/VeraCrypt)***
 https://www.veracrypt.fr/en/Documentation.html - nielsbaloe on Github suggested this be added.
 Botspot added it.<br />
-ARM32/ARM64 - 3467 Users!
+ARM32/ARM64 - 3471 Users!
 ```
 Open source disk encryption software
 - Creates a virtual encrypted disk within a file and mounts it as a real disk.
@@ -2790,7 +2790,7 @@ IT administrators can also use Horizon Client and the View Connection Server to 
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Windows%20Flasher/icon-64.png?raw=true" height=32> ***[Windows Flasher](https://github.com/Botspot/pi-apps/tree/master/apps/Windows%20Flasher)***
 https://github.com/Botspot/wor-flasher - Botspot<br />
-ARM32/ARM64 - 17696 Users!!
+ARM32/ARM64 - 17715 Users!!
 ```
 Install Windows 10 or Windows 11 on a Raspberry Pi SD card.
 This tool is a 100% legal way to use any Debian or Ubuntu Linux operating system to flash a RPi's SD card with the necessary files to run Windows 10 or 11.
@@ -2812,7 +2812,7 @@ If you encounter problems, we recommend you run WoR-flasher in a terminal to cat
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Xfburn/icon-64.png?raw=true" height=32> ***[Xfburn](https://github.com/Botspot/pi-apps/tree/master/apps/Xfburn)***
 https://docs.xfce.org/apps/xfburn/start - @Rak1ta (GitHub)<br />
-Package app - 15181 Users!!
+Package app - 15226 Users!!
 ```
 Xfburn is a tool to help burning CDs and DVDs. It fits well in the Xfce Desktop Environment but can be used anywhere.
 
@@ -2825,7 +2825,7 @@ https://github.com/xmrig/xmrig - Thanks to
  - Everyone who has contributed to XMRig!
  - Crilum on Github for writing install/uninstall scripts!
  - @GYKgamer on Github for suggesting this!<br />
-ARM32/ARM64 - 457 Users
+ARM32/ARM64 - 459 Users
 ```
 Advanced cryptocurrency miner - for Monero and beyond
 Supports RandomX, KawPow, CryptoNight, AstroBWT and GhostRider algorithms.
@@ -2849,7 +2849,7 @@ Monero is probably the best currency for PC mining, as its mining algorithm is s
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Box64/icon-64.png?raw=true" height=32> ***[Box64](https://github.com/Botspot/pi-apps/tree/master/apps/Box64)***
 https://github.com/ptitSeb/box64 - ptitseb for creating box64
 debs made by @ryanfortner (GitHub)<br />
-ARM64 ONLY - 10794 Users!!
+ARM64 ONLY - 10818 Users!!
 ```
 Easily emulate x86_64 linux apps on Raspberry Pi.
 
@@ -2860,7 +2860,7 @@ Because Box64 uses the native versions of some "system" libraries, like libc, li
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Box86/icon-64.png?raw=true" height=32> ***[Box86](https://github.com/Botspot/pi-apps/tree/master/apps/Box86)***
 https://github.com/ptitSeb/box86 - Itai-Nelken for his box86 debs and script creation<br />
-ARM32/ARM64 - 57704 Users!!
+ARM32/ARM64 - 57745 Users!!
 ```
 Easily emulate x86 linux apps on Raspberry Pi.
 Box86 lets you run x86 Linux programs (such as games) on non-x86 Linux, like ARM (host system needs to be 32bit little-endian).
@@ -2871,7 +2871,7 @@ Box86 now integrates a DynaRec (dynamic recompiler) for the ARM platform, provid
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/QEMU/icon-64.png?raw=true" height=32> ***[QEMU](https://github.com/Botspot/pi-apps/tree/master/apps/QEMU)***
 https://www.qemu.org/ - Added to Pi-Apps by Itai-Nelken
 debs compiled and packaged using QEMU2DEB (tool by Itai-Nelken) by ryanfortner.<br />
-ARM32/ARM64 - 7166 Users!
+ARM32/ARM64 - 7171 Users!
 ```
 QEMU is a generic and open source machine emulator and virtualizer.
 QEMU 6.1 for Buster, system QEMU for other distros (Bullseye is currently using 7.0).
@@ -2879,7 +2879,7 @@ QEMU 6.1 for Buster, system QEMU for other distros (Bullseye is currently using 
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Wine%20(x86)/icon-64.png?raw=true" height=32> ***[Wine (x86)](https://github.com/Botspot/pi-apps/tree/master/apps/Wine%20(x86))***
 https://www.winehq.org/ - Script by Itai-Nelken and Botspot<br />
-ARM32 ONLY - 42204 Users!!
+ARM32 ONLY - 42216 Users!!
 ```
 Run x86 Windows apps with a box86-emulated version of x86 wine.
 To run: wine path/to/file.exe
