@@ -95,14 +95,6 @@ All-in-one application launcher, Google search engine, calculator, file manager.
 This is the best app launcher I've ever seen, though it can be a bit slow when searching. - Botspot
 ```
 
-### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Windows%2010%20Theme/icon-64.png?raw=true" height=32> ***[Windows 10 Theme](https://github.com/Botspot/pi-apps/tree/master/apps/Windows%2010%20Theme)***
-https://github.com/Botspot/Windows-10<br />
-ARM32 ONLY - 12983 Users!!
-```
-Make Raspberry Pi OS look as close to Windows 10 as possible.
-Installs an icon theme, GTK theme, openbox theme, mouse cursor theme, window shadows, window fading, desktop background and custom panel.
-```
-
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Windows%20Screensavers/icon-64.png?raw=true" height=32> ***[Windows Screensavers](https://github.com/Botspot/pi-apps/tree/master/apps/Windows%20Screensavers)***
 https://github.com/Botspot/Screensavers - Botspot<br />
 ARM32 ONLY - 2069 Users!
