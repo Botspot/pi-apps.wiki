@@ -1318,16 +1318,6 @@ To run: Menu -> Internet -> Teams
 Build with nativefier. 
 ```
 
-### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Telegram/icon-64.png?raw=true" height=32> ***[Telegram](https://github.com/Botspot/pi-apps/tree/master/apps/Telegram)***
-https://github.com/telegramdesktop/tdesktop<br />
-ARM64 ONLY - 5753 Users!
-```
-Telegram is a free and open source, cross-platform, cloud-based instant messaging software. This service also provides end-to-end encrypted video calling, VoIP, file sharing and several other features. 
-
-To run: Menu -> Internet -> Telegram Desktop
-To run from terminal: telegram-desktop
-```
-
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Thunderbird/icon-64.png?raw=true" height=32> ***[Thunderbird](https://github.com/Botspot/pi-apps/tree/master/apps/Thunderbird)***
 https://www.thunderbird.net/features - Botspot<br />
 Package app - 14375 Users!!
