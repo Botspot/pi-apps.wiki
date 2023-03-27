@@ -711,7 +711,7 @@ This is a simple tool to create a Minecraft server: Vanilla, Fabric, Forge, Pape
 
 You can play over your local network (or you can create a port forward on your internet router/modem at port 25565 to play over the internet)
 
-Minecraft Server for the Raspberry Pi
+Minecraft Server for the ARM
 To run: Menu -> Games -> Minecraft Java Server
 Attach to a server in the background with: screen -r Minecraft_Server
 Detach from a running server session with: CTRL+A then D
@@ -2842,7 +2842,7 @@ https://github.com/ptitSeb/box64 - ptitseb for creating box64
 debs made by @ryanfortner (GitHub)<br />
 ARM64 ONLY - 11190 Users!!
 ```
-Easily emulate x86_64 linux apps on Raspberry Pi.
+Easily emulate x86_64 linux apps on ARM64.
 
 Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems, like ARM (host system needs to be 64bit little-endian).
 
@@ -2853,7 +2853,7 @@ Because Box64 uses the native versions of some "system" libraries, like libc, li
 https://github.com/ptitSeb/box86 - Itai-Nelken for his box86 debs and script creation<br />
 ARM32/ARM64 - 58711 Users!!
 ```
-Easily emulate x86 linux apps on Raspberry Pi.
+Easily emulate x86 linux apps on ARM32.
 Box86 lets you run x86 Linux programs (such as games) on non-x86 Linux, like ARM (host system needs to be 32bit little-endian).
 Because Box86 uses the native versions of some "system" libraries, like libc, libm, SDL and OpenGL, it's easy to integrate and use, and performance can be surprisingly high in some cases.
 Box86 now integrates a DynaRec (dynamic recompiler) for the ARM platform, providing a speed boost between 5 to 10 times faster than only using the interpreter.
