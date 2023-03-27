@@ -1120,7 +1120,7 @@ With the exception of Widevine, this script simply adds files to the /etc/chromi
 ```
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Brave%20Browser/icon-64.png?raw=true" height=32> ***[Brave Browser](https://github.com/Botspot/pi-apps/tree/master/apps/Brave%20Browser)***
-brave browser developers and google<br />
+https://brave.com/ - brave browser developers and google<br />
 ARM64 ONLY
 ```
 The new Brave browser blocks ads and trackers that slow you down and invade your privacy.
