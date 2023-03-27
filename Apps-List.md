@@ -1119,6 +1119,15 @@ Features:
 With the exception of Widevine, this script simply adds files to the /etc/chromium.d folder, most of which will add command-line flags to Chromium as it launches. Feel free to inspect the script to see how each of these features works.
 ```
 
+### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Brave%20Browser/icon-64.png?raw=true" height=32> ***[Brave Browser](https://github.com/Botspot/pi-apps/tree/master/apps/Brave%20Browser)***
+brave browser developers and google<br />
+ARM64 ONLY
+```
+The new Brave browser blocks ads and trackers that slow you down and invade your privacy.
+Discover a new way of thinking about how the web can work.
+3x faster than Chrome. Better protection from Google and Big Tech.
+```
+
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Browsh/icon-64.png?raw=true" height=32> ***[Browsh](https://github.com/Botspot/pi-apps/tree/master/apps/Browsh)***
 https://www.brow.sh/<br />
 ARM32/ARM64 - 2369 Users!
