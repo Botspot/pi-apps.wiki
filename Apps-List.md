@@ -816,6 +816,15 @@ To run: Menu -> Games -> Shattered Pixel Dungeon
 Saves and configs are stored in: ~/.local/share/.shatteredpixel/shattered-pixel-dungeon
 ```
 
+### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Steam/icon-64.png?raw=true" height=32> ***[Steam](https://github.com/Botspot/pi-apps/tree/master/apps/Steam)***
+ARM64 ONLY - 17989 Users!!
+```
+This emulates the Linux x86_64 version of Steam using Box86 and Box64.
+
+In most cases, you WILL need to REBOOT before running Steam for the first time to prevent errors.
+To run: Menu -> Games -> Steam
+```
+
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Steam%20Link/icon-64.png?raw=true" height=32> ***[Steam Link](https://github.com/Botspot/pi-apps/tree/master/apps/Steam%20Link)***
 Botspot<br />
 Package app - 6349 Users!
