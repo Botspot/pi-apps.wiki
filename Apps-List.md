@@ -1335,7 +1335,7 @@ To run in a terminal: thunderbird
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Webcord/icon-64.png?raw=true" height=32> ***[Webcord](https://github.com/Botspot/pi-apps/tree/master/apps/Webcord)***
 https://github.com/SpacingBat3/WebCord/ - Discord app by SpacingBat3<br />
-ARM32/ARM64
+ARM32/ARM64 - 34749 Users!!
 ```
 Fast Discord client for ARM that mimics the official Discord client.
 The app runs independent to chromium and can be hidden to the system tray unlike other solutions out there.
