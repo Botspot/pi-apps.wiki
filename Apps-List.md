@@ -1119,7 +1119,7 @@ Features:
 With the exception of Widevine, this script simply adds files to the /etc/chromium.d folder, most of which will add command-line flags to Chromium as it launches. Feel free to inspect the script to see how each of these features works.
 ```
 
-### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Brave%20Browser/icon-64.png?raw=true" height=32> ***[Brave Browser](https://github.com/Botspot/pi-apps/tree/master/apps/Brave%20Browser)***
+### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Brave/icon-64.png?raw=true" height=32> ***[Brave](https://github.com/Botspot/pi-apps/tree/master/apps/Brave)***
 https://brave.com/ - brave browser developers and google<br />
 ARM64 ONLY
 ```
@@ -1302,18 +1302,6 @@ Cawbird is a fork of the Corebird GTK Twitter client that continues to work with
 Cawbird works with the new APIs and includes a few fixes and modifications that have historically been patched in to IBBoard's custom Corebird build on his personal Open Build Service account.
 ```
 
-### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Discord/icon-64.png?raw=true" height=32> ***[Discord](https://github.com/Botspot/pi-apps/tree/master/apps/Discord)***
-https://github.com/SpacingBat3/WebCord/ - Discord app by SpacingBat3<br />
-ARM32/ARM64 - 34749 Users!!
-```
-Fast Discord client for ARM that mimics the official Discord client.
-The app runs independent to chromium and can be hidden to the system tray unlike other solutions out there.
-To run: Menu -> Internet -> WebCord.
-To run in a terminal: webcord
-This client is not officially provided or supported by Discord and technically violates ToS, use at your own risk
-Made by SpacingBat3 on Github with care :)
-```
-
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Email%20Checker/icon-64.png?raw=true" height=32> ***[Email Checker](https://github.com/Botspot/pi-apps/tree/master/apps/Email%20Checker)***
 https://github.com/Botspot/raspi-email-checker<br />
 ARM32/ARM64 - 1830 Users!
@@ -1343,6 +1331,18 @@ Package app - 14440 Users!!
 Email client with many features like a tabbed interface, smart spam filter, address book, search and filter tools, encryption, and numerous add-ons.
 To run: Menu -> Internet -> Thunderbird
 To run in a terminal: thunderbird
+```
+
+### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Webcord/icon-64.png?raw=true" height=32> ***[Webcord](https://github.com/Botspot/pi-apps/tree/master/apps/Webcord)***
+https://github.com/SpacingBat3/WebCord/ - Discord app by SpacingBat3<br />
+ARM32/ARM64
+```
+Fast Discord client for ARM that mimics the official Discord client.
+The app runs independent to chromium and can be hidden to the system tray unlike other solutions out there.
+To run: Menu -> Internet -> WebCord.
+To run in a terminal: webcord
+This client is not officially provided or supported by Discord and technically violates ToS, use at your own risk
+Made by SpacingBat3 on Github with care :)
 ```
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Wechat/icon-64.png?raw=true" height=32> ***[Wechat](https://github.com/Botspot/pi-apps/tree/master/apps/Wechat)***
