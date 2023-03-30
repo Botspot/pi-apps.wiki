@@ -996,7 +996,7 @@ or run from your Terminal: deskreen
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Filezilla/icon-64.png?raw=true" height=32> ***[Filezilla](https://github.com/Botspot/pi-apps/tree/master/apps/Filezilla)***
 https://filezilla-project.org/ - Botspot<br />
-Package app - 8827 Users!
+Package app - 8681 Users!
 ```
 Download and upload files via FTP, FTPS, and HTTP
 This all allows you to connect to file-sharing servers on your home network or on the world wide web.
@@ -1168,7 +1168,7 @@ All deb files are downloaded from https://archive.raspberrypi.org/debian/pool/ma
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Epiphany/icon-64.png?raw=true" height=32> ***[Epiphany](https://github.com/Botspot/pi-apps/tree/master/apps/Epiphany)***
 https://gitlab.gnome.org/GNOME/epiphany - open-sorcerrer64<br />
-Package app - 4386 Users!
+Package app - 4240 Users!
 ```
 Epiphany is a lightweight web browser based on the WebKit rendering engine. It is also known as GNOME Web.
 
@@ -2105,7 +2105,7 @@ To run in a terminal: baobab
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/GParted/icon-64.png?raw=true" height=32> ***[GParted](https://github.com/Botspot/pi-apps/tree/master/apps/GParted)***
 https://gparted.org - Botspot<br />
-Package app - 48590 Users!!
+Package app - 43280 Users!!
 ```
 Graphically manage disk partitions
 With GParted you can resize, copy, and move partitions without data loss, enabling you to:
@@ -2382,7 +2382,7 @@ To run in a terminal: balena-etcher
 
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/ckb-next/icon-64.png?raw=true" height=32> ***[ckb-next](https://github.com/Botspot/pi-apps/tree/master/apps/ckb-next)***
 https://github.com/ckb-next/ckb-next - @ryanfortner (GitHub)<br />
-Package app - 262 Users
+Package app - 197 Users
 ```
 ckb-next is an open-source Linux driver for Corsair keyboards and mice.
 Features include:
