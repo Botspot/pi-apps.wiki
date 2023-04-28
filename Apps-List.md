@@ -220,6 +220,19 @@ To run: Menu -> Graphics -> Kolourpaint
 To run in terminal: kolourpaint
 ```
 
+### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Krita/icon-64.png?raw=true" height=32> ***[Krita](https://github.com/Botspot/pi-apps/tree/master/apps/Krita)***
+https://krita.org/<br />
+ARM64 ONLY
+```
+Krita is the full-featured digital art studio.
+
+It is perfect for sketching and painting, and presents an end–to–end solution for creating digital painting files from scratch by masters.
+
+Krita is a great choice for creating concept art, comics, textures for rendering and matte paintings. Krita supports many colorspaces like RGB and CMYK at 8 and 16 bits integer channels, as well as 16 and 32 bits floating point channels.
+
+Have fun painting with the advanced brush engines, amazing filters and many handy features that make Krita enormously productive.
+```
+
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Lego%20Digital%20Designer/icon-64.png?raw=true" height=32> ***[Lego Digital Designer](https://github.com/Botspot/pi-apps/tree/master/apps/Lego%20Digital%20Designer)***
 https://github.com/Botspot/lego-digital-designer-rpi - Botspot<br />
 ARM32 ONLY - 3076 Users!
