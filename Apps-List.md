@@ -2469,16 +2469,6 @@ Find out today with Geekbench 5.
 To run in terminal: geekbench
 ```
 
-### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Gnome%20Software/icon-64.png?raw=true" height=32> ***[Gnome Software](https://github.com/Botspot/pi-apps/tree/master/apps/Gnome%20Software)***
-https://wiki.gnome.org/Apps/Software<br />
-ARM64 ONLY
-```
-Gnome Software allows you to easily find, discover and install apps.
-
-It also keeps your OS, apps, and devices up to date without you having to think about it.
-This install includes the Gnome Software Store and flatpak plugin with Flathub integration.
-```
-
 ### <img src="https://github.com/Botspot/pi-apps/blob/master/apps/Https%20File%20Server/icon-64.png?raw=true" height=32> ***[Https File Server](https://github.com/Botspot/pi-apps/tree/master/apps/Https%20File%20Server)***
 http://www.rejetto.com/hfs/?f=intro<br />
 ARM32 ONLY - 1468 Users
